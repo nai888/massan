@@ -40,16 +40,16 @@ markup:
 menu:
   home:
     - name: "Massan"
-      pageRef: "/docs/"
+      pageRef: "/grammar/"
       weight: 10
     - name: "Github"
-      url: "https://github.com/alex-shpak/hugo-book/"
+      url: "https://github.com/nai888/massan"
       weight: 20
 
   # before: []
   after:
     - name: "Github"
-      url: "https://github.com/alex-shpak/hugo-book"
+      url: "https://github.com/nai888/massan"
       weight: 10
 
 taxonomies:
@@ -76,7 +76,7 @@ params:
   # (Optional, default docs) Specify root page to render child pages as menu.
   # Page is resoled by .GetPage function: https://gohugo.io/functions/getpage/
   # For backward compatibility you can set '*' to render all sections to menu. Acts same as '/'
-  # BookSection: grammar
+  BookSection: grammar
 
   # (Optional, default none) Set template for commit link for the page. Requires enableGitInfo.
   # When set enabled 'Last Modified' and a link to the commit in the footer of the page.
@@ -86,7 +86,7 @@ params:
   # (Optional, default none) Set template for edit page link.
   # When set enabled 'Edit this page' link in the footer of the page.
   # Param is executed as template using .Site, .Page and .Path as context.
-  # BookEditLink: 'https://github.com/nai888/massan/edit/main/content/{{ .Path }}'
+  BookEditLink: 'https://github.com/nai888/massan/edit/main/{{ .Path }}'
 
   # (Optional, default 'January 2, 2006') Configure the date format used on the pages
   # - In git information

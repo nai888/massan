@@ -78,15 +78,19 @@ params:
   # For backward compatibility you can set '*' to render all sections to menu. Acts same as '/'
   BookSection: grammar
 
+  # Here for backward compatibility, not required.
+  # Used with BookLastChangeLink and BookEditLink
+  BookRepo: 'https://github.com/nai888/massan'
+
   # (Optional, default none) Set template for commit link for the page. Requires enableGitInfo.
   # When set enabled 'Last Modified' and a link to the commit in the footer of the page.
   # Param is executed as template using .Site, .Page and .GitInfo as context.
-  BookLastChangeLink: 'https://github.com/nai888/massan/commit/{{ .GitInfo.Hash }}'
+  BookLastChangeLink: '{{ .Site.Params.BookRepo }}/commit/{{ .GitInfo.Hash }}'
 
   # (Optional, default none) Set template for edit page link.
   # When set enabled 'Edit this page' link in the footer of the page.
   # Param is executed as template using .Site, .Page and .Path as context.
-  BookEditLink: 'https://github.com/nai888/massan/edit/main/{{ .Path }}'
+  BookEditLink: '{{ .Site.Params.BookRepo }}/blob/main/{{ .Path }}'
 
   # (Optional, default 'January 2, 2006') Configure the date format used on the pages
   # - In git information

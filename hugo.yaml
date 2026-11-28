@@ -48,6 +48,9 @@ menu:
 
   # before: []
   after:
+    - name: "Blog"
+      url: "/posts/"
+      weight: 5
     - name: "Github"
       url: "https://github.com/nai888/massan"
       weight: 10

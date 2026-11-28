@@ -7,7 +7,7 @@ layout: landing
 # Documentation {anchor=false}
 This content is rendered from `content/index.md`
 
-{{<button href="/docs/">}}Action{{</button>}}
+{{<button href="/grammar/">}}Action{{</button>}}
 
 </div>
 

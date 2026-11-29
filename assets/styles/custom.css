@@ -81,6 +81,7 @@ figure.gloss .gl-abbr {
 
 abbr {
   text-decoration: underline dotted;
+  text-underline-offset: 0.25rem;
   cursor: help;
 }
 

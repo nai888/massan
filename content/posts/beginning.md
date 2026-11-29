@@ -1,8 +1,19 @@
 ---
 date: 2026-11-28
-tags: [blog, progress]
+tags: [blog, progress, interlinear glossing]
 ---
 
 In the past, the grammars I've created have been built using TeX (XeLaTeX, to be precise). However, inspired by some issues getting packages to work on my current OS, I'm going to try building it as a website instead.
 
-The site is built using Hugo, a lightning-fast framework I've used for other sites in the past. Some of the big things that need to be addressed for this to be viable are a way to automatically number footnotes and examples, and a way to display interlinear glosses.
+The site is built using Hugo, a lightning-fast framework I've used for other sites in the past.
+
+Today I set up the project framework, and then spent time figuring out how to handle [interlinear glosses](https://en.wikipedia.org/wiki/Interlinear_gloss). I ended up building a series of Hugo shortcodes that can render interlinear glosses correctly, and I've published it as a Hugo theme [here](https://github.com/nai888/hugo-gloss). Here is an example of what it can do:
+
+{{< gloss name="colloquial" >}}
+  {{< gline line="source" free=true >}}Die Umgangssprache ist ein Teil des menschlichen Organismus und nicht weniger kompliziert als dieser.{{< /gline >}}
+  {{< gline line="rmn" >}}die umgangssprache ist ein teil des mensch -lich -en organismus und nicht wenig -er kompliziert als dies -er.{{< /gline >}}
+  {{< gline line="gloss" >}}DET.NOM.F.SG colloquial_language be.3.SG.PRS DET.NOM.M.SG part DET.GEN.M.SG human -ADJ -AGR.GEN.M.SG organism and NEG less -CMPR complicated CMPR DET -AGR.M.SG{{< /gline >}}
+  {{% gline line="trans" free=true %}}‘Colloquial language is a part of the human organism and is not less complicated than it.’ &mdash; Wittgenstein{{% /gline %}}
+{{< /gloss >}}
+
+Some of the remaining big things that need to be addressed for this site to be viable are a way to automatically number and link footnotes, tables, and other figures in a similar way to these interlinear glosses.

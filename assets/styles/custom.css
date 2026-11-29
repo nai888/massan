@@ -1,0 +1,108 @@
+/* You can add custom styles here. */
+
+@font-face {
+  font-family: "Massan";
+  src: url("fonts/Massan.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Massan";
+  src: url("fonts/Massan-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Massan";
+  src: url("fonts/Massan-Italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Massan";
+  src: url("fonts/Massan-BoldItalic.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+}
+
+:root {
+  --font-size: 1rem;
+}
+
+html, body {
+  font-family: 'Fira Sans', 'PT Sans', 'Noto Sans', sans-serif;
+}
+
+.markdown {
+  line-height: 1.7
+}
+
+article {
+  counter-reset: gloss;
+}
+
+figure.gloss {
+  counter-increment: gloss;
+  position: relative;
+  padding-left: 3rem;
+  margin: 1.5rem 0;
+}
+
+figure.gloss::before {
+  content: counter(gloss) ")";
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+figure.gloss p {
+  margin: 0;
+}
+
+figure.gloss .gl-words {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1.25em;
+  row-gap: 0.5em;
+}
+
+figure.gloss .gl-word {
+  display: flex;
+  flex-direction: column;
+}
+
+figure.gloss .gl-abbr {
+  text-transform: lowercase;
+  font-variant: small-caps;
+}
+
+abbr {
+  text-decoration: underline dotted;
+  cursor: help;
+}
+
+.markdown .ortho {
+  line-height: 1.4;
+}
+
+figure.gloss .gl-ortho,
+.ortho {
+  font-family: 'Massan';
+}
+
+figure.gloss .gl-ortho,
+figure.gloss .gl-source {
+  padding-bottom: 1.5rem;
+  font-weight: bold;
+}
+
+figure.gloss .gl-rmn {
+  font-style: italic;
+}
+
+figure.gloss .gl-trans {
+  padding-top: 1.5rem;
+}

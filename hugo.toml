@@ -1,0 +1,151 @@
+baseURL = 'https://massan.iancook.xyz/'
+locale = 'en-us'
+title = 'Massan Grammar'
+theme = ['hugo-gloss', 'hugo-book']
+
+copyright = "Copyright by Ian Cook"
+
+# Book configuration
+disablePathToLower = true
+enableGitInfo = true
+
+# Needed for mermaid/katex shortcodes
+[markup.goldmark.renderer]
+unsafe = true
+
+[markup.tableOfContents]
+startLevel = 1
+
+[markup.highlight]
+style = "base16-snazzy"
+
+[[menu.home]]
+name = "Massan"
+pageRef = "/grammar/"
+weight = 10
+
+[[menu.home]]
+name = "Github"
+url = "https://github.com/nai888/massan"
+weight = 20
+
+# [[menu.before]]
+
+[[menu.after]]
+name = "Blog"
+url = "/posts/"
+weight = 5
+
+[[menu.after]]
+name = "Github"
+url = "https://github.com/nai888/massan"
+weight = 10
+
+[taxonomies]
+tag = "tags"
+
+[params]
+# (Optional, default light) Sets color theme: light, dark or auto.
+# Theme 'auto' switches between dark and light modes based on browser/os preferences
+BookTheme = "dark"
+# (Optional, default none) Controls table of contents visibility on right side of pages.
+# Start and end levels can be controlled with markup.tableOfContents setting.
+# You can also specify this parameter per page in front matter.
+BookToC = true
+# (Optional, default favicon.png) Set the path to a favicon file.
+# If the favicon is /static/favicon.png then the path would be favicon.png
+# BookFavicon = "favicon.png"
+# (Optional, default none) Set the path to a logo for the book.
+# If the logo is /static/logo.png then the path would be logo.png
+# BookLogo = "/logo.png"
+# (Optional, default docs) Specify root page to render child pages as menu.
+# Page is resoled by .GetPage function: https://gohugo.io/functions/getpage/
+# For backward compatibility you can set '*' to render all sections to menu. Acts same as '/'
+BookSection = "grammar"
+# Here for backward compatibility, not required.
+# Used with BookLastChangeLink and BookEditLink
+BookRepo = "https://github.com/nai888/massan"
+# (Optional, default none) Set template for commit link for the page. Requires enableGitInfo.
+# When set enabled 'Last Modified' and a link to the commit in the footer of the page.
+# Param is executed as template using .Site, .Page and .GitInfo as context.
+BookLastChangeLink = "{{ .Site.Params.BookRepo }}/commit/{{ .GitInfo.Hash }}"
+# (Optional, default none) Set template for edit page link.
+# When set enabled 'Edit this page' link in the footer of the page.
+# Param is executed as template using .Site, .Page and .Path as context.
+BookEditLink = "{{ .Site.Params.BookRepo }}/blob/main/{{ .Path }}"
+# (Optional, default 'January 2, 2006') Configure the date format used on the pages
+# - In git information
+# - In blog posts
+# https://gohugo.io/functions/time/format/
+# BookDateFormat = "January 2, 2006"
+# (Optional, default true) Enables search function with flexsearch,
+# Index is built on fly, therefore it might slowdown your website.
+# Configuration for indexing can be adjusted in i18n folder per language.
+BookSearch = true
+# (Optional, default true) Enables comments template on pages
+# By default partals/docs/comments.html includes Disqus template
+# See https://gohugo.io/content-management/comments/#configure-disqus
+# Can be overwritten by same param in page frontmatter
+BookComments = false
+# /!\ This is an experimental feature, might be removed or changed at any time
+# (Optional, experimental, default false) Enables portable links and link checks in markdown pages.
+# Portable links meant to work with text editors and let you write markdown without {{< relref >}} shortcode
+# Theme will print warning or error if page referenced in markdown does not exists.
+# Possible values are false | 'warning' | 'error'
+BookPortableLinks = "warning"
+# /!\ This is an experimental feature, might be removed or changed at any time
+# (Optional, experimental, default false) Enables service worker that caches visited pages and resources for offline use.
+# can be false, true or 'precache', precache will try to download all content pages on install.
+BookServiceWorker = "precache"
+# /!\ This is an experimental feature, might be removed or changed at any time
+# (Optional, experimental, default false) Enables a drop-down menu for translations only if a translation is present.
+BookTranslatedOnly = false
+
+# A glossary used for interlinear glosses
+[[params.glossary]]
+abbr = "DIM"
+meaning = "diminutive"
+
+[[params.glossary]]
+abbr = "1SG"
+meaning = "first person singular"
+
+[[params.glossary]]
+abbr = "SG"
+meaning = "singular"
+
+[[params.glossary]]
+abbr = "DET"
+meaning = "determiner"
+
+[[params.glossary]]
+abbr = "NOM"
+meaning = "nominative"
+
+[[params.glossary]]
+abbr = "F"
+meaning = "feminine"
+
+[[params.glossary]]
+abbr = "3"
+meaning = "third person"
+
+[[params.glossary]]
+abbr = "M"
+meaning = "masculine"
+
+[[params.glossary]]
+abbr = "GEN"
+meaning = "genitive"
+
+[[params.glossary]]
+abbr = "ADJ"
+meaning = "adjective"
+
+[[params.glossary]]
+abbr = "AGR"
+meaning = "agreement"
+
+[[params.glossary]]
+abbr = "NEG"
+meaning = "negation / negative"

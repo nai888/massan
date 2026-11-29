@@ -9,7 +9,7 @@ jobs:
       matrix:
         hugo-version:
           - 'latest'
-          - '0.158.0'
+          - '0.170.1'
     steps:
       - uses: actions/checkout@v4
         with:

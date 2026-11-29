@@ -98,8 +98,12 @@ figure.gloss .gl-word {
   flex-direction: column;
 }
 
-figure.gloss .gl-abbr {
+.gl-abbr {
   text-transform: lowercase;
+}
+
+.gl-abbr,
+.sc {
   font-variant: small-caps;
 }
 

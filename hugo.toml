@@ -140,6 +140,10 @@ langname = "Massan"
 
 # A glossary used for interlinear glosses
 [[params.glossary]]
+abbr = "INF"
+meaning = "infinitive"
+
+[[params.glossary]]
 abbr = "DIM"
 meaning = "diminutive"
 
@@ -186,3 +190,19 @@ meaning = "agreement"
 [[params.glossary]]
 abbr = "NEG"
 meaning = "negation / negative"
+
+[[params.glossary]]
+abbr = "IND"
+meaning = "indicative"
+
+[[params.glossary]]
+abbr = "PST"
+meaning = "past"
+
+[[params.glossary]]
+abbr = "PFV"
+meaning = "perfective"
+
+[[params.glossary]]
+abbr = "PRG"
+meaning = "progressive"

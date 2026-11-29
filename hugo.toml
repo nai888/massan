@@ -22,7 +22,12 @@ style = "base16-snazzy"
 [[menu.home]]
 name = "Massan"
 pageRef = "/grammar/"
-weight = 10
+weight = 5
+
+[[menu.home]]
+name = "Blog"
+pageRef = "/posts/"
+weight = 15
 
 [[menu.home]]
 name = "Github"

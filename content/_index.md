@@ -7,7 +7,7 @@ layout: landing
 # A Grammar of {{< param "langName" >}} {anchor=false}
 {{< param "langName" >}} is a fictional constructed language (a *conlang*). Working on {{< param "langName" >}} serves as a creative outlet for playing with language and linguistics. This website serves as the grammar for the language, while also documenting my process along the way and share creative works I make in order to use {{< param "langName" >}} not just in theory but in practice.
 
-{{< button href="/grammar" >}}Explore the {{< param "langName" >}} Grammar{{< /button >}}
+{{< button href="/grammar/frontmatter/preface" >}}Explore the {{< param "langName" >}} Grammar{{< /button >}}
 {{< button href="/posts" >}}Read the Blog{{< /button >}}
 
 </div>

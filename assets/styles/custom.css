@@ -32,7 +32,8 @@
   --font-size: 1rem;
 }
 
-html, body {
+html,
+body {
   font-family: 'Fira Sans', 'PT Sans', 'Noto Sans', sans-serif;
 }
 
@@ -40,8 +41,31 @@ html, body {
   line-height: 1.7
 }
 
+.markdown .ortho {
+  line-height: 1.4;
+}
+
 article {
-  counter-reset: gloss;
+  counter-reset: gloss, fig, tab;
+}
+
+figure {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+figure.fig,
+figure.tab {
+  margin: 1.5rem 0;
+  text-align: center;
+}
+
+figure.fig {
+  counter-increment: fig;
+}
+
+figure.tab {
+  counter-increment: tab;
 }
 
 figure.gloss {
@@ -85,10 +109,6 @@ abbr {
   cursor: help;
 }
 
-.markdown .ortho {
-  line-height: 1.4;
-}
-
 figure.gloss .gl-ortho,
 .ortho {
   font-family: 'Massan';
@@ -106,4 +126,32 @@ figure.gloss .gl-rmn {
 
 figure.gloss .gl-trans {
   padding-top: 1.5rem;
+}
+
+figure.fig figcaption,
+figure.tab figcaption,
+figure.tab caption {
+  caption-side: bottom;
+  font-size: 0.9rem;
+}
+
+figure.fig figcaption::before {
+  content: "Figure " counter(fig) ". ";
+  font-weight: bold;
+}
+
+figure.tab figcaption::before {
+  content: "Table " counter(tab) ". ";
+  font-weight: bold;
+}
+
+figure.tab table {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+figure.fig,
+figure.tab,
+figure.gloss {
+  scroll-margin-top: 2rem;
 }

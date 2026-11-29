@@ -2,6 +2,8 @@ Massan Grammar
 
 - Preface: https://nai888.github.io/massan/grammar/frontmatter/preface/
 - Acknowledgments: https://nai888.github.io/massan/grammar/frontmatter/acknowledgments/
+- Phoneme Inventory: https://nai888.github.io/massan/grammar/phonology/phoneme-inventory/
+- Morphological Typology: https://nai888.github.io/massan/grammar/morphological-typology/morphological-typology/
 
 # Preface
 
@@ -66,3 +68,7 @@ Finally, this documents format, layout, and organization have been influenced by
 [^cbagoa]: Becker, Carsten. <cite>A Grammar of Ayeri: Documenting a Fictional Language.</cite> Carsten Becker, 2018. PDF. https://ayeri.de/grammar/.
 [^mptorg]: Pearson, Matt. <cite>The Okuna Reference Grammar</cite>. Matt Pearson, n.d. PDF. http://pearson.conlang.org/.
 
+
+# Phoneme Inventory
+
+# Morphological Typology

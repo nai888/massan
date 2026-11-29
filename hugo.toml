@@ -35,12 +35,10 @@ name = "Github"
 url = "https://github.com/nai888/massan"
 weight = 20
 
-# [[menu.before]]
-
-[[menu.after]]
+[[menu.before]]
 name = "Blog"
 url = "/posts/"
-weight = 5
+weight = 10
 
 [[menu.after]]
 name = "Github"

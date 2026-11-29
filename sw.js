@@ -1,16 +1,29 @@
 const cacheName = self.location.pathname
 const pages = [
 
-  "/massan/posts/beginning/",
+  "/massan/grammar/frontmatter/preface/",
+    "/massan/grammar/frontmatter/",
+    "/massan/grammar/frontmatter/acknowledgments/",
+    "/massan/grammar/ethnography/",
+    "/massan/grammar/phonology/",
+    "/massan/grammar/orthography/",
+    "/massan/grammar/morphological-typology/",
+    "/massan/grammar/grammatical-categories/",
+    "/massan/grammar/syntax/",
+    "/massan/grammar/lexical-operations/",
+    "/massan/grammar/discourse/",
+    "/massan/grammar/sociolinguistic-context/",
+    "/massan/grammar/example-texts/",
+    "/massan/posts/beginning/",
     "/massan/tags/progress/",
     "/massan/tags/site/",
     "/massan/tags/",
     "/massan/",
     "/massan/grammar/",
     "/massan/posts/",
-    "/massan/book.min.dca9c4fd639db6f7e9fabbc046616ff84e7ef15d34f35885301ee96cc97801b7.css",
-  "/massan/en.search-data.min.ed883b825997dd2a0b3af1a8df410e649270602457c03b6eb5a3ad5017690e4a.json",
-  "/massan/en.search.min.9a3fe2545f96c331d0617efdc044ff61cc470a6045c306881fec744f8f68a63e.js",
+    "/massan/book.min.fd5310d65fcfd3bfe7a2582d1ee618b3ce6271964f94737b56819f525a689ffc.css",
+  "/massan/en.search-data.min.7587df98ac968aea948c2ba148169c5e14a83567b8f927aee3c9ab95939d26bc.json",
+  "/massan/en.search.min.d8cbf6303d8b58a16523ca7bcc13e0919537f800c2afc6eb319facaa394375f6.js",
   
 ];
 

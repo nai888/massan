@@ -106,6 +106,8 @@ BookServiceWorker = "precache"
 # (Optional, experimental, default false) Enables a drop-down menu for translations only if a translation is present.
 BookTranslatedOnly = false
 
+langname = "Massan"
+
 # A glossary used for interlinear glosses
 [[params.glossary]]
 abbr = "DIM"

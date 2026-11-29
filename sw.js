@@ -1,17 +1,17 @@
 const cacheName = self.location.pathname
 const pages = [
 
-  "/posts/beginning/",
-    "/tags/blog/",
-    "/tags/interlinear-glossing/",
-    "/tags/progress/",
-    "/tags/",
-    "/",
-    "/grammar/",
-    "/posts/",
-    "/book.min.2207d7efe4f391cbb0dff14ac9cba6f3318c020daa91a53308eb81f453e39891.css",
-  "/en.search-data.min.0392e4a3abff08c875a0c03bd9c197a59b424809bb2b311caf463f101a9a833a.json",
-  "/en.search.min.4d0cd8ed53390f943e8e18cb41005687c0093af0580a79bb685aac27fe1097a2.js",
+  "/massan/posts/beginning/",
+    "/massan/tags/blog/",
+    "/massan/tags/interlinear-glossing/",
+    "/massan/tags/progress/",
+    "/massan/tags/",
+    "/massan/",
+    "/massan/grammar/",
+    "/massan/posts/",
+    "/massan/book.min.2207d7efe4f391cbb0dff14ac9cba6f3318c020daa91a53308eb81f453e39891.css",
+  "/massan/en.search-data.min.a97744695e332af0a60783d3299811363b04cd25b9761f0d31dea13beb991dc9.json",
+  "/massan/en.search.min.ecb51079ec2c2941e53aff834cda686b9d59f48d2af847fa22c8a8c00857a360.js",
   
 ];
 

@@ -1,4 +1,4 @@
-name: Build with Hugo
+name: Build with Hugo and publish to public branch
 
 on:
   push:

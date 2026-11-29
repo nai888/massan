@@ -1,4 +1,4 @@
-baseURL = 'https://massan.iancook.xyz/'
+baseURL = 'https://nai888.github.io/massan/'
 locale = 'en-us'
 title = 'Massan Grammar'
 theme = ['hugo-gloss', 'hugo-book']

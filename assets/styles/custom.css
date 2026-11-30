@@ -57,7 +57,7 @@ table {
   text-align: center;
 }
 
-.markdown table.tab-nowrap-data tr td,
+.markdown table.tab-nowrap-data :not(thead) tr,
 .markdown table.tab-nowrap-headers thead th {
   white-space: nowrap;
 }

@@ -11,15 +11,15 @@ With approximately 21 consonants, {{< param langName >}} has an "average" invent
 [^wals1]: Maddieson, Ian. "Consonant Inventories (V2020.6)." In <cite>The World Atlas of Language Structures Online</cite>, edited by Matthew S. Dryer and Martin Haspelmath. Zenodo, 2013. https://wals.info/chapter/1.
 
 {{< tab name="consonant-inventory" caption="Phonetic Consonant Inventory (allophones in parentheses)" >}}
-  <table class="tab-centered-data tab-centered-headers">
+  <table class="tab-centered-data tab-centered-headers tab-nowrap-data tab-nowrap-headers">
     <thead>
       <tr>
         <th></th>
         <th colspan="2">Bilabial</th>
-        <th colspan="2">Labio&#8209;dental</th>
+        <th colspan="2">Labio-dental</th>
         <th colspan="2">Dental</th>
         <th colspan="2">Alveolar</th>
-        <th colspan="2">Post&#8209;alveolar</th>
+        <th colspan="2">Post-alveolar</th>
         <th colspan="2">Palatal</th>
         <th colspan="2">Velar</th>
         <th colspan="2">Glottal</th>
@@ -159,7 +159,7 @@ With approximately 21 consonants, {{< param langName >}} has an "average" invent
       <td></td>
     </tr>
     <tr>
-      <th>Sibilant&nbsp;Affricate</th>
+      <th>Sibilant Affricate</th>
       <td></td>
       <td></td>
       <td></td>
@@ -178,7 +178,7 @@ With approximately 21 consonants, {{< param langName >}} has an "average" invent
       <td></td>
     </tr>
     <tr>
-      <th>Lateral&nbsp;Affricate</th>
+      <th>Lateral Affricate</th>
       <td></td>
       <td></td>
       <td></td>

@@ -140,52 +140,104 @@ langname = "Massan"
 
 # A glossary used for interlinear glosses
 [[params.glossary]]
-abbr = "INF"
-meaning = "infinitive"
-
-[[params.glossary]]
-abbr = "DIM"
-meaning = "diminutive"
-
-[[params.glossary]]
-abbr = "1SG"
-meaning = "first person singular"
-
-[[params.glossary]]
-abbr = "SG"
-meaning = "singular"
-
-[[params.glossary]]
-abbr = "DET"
-meaning = "determiner"
-
-[[params.glossary]]
-abbr = "NOM"
-meaning = "nominative"
+abbr = "M"
+meaning = "masculine"
 
 [[params.glossary]]
 abbr = "F"
 meaning = "feminine"
 
 [[params.glossary]]
-abbr = "3"
-meaning = "third person"
+abbr = "N"
+meaning = "neuter"
 
 [[params.glossary]]
-abbr = "M"
-meaning = "masculine"
+abbr = "SG"
+meaning = "singular"
+
+[[params.glossary]]
+abbr = "PC"
+meaning = "paucal"
+
+[[params.glossary]]
+abbr = "PL"
+meaning = "plural"
+
+[[params.glossary]]
+abbr = "DIR"
+meaning = "direct"
+
+[[params.glossary]]
+abbr = "IDR"
+meaning = "indirect"
+
+[[params.glossary]]
+abbr = "VOC"
+meaning = "vocative"
 
 [[params.glossary]]
 abbr = "GEN"
 meaning = "genitive"
 
 [[params.glossary]]
-abbr = "ADJ"
-meaning = "adjective"
+abbr = "DAT"
+meaning = "dative"
 
 [[params.glossary]]
-abbr = "AGR"
-meaning = "agreement"
+abbr = "LOC"
+meaning = "locative"
+
+[[params.glossary]]
+abbr = "LAT"
+meaning = "lative"
+
+[[params.glossary]]
+abbr = "ALL"
+meaning = "allative"
+
+[[params.glossary]]
+abbr = "ABL"
+meaning = "Ablative"
+
+[[params.glossary]]
+abbr = "PRO"
+meaning = "prolative"
+
+[[params.glossary]]
+abbr = "INS"
+meaning = "instrumental"
+
+[[params.glossary]]
+abbr = "BEN"
+meaning = "benefactive"
+
+[[params.glossary]]
+abbr = "CAU"
+meaning = "causal"
+
+[[params.glossary]]
+abbr = "COM"
+meaning = "comitative"
+
+[[params.glossary]]
+abbr = "PRV"
+meaning = "privative"
+
+[[params.glossary]]
+abbr = "INF"
+meaning = "infinitive"
+
+[[params.glossary]]
+abbr = "1"
+meaning = "first person"
+
+[[params.glossary]]
+abbr = "2"
+meaning = "second person"
+
+[[params.glossary]]
+abbr = "3"
+meaning = "third person"
 
 [[params.glossary]]
 abbr = "NEG"

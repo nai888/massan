@@ -77,6 +77,7 @@ table {
 
 article {
   counter-reset: gloss, fig, tab;
+  text-align: justify;
 }
 
 figure {

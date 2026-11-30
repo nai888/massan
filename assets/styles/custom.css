@@ -35,6 +35,32 @@ body {
   font-family: "Fira Sans", "PT Sans", "Noto Sans", sans-serif;
 }
 
+/* tables only have horizontal lines */
+table {
+  border-collapse: collapse;
+}
+
+.markdown table tr th,
+.markdown table tr td {
+  border-top: none;
+  border-left: none;
+  border-right: none;
+}
+
+.markdown table :not(thead) tr:last-child th,
+.markdown table :not(thead) tr:last-child td {
+  border-bottom: none;
+}
+
+.markdown table.tab-centered-data tr td {
+  text-align: center;
+}
+
+.markdown table.tab-centered-headers thead th {
+  text-align: center;
+}
+
+/* make sufficient room for the orthography's wider line spacing */
 .markdown {
   line-height: 1.7
 }
@@ -42,6 +68,12 @@ body {
 .markdown .ortho {
   line-height: 1.4;
 }
+
+/*
+ *
+ * Glosses, figures, tables, and references
+ *
+ */
 
 article {
   counter-reset: gloss, fig, tab;

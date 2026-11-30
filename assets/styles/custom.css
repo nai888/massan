@@ -107,7 +107,7 @@ figure.gloss {
 }
 
 figure.gloss::before {
-  content: counter(gloss) ")";
+  content: "(" counter(gloss) ")";
   position: absolute;
   left: 0;
   top: 0;

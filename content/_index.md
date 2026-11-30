@@ -30,5 +30,5 @@ layout: landing
   {{< param "langName" >}} has a consonant inventory inspired by Nahuatl. Nahuatl also inspired other features, like certain verb formations.
 
 - ## Other Inspirations
-  {{< param "langName" >}} has many other real-language inspirations. For example, some of the verb and noun marking is inspired by Austronesian languages.
+  {{< param "langName" >}} has many other real-language inspirations. For example, some of the verb and noun marking is inspired by Austronesian languages such as Tagalog, while the writing system takes influence from languages like Tamil.
 {{% /columns %}}

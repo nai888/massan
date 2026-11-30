@@ -188,10 +188,6 @@ abbr = "LOC"
 meaning = "locative"
 
 [[params.glossary]]
-abbr = "LAT"
-meaning = "lative"
-
-[[params.glossary]]
 abbr = "ALL"
 meaning = "allative"
 
@@ -202,6 +198,10 @@ meaning = "Ablative"
 [[params.glossary]]
 abbr = "PRO"
 meaning = "prolative"
+
+[[params.glossary]]
+abbr = "ESS"
+meaning = "essive"
 
 [[params.glossary]]
 abbr = "INS"

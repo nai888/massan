@@ -179,18 +179,6 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
       <td>-s-et</td>
     </tr>
     <tr>
-      <th>{{< ilgl >}}LAT{{< /ilgl >}}</th>
-      <td>-ł</td>
-      <td>-kił</td>
-      <td>-tił</td>
-      <td>-ił</td>
-      <td>-kił</td>
-      <td>-tił</td>
-      <td>-ił</td>
-      <td>-(i)kił</td>
-      <td>-(i)tił</td>
-    </tr>
-    <tr>
       <th>{{< ilgl >}}ALL{{< /ilgl >}}</th>
       <td>-(l)u/-(l)y</td>
       <td>-ku/-ky</td>
@@ -227,6 +215,18 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
       <td>-ičat/-ičät</td>
     </tr>
     <tr>
+      <th>{{< ilgl >}}ESS{{< /ilgl >}}</th>
+      <td>-(l)an/-(l)än</td>
+      <td>-kan/-kän</td>
+      <td>-tan/-tän</td>
+      <td>-an/-än</td>
+      <td>-kan/-kän</td>
+      <td>-tan/-tän</td>
+      <td>-an/-än</td>
+      <td>-(i)kan/-(i)kän</td>
+      <td>-(i)tan/-(i)tän</td>
+    </tr>
+    <tr>
       <th>{{< ilgl >}}INS{{< /ilgl >}}</th>
       <td>-(l)en</td>
       <td>-ken</td>
@@ -240,15 +240,15 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
     </tr>
     <tr>
       <th>{{< ilgl >}}BEN{{< /ilgl >}}</th>
-      <td>-(l)an/-(l)än</td>
-      <td>-kan/-kän</td>
-      <td>-tan/-tän</td>
-      <td>-an/-än</td>
-      <td>-kan/-kän</td>
-      <td>-tan/-tän</td>
-      <td>-an/-än</td>
-      <td>-(i)kan/-(i)kän</td>
-      <td>-(i)tan/-(i)tän</td>
+      <td>-ł</td>
+      <td>-kił</td>
+      <td>-tił</td>
+      <td>-ił</td>
+      <td>-kił</td>
+      <td>-tił</td>
+      <td>-ił</td>
+      <td>-(i)kił</td>
+      <td>-(i)tił</td>
     </tr>
     <tr>
       <th>{{< ilgl >}}CAU{{< /ilgl >}}</th>
@@ -406,21 +406,6 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
       <td>taposte</td>
     </tr>
     <tr>
-      <th>{{< ilgl >}}LAT{{< /ilgl >}}</th>
-      <td>naihuł</td>
-      <td>naihuqił</td>
-      <td>naihurił</td>
-      <td>maahunił</td>
-      <td>maahunqił</td>
-      <td>maahunrił</td>
-      <td>kysätił</td>
-      <td>kysätiqił</td>
-      <td>kysätił</td>
-      <td>tapoł</td>
-      <td>tappoqił</td>
-      <td>tapporił</td>
-    </tr>
-    <tr>
       <th>{{< ilgl >}}ALL{{< /ilgl >}}</th>
       <td>naihuu</td>
       <td>naihuku</td>
@@ -466,6 +451,21 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
       <td>tappočat</td>
     </tr>
     <tr>
+      <th>{{< ilgl >}}ESS{{< /ilgl >}}</th>
+      <td>naihulan</td>
+      <td>naihuqan</td>
+      <td>naihuran</td>
+      <td>maahunan</td>
+      <td>maahunqan</td>
+      <td>maahunran</td>
+      <td>kysätän</td>
+      <td>kysätiqän</td>
+      <td>kysätän</td>
+      <td>tappolan</td>
+      <td>tappoqan</td>
+      <td>tapporan</td>
+    </tr>
+    <tr>
       <th>{{< ilgl >}}INS{{< /ilgl >}}</th>
       <td>naihulen</td>
       <td>naihuqen</td>
@@ -482,18 +482,18 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
     </tr>
     <tr>
       <th>{{< ilgl >}}BEN{{< /ilgl >}}</th>
-      <td>naihulan</td>
-      <td>naihuqan</td>
-      <td>naihuran</td>
-      <td>maahunan</td>
-      <td>maahunqan</td>
-      <td>maahunran</td>
-      <td>kysätän</td>
-      <td>kysätiqän</td>
-      <td>kysätän</td>
-      <td>tappolan</td>
-      <td>tappoqan</td>
-      <td>tapporan</td>
+      <td>naihuł</td>
+      <td>naihuqił</td>
+      <td>naihurił</td>
+      <td>maahunił</td>
+      <td>maahunqił</td>
+      <td>maahunrił</td>
+      <td>kysätił</td>
+      <td>kysätiqił</td>
+      <td>kysätił</td>
+      <td>tapoł</td>
+      <td>tappoqił</td>
+      <td>tapporił</td>
     </tr>
     <tr>
       <th>{{< ilgl >}}CAU{{< /ilgl >}}</th>

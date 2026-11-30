@@ -49,7 +49,7 @@ Grammatical number in {{< param langName >}} consists of three numbers, all of w
   {{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 
-When a numeral is used to identify the number of a referent noun, the singular is normally used instead of the paucal or plural, even if without the numeral the other forms would be used. Nevertheless, using the other forms in such a situation are not considered ungrammatical.[^wals34]
+When a numeral is used to identify the number of a referent noun, the singular is normally used instead of the paucal or plural, even if without the numeral the other forms would be used. Nevertheless, using the other forms in such a situation is not considered ungrammatical.[^wals34]
 
 [^wals34]: Martin Haspelmath, “Occurrence of Nominal Plurality (V2020.6),” in <cite>The World Atlas of Language Structures Online</cite>, ed. Matthew S. Dryer and Martin Haspelmath, Zenodo, 2013, https://wals.info/chapter/34.
 
@@ -204,15 +204,15 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
     </tr>
     <tr>
       <th>{{< ilgl >}}ABL{{< /ilgl >}}</th>
-      <td>-pa/-pä</td>
-      <td>-wak/-wäk</td>
-      <td>-wat/-wät</td>
-      <td>-pa/-pä</td>
-      <td>-wak/-wäk</td>
-      <td>-wat/-wät</td>
-      <td>-ipa/-ipä</td>
-      <td>-iwak/-iwäk</td>
-      <td>-iwat/-iwät</td>
+      <td>-q</td>
+      <td>-jaq/-jäq</td>
+      <td>-taq/-täq</td>
+      <td>-iq</td>
+      <td>-ijaq/-ijäq</td>
+      <td>-itaq/-itäq</td>
+      <td>-iq</td>
+      <td>-ijaq/-ijäq</td>
+      <td>-itaq/-itäq</td>
     </tr>
     <tr>
       <th>{{< ilgl >}}PRO{{< /ilgl >}}</th>
@@ -276,28 +276,28 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
     </tr>
     <tr>
       <th>{{< ilgl >}}PRV{{< /ilgl >}}</th>
-      <td>-q</td>
-      <td>-jaq/-jäq</td>
-      <td>-taq/-täq</td>
-      <td>-iq</td>
-      <td>-ijaq/-ijäq</td>
-      <td>-itaq/-itäq</td>
-      <td>-iq</td>
-      <td>-ijaq/-ijäq</td>
-      <td>-itaq/-itäq</td>
+      <td>-pa/-pä</td>
+      <td>-pak/-päk</td>
+      <td>-pat/-pät</td>
+      <td>-pa/-pä</td>
+      <td>-pak/-päk</td>
+      <td>-pat/-pät</td>
+      <td>-ipa/-ipä</td>
+      <td>-ipak/-ipäk</td>
+      <td>-ipat/-ipät</td>
     </tr>
   </table>
 {{< /tab >}}
 
-{{< tab name="example-declensions" caption="Example Declensions for ‘naihu’ (Class I), ‘maahun’ (Class II), ‘kysät’ (Class III), and ‘taroł’ (Class IV)" >}}
+{{< tab name="example-declensions" caption="Example Declensions" >}}
   <table class="tab-nowrap-data tab-nowrap-headers">
     <thead>
       <tr>
         <th></th>
-        <th colspan="3">&lsquo;naihu&rsquo; (Class I)</th>
-        <th colspan="3">&lsquo;maahun&rsquo; (Class II)</th>
-        <th colspan="3">&lsquo;kysät&rsquo; (Class III)</th>
-        <th colspan="3">&lsquo;taroł&rsquo; (Class IV)</th>
+        <th colspan="3"><i>naihu</i> &lsquo;wind&rsquo; (Class I)</th>
+        <th colspan="3"><i>maahun</i> &lsquo;river&rsquo; (Class II)</th>
+        <th colspan="3"><i>kysät</i> &lsquo;table&rsquo; (Class III)</th>
+        <th colspan="3"><i>tapoł</i> &lsquo;star&rsquo; (Class IV)</th>
       </tr>
       <tr>
         <th></th>
@@ -326,9 +326,9 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
       <td>kysät</td>
       <td>kysärik</td>
       <td>kysärit</td>
-      <td>taroł</td>
-      <td>tarok</td>
-      <td>tarot</td>
+      <td>tapoł</td>
+      <td>tapok</td>
+      <td>tapot</td>
     </tr>
     <tr>
       <th>{{< ilgl >}}IDR{{< /ilgl >}}</th>
@@ -341,9 +341,9 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
       <td>kysätä</td>
       <td>kysätikä</td>
       <td>kysättä</td>
-      <td>tarola</td>
-      <td>taroka</td>
-      <td>tarota</td>
+      <td>tappola</td>
+      <td>tappoka</td>
+      <td>tappota</td>
     </tr>
     <tr>
       <th>{{< ilgl >}}VOC{{< /ilgl >}}</th>
@@ -356,9 +356,9 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
       <td>kysätö</td>
       <td>kysätikö</td>
       <td>kysättö</td>
-      <td>taroo</td>
-      <td>taroko</td>
-      <td>taroto</td>
+      <td>tappoo</td>
+      <td>tappoko</td>
+      <td>tappoto</td>
     </tr>
     <tr>
       <th>{{< ilgl >}}GEN{{< /ilgl >}}</th>
@@ -371,9 +371,9 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
       <td>kysärin</td>
       <td>kysänryk</td>
       <td>kysänryt</td>
-      <td>taron</td>
-      <td>taroqin</td>
-      <td>tarorin</td>
+      <td>tapon</td>
+      <td>tapoqin</td>
+      <td>taporin</td>
     </tr>
     <tr>
       <th>{{< ilgl >}}DAT{{< /ilgl >}}</th>
@@ -386,9 +386,9 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
       <td>kysätil</td>
       <td>kysälräk</td>
       <td>kysälrät</td>
-      <td>tarol</td>
-      <td>tarolka</td>
-      <td>tarolta</td>
+      <td>tapol</td>
+      <td>tapolka</td>
+      <td>tapolta</td>
     </tr>
     <tr>
       <th>{{< ilgl >}}LOC{{< /ilgl >}}</th>
@@ -401,9 +401,9 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
       <td>kysätes</td>
       <td>kysäsrek</td>
       <td>kysäsret</td>
-      <td>taros</td>
-      <td>taroske</td>
-      <td>taroste</td>
+      <td>tapos</td>
+      <td>taposke</td>
+      <td>taposte</td>
     </tr>
     <tr>
       <th>{{< ilgl >}}LAT{{< /ilgl >}}</th>
@@ -416,9 +416,9 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
       <td>kysätił</td>
       <td>kysätiqił</td>
       <td>kysätił</td>
-      <td>taroł</td>
-      <td>taroqił</td>
-      <td>tarorił</td>
+      <td>tapoł</td>
+      <td>tappoqił</td>
+      <td>tapporił</td>
     </tr>
     <tr>
       <th>{{< ilgl >}}ALL{{< /ilgl >}}</th>
@@ -431,24 +431,24 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
       <td>kysäty</td>
       <td>kysätiky</td>
       <td>kysätty</td>
-      <td>tarolu</td>
-      <td>taroku</td>
-      <td>tarotu</td>
+      <td>tappolu</td>
+      <td>tappoku</td>
+      <td>tappotu</td>
     </tr>
     <tr>
       <th>{{< ilgl >}}ABL{{< /ilgl >}}</th>
-      <td>naihupa</td>
-      <td>naihuwak</td>
-      <td>naihuwat</td>
-      <td>maahumpa</td>
-      <td>maahummak</td>
-      <td>maahummat</td>
-      <td>kysätipä</td>
-      <td>kysätiwäk</td>
-      <td>kysätiwät</td>
-      <td>taropa</td>
-      <td>tarowak</td>
-      <td>tarowat</td>
+      <td>naihuq</td>
+      <td>naihujaq</td>
+      <td>naihuraq</td>
+      <td>maahuniq</td>
+      <td>maahunijaq</td>
+      <td>maahuniraq</td>
+      <td>kysätiq</td>
+      <td>kysätijäq</td>
+      <td>kysätiräq</td>
+      <td>tapoq</td>
+      <td>tappojaq</td>
+      <td>tapporaq</td>
     </tr>
     <tr>
       <th>{{< ilgl >}}PRO{{< /ilgl >}}</th>
@@ -461,9 +461,9 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
       <td>kysätičä</td>
       <td>kysätičäk</td>
       <td>kysätičät</td>
-      <td>taroča</td>
-      <td>taročak</td>
-      <td>taročat</td>
+      <td>tappoča</td>
+      <td>tappočak</td>
+      <td>tappočat</td>
     </tr>
     <tr>
       <th>{{< ilgl >}}INS{{< /ilgl >}}</th>
@@ -476,9 +476,9 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
       <td>kysäten</td>
       <td>kysätiqen</td>
       <td>kysäten</td>
-      <td>tarolen</td>
-      <td>taroqen</td>
-      <td>taroren</td>
+      <td>tappolen</td>
+      <td>tappoqen</td>
+      <td>tapporen</td>
     </tr>
     <tr>
       <th>{{< ilgl >}}BEN{{< /ilgl >}}</th>
@@ -491,9 +491,9 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
       <td>kysätän</td>
       <td>kysätiqän</td>
       <td>kysätän</td>
-      <td>tarolan</td>
-      <td>taroqan</td>
-      <td>taroran</td>
+      <td>tappolan</td>
+      <td>tappoqan</td>
+      <td>tapporan</td>
     </tr>
     <tr>
       <th>{{< ilgl >}}CAU{{< /ilgl >}}</th>
@@ -506,9 +506,9 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
       <td>kysätät</td>
       <td>kysätiqät</td>
       <td>kysätät</td>
-      <td>tarolat</td>
-      <td>taroqat</td>
-      <td>tarorat</td>
+      <td>tappolat</td>
+      <td>tappoqat</td>
+      <td>tapporat</td>
     </tr>
     <tr>
       <th>{{< ilgl >}}COM{{< /ilgl >}}</th>
@@ -521,24 +521,24 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
       <td>kysätewe</td>
       <td>kysätewek</td>
       <td>kysätewet</td>
-      <td>tarowee</td>
-      <td>taroweek</td>
-      <td>taroweet</td>
+      <td>tappowee</td>
+      <td>tappoweek</td>
+      <td>tappoweet</td>
     </tr>
     <tr>
       <th>{{< ilgl >}}PRV{{< /ilgl >}}</th>
-      <td>naihuq</td>
-      <td>naihujaq</td>
-      <td>naihuraq</td>
-      <td>maahuniq</td>
-      <td>maahunijaq</td>
-      <td>maahuniraq</td>
-      <td>kysätiq</td>
-      <td>kysätijäq</td>
-      <td>kysätiräq</td>
-      <td>taroq</td>
-      <td>tarojaq</td>
-      <td>taroraq</td>
+      <td>naihupa</td>
+      <td>naihuwak</td>
+      <td>naihuwat</td>
+      <td>maahumpa</td>
+      <td>maahummak</td>
+      <td>maahummat</td>
+      <td>kysätipä</td>
+      <td>kysätiwäk</td>
+      <td>kysätiwät</td>
+      <td>tappopa</td>
+      <td>tappowak</td>
+      <td>tappowat</td>
     </tr>
   </table>
 {{< /tab >}}

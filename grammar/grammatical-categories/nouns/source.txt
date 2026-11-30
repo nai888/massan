@@ -548,3 +548,195 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
   </table>
 {{< /tab >}}
 
+### Direct
+
+The direct case marks a noun that, generally, is the subject of the verb.[^wikidirect]
+
+[^wikidirect]: "Direct case," <cite>Wikipedia</cite>, December 15, 2025, https://en.wikipedia.org/w/index.php?title=Direct_case&oldid=1327703563.
+
+In clauses where the verb is marked with the agent tricker, the direct case is similar to the nominative and marks the agent or instigator of the verb. With intransitive verbs, this role is the subject (the agent or experiencer) of the verb. With transitive verbs, this role is the agent, actor, or instigator of the action.
+
+{{< gloss >}}
+  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< /gloss >}}
+
+In clauses where the verb is marked with the patient trigger, the direct case is similar to the absolutive and marks the patient or experiencer of the verb. With intransitive verbs, this role is the subject (the patient or experiencer) of the verb. With transitive verbs, this role is the patient, experiencer, or receiver of the action.
+
+{{< gloss >}}
+  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< /gloss >}}
+
+### Indirect
+
+The indirect case marks a noun that, generally, is the object of the verb. The indirect case will generally only be used with transitive verbs.[^wikidirect][^wikitagalog]
+
+[^wikitagalog]: "Tagalog grammar," <cite>Wikipedia</cite>, November 17, 2026, https://en.wikipedia.org/w/index.php?title=Tagalog_grammar&oldid=1386315835#Nouns.
+
+In clauses where the verb is marked with the agent trigger, the indirect case is similar to the accusative and marks the patient, experiencer, or receiver of the action.
+
+{{< gloss >}}
+  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< /gloss >}}
+
+In clauses where the verb is marked with the patient trigger, the indirect case is similar to the ergative and marks the agent, actor, or instigator of the action.
+
+{{< gloss >}}
+  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< /gloss >}}
+
+### Vocative
+
+The vocative case is used to identify the noun (usually a person) being addressed by a statement. It sets forth the identity of the addressee explicitly within a sentence.[^wikivocative]
+
+[^wikivocative]: "Vocative case," <cite>Wikipedia</cite>, November 5, 2026, https://en.wikipedia.org/w/index.php?title=Vocative_case&oldid=1383963460.
+
+{{< gloss name="vocative-false" >}}
+  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< /gloss >}}
+
+{{< gloss name="vocative-true" >}}
+  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< /gloss >}}
+
+Note that in example {{< gref vocative-false >}}, where ________ is declined to the direct case, ________ plays a semantic role within the clause, being the person who has not been met. On the other hand, in example {{< gref vocative-true >}}, where ________ is declined to the vocative case, ________ has no semantic role within the clause, rather being identified as the person being addressed.
+
+### Genitive
+
+The genitive case is used to identify the possessor of another noun. In other words, the genitive declension turns a noun into a modifier of another noun, rather than giving it a set role within the clause.[^wikigenitive]
+
+[^wikigenitive]: "Genitive case," <cite>Wikipedia</cite>, October 25, 2026, https://en.wikipedia.org/w/index.php?title=Genitive_case&oldid=1381820935.
+
+As with other modifiers, the genitive noun normally follows after the noun it modifies.
+
+{{< gloss name="genitive-single" >}}
+  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< /gloss >}}
+
+{{< gloss name="genitive-multiple" >}}
+  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< /gloss >}}
+
+Note how multiple genitive constructions can be stacked atop each other, as in example {{< gref genitive-multiple >}}. The horse in the example sentence is owned by someone's sister, that person being the sister of ________. This example also demonstrates how the genitive does not necessarily always indicate physical possession, but also association or belonging, such as the relationship between siblings.
+
+### Dative
+
+The dative case is used to indicate the indirect object of the verb. Oftentimes this indicates the recipient of a verb that isn't marked with one of the core classes on the verb itself.[^wikidative]
+
+[^wikidative]: "Dative case," <cite>Wikipedia</cite>, November 27, 2026, https://en.wikipedia.org/w/index.php?title=Dative_case&oldid=1388240173.
+
+{{< gloss >}}
+  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< /gloss >}}
+
+This arises any time a transitive verb is conjugated to the causative voice, increasing its valency, or to the antipassive voice while still stating the omitted patient of the action.
+
+{{< gloss >}}
+  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< /gloss >}}
+
+### Locative
+
+The locative case is used to indicate the location of the action.[^wikilocative]
+
+[^wikilocative]: "Locative case," <cite>Wikipedia</cite>, July 8, 2026, https://en.wikipedia.org/w/index.php?title=Locative_case&oldid=1363135993.
+
+{{< gloss >}}
+  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< /gloss >}}
+
+### Allative
+
+The allative case is used to indicate motion to, onto, or toward the marked noun.[^wikiallative]
+
+[^wikiallative]: "Allative case," <cite>Wikipedia</cite>, June 22, 2026, https://en.wikipedia.org/w/index.php?title=Allative_case&oldid=1360644190.
+
+{{< gloss >}}
+  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< /gloss >}}
+
+### Ablative
+
+The ablative case is used to indicate motion away from or out of the marked noun.[^wikiablative]
+
+[^wikiablative]: "Ablative case," <cite>Wikipedia</cite>, November 12, 2025, https://en.wikipedia.org/w/index.php?title=Ablative_case&oldid=1321685716.
+
+{{< gloss >}}
+  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< /gloss >}}
+
+### Prolative
+
+The ablative case is used to indicate motion through, along, or by way of the marked noun.[^wikiprolative]
+
+[^wikiprolative]: "Prolative case," <cite>Wikipedia</cite>, July 1, 2026, https://en.wikipedia.org/w/index.php?title=Prolative_case&oldid=1362022499.
+
+{{< gloss >}}
+  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< /gloss >}}
+
+### Essive
+
+The essive case is used to denote a temporary state of being or character in which the subject was at a given time, similar to the English phrase "as a(n) ____".
+
+{{< gloss >}}
+  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< /gloss >}}
+
+The essive case is also used in a temporal sense with certain time-based nouns like the names of weekdays, time periods, and dates.[^wikiessive]
+
+[^wikiessive]: "Essive case," <cite>Wikipedia</cite>, November 27, 2026, https://en.wikipedia.org/w/index.php?title=Essive_case&oldid=1388360721.
+
+{{< gloss >}}
+  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< /gloss >}}
+
+### Instrumental
+
+The instrumental case is used to indicate the tool or method by which an action takes place.[^wikiinstrumental]
+
+[^wikiinstrumental]: "Instrumental case," <cite>Wikipedia</cite>, November 1, 2026, https://en.wikipedia.org/w/index.php?title=Instrumental_case&oldid=1383130866.
+
+{{< gloss >}}
+  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< /gloss >}}
+
+### Benefactive
+
+The benefactive case is used to indicate the benefactor of an action, typically used where English would use "for", "for the benefit of", or "intended for".[^wikibenefactive]
+
+[^wikibenefactive]: "Benefactive case," <cite>Wikipedia</cite>, September 14, 2026, https://en.wikipedia.org/w/index.php?title=Benefactive_case&oldid=1374819564.
+
+{{< gloss >}}
+  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< /gloss >}}
+
+### Causal
+
+The causal case is used to indicate the marked noun is the cause or reason for an action.[^wikicausal]
+
+[^wikicausal]: "Causative," <cite>Wikipedia</cite>, November 3, 2026, https://en.wikipedia.org/w/index.php?title=Causative&oldid=1383517788#Causal_case.
+
+{{< gloss >}}
+  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< /gloss >}}
+
+### Comitative
+
+The comitative case is used to indicate accompaniment. It is typically used where English would use "with", "in company with", or "together with".[^wikicomitative] Note that in some situations where English would use "with", like in the meaning of "using" or "by means of", {{< param langName >}} will instead use the [instrumental case](#instrumental).
+
+[^wikicomitative]: "Comitative case," <cite>Wikipedia</cite>, March 22, 2026, https://en.wikipedia.org/w/index.php?title=Comitative_case&oldid=1344772662.
+
+{{< gloss >}}
+  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< /gloss >}}
+
+### Privative
+
+The privative case is used to indicate the lack or absence of the marked noun. In English, the corresponding function is expressed by the preposition "without" or by the suffix "-less".[^wikiprivative]
+
+[^wikiprivative]: "Abessive case," <cite>Wikipedia</cite>, June 22, 2026, https://en.wikipedia.org/w/index.php?title=Abessive_case&oldid=1360606472.
+
+{{< gloss >}}
+  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< /gloss >}}
+

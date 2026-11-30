@@ -40,8 +40,8 @@ const pages = [
     "/massan/grammar/",
     "/massan/posts/",
     "/massan/book.min.fdf7fceb8f7dca3fbc4b8e2e553205b717b4e398de4105838a96946ed584d6e3.css",
-  "/massan/en.search-data.min.3cde97aa0b8f4c467d81166f4c6d151e986c89559915e59d21239a256f04baa2.json",
-  "/massan/en.search.min.c63a701683dcfcb14505aeaec9670e0b56180007f0f2d2fe45ba483be5f57688.js",
+  "/massan/en.search-data.min.449655bb4683cfb97e76a887645187bde99ab74dd357cf23dcd8f13341487180.json",
+  "/massan/en.search.min.1d782152f939bcc1d73f8ef3a32a2df2fe177b65785f2066d97fed62fcac0167.js",
   
 ];
 

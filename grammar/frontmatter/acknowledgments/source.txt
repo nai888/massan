@@ -4,6 +4,7 @@ Massan Grammar
 - Acknowledgments: https://nai888.github.io/massan/grammar/frontmatter/acknowledgments/
 - Phoneme Inventory: https://nai888.github.io/massan/grammar/phonology/phoneme-inventory/
 - Morphological Typology: https://nai888.github.io/massan/grammar/morphological-typology/morphological-typology/
+- Nouns: https://nai888.github.io/massan/grammar/grammatical-categories/nouns/
 
 # Acknowledgments
 

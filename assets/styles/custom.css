@@ -80,6 +80,10 @@ article {
   text-align: justify;
 }
 
+.footnotes {
+  text-align: left;
+}
+
 figure {
   max-width: 100%;
   overflow-x: auto;

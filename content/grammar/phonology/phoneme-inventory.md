@@ -6,9 +6,9 @@ weight: 10
 
 ## Consonants
 
-With approximately 21 consonants, {{< param langName >}} has an "average" inventory.[^consonant_inventories] Table {{< ref consonant-inventory >}} shows the full chart of consonant phonemes, along with several allophones enclosed in parentheses. Table {{< ref consonant-romanization >}} shows how these phonemes are romanized and what their allophones are.
+With approximately 21 consonants, {{< param langName >}} has an "average" inventory.[^wals1] Table {{< ref consonant-inventory >}} shows the full chart of consonant phonemes, along with several allophones enclosed in parentheses. Table {{< ref consonant-romanization >}} shows how these phonemes are romanized and what their allophones are.
 
-[^consonant_inventories]: Maddieson, Ian. "Consonant Inventories (V2020.6)." In <cite>The World Atlas of Language Structures Online</cite>, edited by Matthew S. Dryer and Martin Haspelmath. Zenodo, 2013. https://wals.info/chapter/1.
+[^wals1]: Maddieson, Ian. "Consonant Inventories (V2020.6)." In <cite>The World Atlas of Language Structures Online</cite>, edited by Matthew S. Dryer and Martin Haspelmath. Zenodo, 2013. https://wals.info/chapter/1.
 
 {{< tab name="consonant-inventory" caption="Phonetic Consonant Inventory (allophones in parentheses)" >}}
   <table class="tab-centered-data tab-centered-headers">
@@ -211,7 +211,7 @@ With approximately 21 consonants, {{< param langName >}} has an "average" invent
   | [ʔ]   | /ʔ/     | &LeftAngleBracket;<span class="ortho">q</span>&RightAngleBracket; | &LeftAngleBracket;q&RightAngleBracket; | |
   | [s]   | /s/     | &LeftAngleBracket;<span class="ortho">s</span>&RightAngleBracket; | &LeftAngleBracket;s&RightAngleBracket; | |
   | [ʃ]   | /ʃ/     | &LeftAngleBracket;<span class="ortho">š</span>&RightAngleBracket; | &LeftAngleBracket;š&RightAngleBracket; | |
-  | [ç]   | /h/     | &LeftAngleBracket;<span class="ortho">h</span>&RightAngleBracket; | &LeftAngleBracket;h&RightAngleBracket; | /h/ becomes palatalized when following certain high front vowels like /i/ or /y/ |
+  | [ç]   | /h/     | &LeftAngleBracket;<span class="ortho">h</span>&RightAngleBracket; | &LeftAngleBracket;h&RightAngleBracket; | /h/ becomes palatalized when preceding or following certain high front vowels like /i/ or /y/ |
   | [x]   | /h/     | &LeftAngleBracket;<span class="ortho">h</span>&RightAngleBracket; | &LeftAngleBracket;h&RightAngleBracket; | /h/ becomes velarized when following certain back vowels like /a/ or /o/ |
   | [h]   | /h/     | &LeftAngleBracket;<span class="ortho">h</span>&RightAngleBracket; | &LeftAngleBracket;h&RightAngleBracket; | |
   | [w]   | /w/     | &LeftAngleBracket;<span class="ortho">w</span>&RightAngleBracket; | &LeftAngleBracket;w&RightAngleBracket; | |

@@ -6,7 +6,7 @@ weight: 10
 
 ## Consonants
 
-With approximately 21 consonants, {{< param langName >}} has an "average" inventory.[^wals1] Table {{< ref consonant-inventory >}} shows the full chart of consonant phonemes, along with several allophones enclosed in parentheses. Table {{< ref consonant-romanization >}} shows how these phonemes are romanized and what their allophones are.
+With approximately 20 consonants, {{< param langName >}} has an "average" inventory.[^wals1] Table {{< ref consonant-inventory >}} shows the full chart of consonant phonemes, along with several allophones enclosed in parentheses. Table {{< ref consonant-romanization >}} shows how these phonemes are romanized and what their allophones are.
 
 [^wals1]: Maddieson, Ian. "Consonant Inventories (V2020.6)." In <cite>The World Atlas of Language Structures Online</cite>, edited by Matthew S. Dryer and Martin Haspelmath. Zenodo, 2013. https://wals.info/chapter/1.
 
@@ -77,7 +77,7 @@ With approximately 21 consonants, {{< param langName >}} has an "average" invent
       <td></td>
       <td>(ç)</td>
       <td></td>
-      <td>(x)</td>
+      <td></td>
       <td></td>
       <td>h</td>
       <td></td>
@@ -211,8 +211,7 @@ With approximately 21 consonants, {{< param langName >}} has an "average" invent
   | [ʔ]   | /ʔ/     | &LeftAngleBracket;<span class="ortho">q</span>&RightAngleBracket; | &LeftAngleBracket;q&RightAngleBracket; | |
   | [s]   | /s/     | &LeftAngleBracket;<span class="ortho">s</span>&RightAngleBracket; | &LeftAngleBracket;s&RightAngleBracket; | |
   | [ʃ]   | /ʃ/     | &LeftAngleBracket;<span class="ortho">š</span>&RightAngleBracket; | &LeftAngleBracket;š&RightAngleBracket; | |
-  | [ç]   | /h/     | &LeftAngleBracket;<span class="ortho">h</span>&RightAngleBracket; | &LeftAngleBracket;h&RightAngleBracket; | /h/ becomes palatalized when preceding or following certain high front vowels like /i/ or /y/ |
-  | [x]   | /h/     | &LeftAngleBracket;<span class="ortho">h</span>&RightAngleBracket; | &LeftAngleBracket;h&RightAngleBracket; | /h/ becomes velarized when following certain back vowels like /a/ or /o/ |
+  | [ç]   | /h/     | &LeftAngleBracket;<span class="ortho">h</span>&RightAngleBracket; | &LeftAngleBracket;h&RightAngleBracket; | /h/ becomes palatalized when preceded by high front vowels like /i/ or /y/ |
   | [h]   | /h/     | &LeftAngleBracket;<span class="ortho">h</span>&RightAngleBracket; | &LeftAngleBracket;h&RightAngleBracket; | |
   | [w]   | /w/     | &LeftAngleBracket;<span class="ortho">w</span>&RightAngleBracket; | &LeftAngleBracket;w&RightAngleBracket; | |
   | [j]   | /j/     | &LeftAngleBracket;<span class="ortho">j</span>&RightAngleBracket; | &LeftAngleBracket;j&RightAngleBracket; | |
@@ -228,3 +227,31 @@ With approximately 21 consonants, {{< param langName >}} has an "average" invent
 ### Consonant Allophones
 
 Despite its "average" inventory of consonants, there are many more allophones that occur in the language. First, any doubled consonant is realized as a geminated (elongated) consonant.
+
+{{< gloss name="cons-gem" >}}
+  {{< gline free=true >}}<span class="ortho">tappolu</span> <i>tappolu</i> /ˈtapːolu/ &lsquo;to/toward the star' ({{< ilgl >}}star-ALL.SG{{< /ilgl >}}){{< /gline >}}
+{{< /gloss >}}
+
+Thus, example {{< gref cons-gem >}} is realized with a lengthened [pː]. Note that a geminate &LeftAngleBracket;r&RightAngleBracket; changes the pronunciation from a flap/tap [ɾ] to a trill [r].
+
+The remaining consonant allophones occur due to various sound change processes, mostly by assimilation. For example, /n/ becomes velarized when it appears immediately before a /k/.
+
+{{< gloss name="cons-velar-n" >}}
+  {{< gline free=true >}}<span class="ortho">maahunko</span> <i>maahunko</i> [ˈmaː.huŋ.ko] 'O rivers' ({{< ilgl >}}river-VOC.PC{{< /ilgl >}}){{< /gline >}}
+{{< /gloss >}}
+
+As noted above, the letter &LeftAngleBracket;r&RightAngleBracket; can be pronounced as a flap/tap [ɾ] or as a trill [rː]. It can also be pronounced as an approximant [ɹ] depending on the contenxt. When word-initial, word-final, or between two vowels, it is pronounced as a flap/tap. When it is doubled &LeftAngleBracket;rr&RightAngleBracket;, it is trilled. When it takes part in any other kind of consonant cluster, it normally shifts toward being an approximant, although a flap/tap would not be considered incorrect.
+
+{{< gloss name="cons-tapped-r" >}}
+  {{< gline free=true >}}<span class="ortho">kysärit</span> <i>kysärit</i> [ˈky.sæ.ɾyt] &lsquo;the tables' ({{< ilgl >}}table-DIR.PL{{< /ilgl >}}){{< /gline >}}
+{{< /gloss >}}
+
+{{< gloss name="cons-approx-r" >}}
+  {{< gline free=true >}}<span class="ortho">kysänryt</span> <i>kysänryt</i> [ˈky.sæn.ɹyt] 'of the tables' ({{< ilgl >}}table.GEN.PL{{< /ilgl >}}){{< /gline >}}
+{{< /gloss >}}
+
+When a high front vowel (i.e., /i/ or /y/) immediately precedes /h/, the /h/ is palatalized and becomes [ç].
+
+{{< gloss name="cons-palatal-h" >}}
+  {{< gline free=true >}}Example needed{{< /gline >}}
+{{< /gloss >}}

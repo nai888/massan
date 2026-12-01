@@ -381,8 +381,8 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
       <td>naihulka</td>
       <td>naihulta</td>
       <td>maahunil</td>
-      <td>maahunqal</td>
-      <td>maahunral</td>
+      <td>maahunjal</td>
+      <td>maahunnal</td>
       <td>kysäril</td>
       <td>kysälräk</td>
       <td>kysälrät</td>
@@ -396,8 +396,8 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
       <td>naihuske</td>
       <td>naihuste</td>
       <td>maahunes</td>
-      <td>maahunqes</td>
-      <td>maahunres</td>
+      <td>maahunjes</td>
+      <td>maahunnes</td>
       <td>kysäres</td>
       <td>kysäsrek</td>
       <td>kysäsret</td>
@@ -456,8 +456,8 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
       <td>naihuqan</td>
       <td>naihuran</td>
       <td>maahunan</td>
-      <td>maahunqan</td>
-      <td>maahunran</td>
+      <td>maahunjan</td>
+      <td>maahunnan</td>
       <td>kysärän</td>
       <td>kysätiqän</td>
       <td>kysätän</td>
@@ -471,8 +471,8 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
       <td>naihuqen</td>
       <td>naihuren</td>
       <td>maahunen</td>
-      <td>maahunqen</td>
-      <td>maahunren</td>
+      <td>maahunjen</td>
+      <td>maahunnen</td>
       <td>kysären</td>
       <td>kysätiqen</td>
       <td>kysäten</td>
@@ -486,8 +486,8 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
       <td>naihuqił</td>
       <td>naihurił</td>
       <td>maahunił</td>
-      <td>maahunqił</td>
-      <td>maahunrił</td>
+      <td>maahunjił</td>
+      <td>maahunnił</td>
       <td>kysärił</td>
       <td>kysätiqił</td>
       <td>kysätił</td>
@@ -501,8 +501,8 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
       <td>naihuqat</td>
       <td>naihurat</td>
       <td>maahunat</td>
-      <td>maahunqat</td>
-      <td>maahunrat</td>
+      <td>maahunjat</td>
+      <td>maahunnat</td>
       <td>kysärät</td>
       <td>kysätiqät</td>
       <td>kysätät</td>

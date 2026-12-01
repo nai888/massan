@@ -21,8 +21,8 @@ endLevel = 6
 style = "base16-snazzy"
 
 [[menu.home]]
-name = "Massan"
-pageRef = "/grammar/"
+name = "Massan Grammar"
+pageRef = "/grammar/frontmatter/preface"
 weight = 5
 
 [[menu.home]]

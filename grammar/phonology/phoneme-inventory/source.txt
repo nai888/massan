@@ -11,7 +11,7 @@ Massan Grammar
 
 ## Consonants
 
-With approximately 20 consonants, {{< param langName >}} has an "average" inventory.[^wals1] Table {{< ref consonant-inventory >}} shows the full chart of consonant phonemes, along with several allophones enclosed in parentheses. Table {{< ref consonant-romanization >}} shows how these phonemes are romanized and what their allophones are.
+With approximately 16 consonants, {{< param langName >}} has a "moderately small" inventory.[^wals1] Table {{< ref consonant-inventory >}} shows the full chart of consonant phonemes, along with several allophones enclosed in parentheses. Table {{< ref consonant-romanization >}} shows how these phonemes are romanized and what their allophones are.
 
 [^wals1]: Maddieson, Ian. "Consonant Inventories (V2020.6)." In <cite>The World Atlas of Language Structures Online</cite>, edited by Matthew S. Dryer and Martin Haspelmath. Zenodo, 2013. https://wals.info/chapter/1.
 
@@ -252,7 +252,7 @@ As noted above, the letter &LeftAngleBracket;r&RightAngleBracket; can be pronoun
 {{< /gloss >}}
 
 {{< gloss name="cons-approx-r" >}}
-  {{< gline free=true >}}<span class="ortho">kysänryt</span> <i>kysänryt</i> [ˈky.sæn.ɹyt] 'of the tables' ({{< ilgl >}}table.GEN.PL{{< /ilgl >}}){{< /gline >}}
+  {{< gline free=true >}}Example needed{{< /gline >}}
 {{< /gloss >}}
 
 When a high front vowel (i.e., /i/ or /y/) immediately precedes /h/, the /h/ is palatalized and becomes [ç].
@@ -263,7 +263,7 @@ When a high front vowel (i.e., /i/ or /y/) immediately precedes /h/, the /h/ is 
 
 ## Vowels
 
-{{< param langName >}} distinguishes eight vowel qualities, as shown in table {{< ref vowel-chart >}}, giving it a "large" inventory.[^wals2] This means the consonant--vowel ratio is 20:8 or 2.5, which is "moderately low".[^wals3] Additionally, each of the eight vowels can be geminated, and {{< param langName >}} allows nine different diphthongs.
+{{< param langName >}} distinguishes eight vowel qualities, as shown in table {{< ref vowel-chart >}}, giving it a "large" inventory.[^wals2] This means the consonant--vowel ratio is 16:8 or 2.0, which is "moderately low".[^wals3] Additionally, each of the eight vowels can be geminated, and {{< param langName >}} allows 11 different diphthongs.
 
 [^wals2]: Ian Maddieson, "Vowel Quality Inventories (V2020.6)," in <cite>The World Atlas of Language Structures Online</cite>, ed. Matthew S. Dryer and Martin Haspelmath, Zenodo, 2013, https://wals.info/chapter/2.
 [^wals3]: Ian Maddieson, "Consonant-Vowel Ratio (V2020.6)," in <cite>The World Atlas of Language Structures Online</cite>, ed. Matthew S. Dryer and Martin Haspelmath, Zenodo, 2013, https://wals.info/chapter/3.
@@ -291,7 +291,7 @@ Just like consonants, vowels are geminated when they are doubled.
   {{< gline free=true >}}<span class="ortho">naihuu</span> <i>naihuu</i> /ˈnai.huː/ &lsquo;into/toward the wind' ({{< ilgl >}}wind-ALL.SG{{< /ilgl >}}){{< /gline >}}
 {{< /gloss >}}
 
-{{< param langName >}} allows nine diphthongs, including &LeftAngleBracket;ei&RightAngleBracket;, &LeftAngleBracket;öi&RightAngleBracket;, &LeftAngleBracket;äi&RightAngleBracket;, &LeftAngleBracket;oi&RightAngleBracket;, &LeftAngleBracket;ai&RightAngleBracket;, &LeftAngleBracket;öy&RightAngleBracket;, &LeftAngleBracket;äy&RightAngleBracket;, &LeftAngleBracket;ou&RightAngleBracket;, and &LeftAngleBracket;au&RightAngleBracket;. In all diphthongs, the first vowel is always the syllable nucleus and the second vowel is always non-syllabic.
+{{< param langName >}} allows 11 diphthongs, including &LeftAngleBracket;ei&RightAngleBracket;, &LeftAngleBracket;öi&RightAngleBracket;, &LeftAngleBracket;äi&RightAngleBracket;, &LeftAngleBracket;oi&RightAngleBracket;, &LeftAngleBracket;ai&RightAngleBracket;, &LeftAngleBracket;ey&RightAngleBracket;, &LeftAngleBracket;öy&RightAngleBracket;, &LeftAngleBracket;äy&RightAngleBracket;, &LeftAngleBracket;eu&RightAngleBracket;, &LeftAngleBracket;ou&RightAngleBracket;, and &LeftAngleBracket;au&RightAngleBracket;. In all diphthongs, the first vowel is always the syllable nucleus and the second vowel is always non-syllabic.
 
 Any combination of consecutive vowels that is not one of the permissible diphthongs is realized as distinct syllables through hiatus.
 

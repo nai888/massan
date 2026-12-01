@@ -243,7 +243,7 @@ The remaining consonant allophones occur due to various sound change processes, 
 As noted above, the letter &LeftAngleBracket;r&RightAngleBracket; can be pronounced as a flap/tap [ɾ] or as a trill [rː]. It can also be pronounced as an approximant [ɹ] depending on the contenxt. When word-initial, word-final, or between two vowels, it is pronounced as a flap/tap. When it is doubled &LeftAngleBracket;rr&RightAngleBracket;, it is trilled. When it takes part in any other kind of consonant cluster, it normally shifts toward being an approximant, although a flap/tap would not be considered incorrect.
 
 {{< gloss name="cons-tapped-r" >}}
-  {{< gline free=true >}}<span class="ortho">kysärit</span> <i>kysärit</i> [ˈky.sæ.ɾyt] &lsquo;the tables' ({{< ilgl >}}table-DIR.PL{{< /ilgl >}}){{< /gline >}}
+  {{< gline free=true >}}<span class="ortho">kysärit</span> <i>kysärit</i> [ˈky.sæ.ɾit] &lsquo;the tables' ({{< ilgl >}}table-DIR.PL{{< /ilgl >}}){{< /gline >}}
 {{< /gloss >}}
 
 {{< gloss name="cons-approx-r" >}}
@@ -258,7 +258,38 @@ When a high front vowel (i.e., /i/ or /y/) immediately precedes /h/, the /h/ is 
 
 ## Vowels
 
+{{< param langName >}} distinguishes eight vowel qualities, as shown in table {{< ref vowel-chart >}}, giving it a "large" inventory.[^wals2] This means the consonant--vowel ratio is 20:8 or 2.5, which is "moderately low".[^wals3] Additionally, each of the eight vowels can be geminated, and {{< param langName >}} allows nine different diphthongs.
+
+[^wals2]: Ian Maddieson, "Vowel Quality Inventories (V2020.6)," in <cite>The World Atlas of Language Structures Online</cite>, ed. Matthew S. Dryer and Martin Haspelmath, Zenodo, 2013, https://wals.info/chapter/2.
+[^wals3]: Ian Maddieson, "Consonant-Vowel Ratio (V2020.6)," in <cite>The World Atlas of Language Structures Online</cite>, ed. Matthew S. Dryer and Martin Haspelmath, Zenodo, 2013, https://wals.info/chapter/3.
+
 {{< tab name="vowel-chart" caption="Vowel Chart" >}}
   {{< vowel-chart "i e y ø æ u o ɑ" >}}
 {{< /tab >}}
 
+{{< tab name="vowel-romanization" caption="Vowel Romanization" >}}
+  | Phone | Phoneme | Script | Romanization |
+  |:-----:|:-------:|:------:|:------------:|
+  | [i]   | /i/     | &LeftAngleBracket;<span class="ortho">i</span>&RightAngleBracket; | &LeftAngleBracket;i&RightAngleBracket; |
+  | [e]   | /e/     | &LeftAngleBracket;<span class="ortho">e</span>&RightAngleBracket; | &LeftAngleBracket;e&RightAngleBracket; |
+  | [y]   | /y/     | &LeftAngleBracket;<span class="ortho">y</span>&RightAngleBracket; | &LeftAngleBracket;y&RightAngleBracket; |
+  | [ø]   | /ø/     | &LeftAngleBracket;<span class="ortho">ö</span>&RightAngleBracket; | &LeftAngleBracket;ö&RightAngleBracket; |
+  | [æ]   | /æ/     | &LeftAngleBracket;<span class="ortho">ä</span>&RightAngleBracket; | &LeftAngleBracket;ä&RightAngleBracket; |
+  | [u]   | /u/     | &LeftAngleBracket;<span class="ortho">u</span>&RightAngleBracket; | &LeftAngleBracket;u&RightAngleBracket; |
+  | [o]   | /o/     | &LeftAngleBracket;<span class="ortho">o</span>&RightAngleBracket; | &LeftAngleBracket;o&RightAngleBracket; |
+  | [ɑ]   | /a/     | &LeftAngleBracket;<span class="ortho">a</span>&RightAngleBracket; | &LeftAngleBracket;a&RightAngleBracket; |
+{{< /tab >}}
+
+Just like consonants, vowels are geminated when they are doubled.
+
+{{< gloss name="vows-gem" >}}
+  {{< gline free=true >}}<span class="ortho">naihuu</span> <i>naihuu</i> /ˈnai.huː/ &lsquo;into/toward the wind' ({{< ilgl >}}wind-ALL.SG{{< /ilgl >}}){{< /gline >}}
+{{< /gloss >}}
+
+{{< param langName >}} allows nine diphthongs, including &LeftAngleBracket;ei&RightAngleBracket;, &LeftAngleBracket;öi&RightAngleBracket;, &LeftAngleBracket;äi&RightAngleBracket;, &LeftAngleBracket;oi&RightAngleBracket;, &LeftAngleBracket;ai&RightAngleBracket;, &LeftAngleBracket;öy&RightAngleBracket;, &LeftAngleBracket;äy&RightAngleBracket;, &LeftAngleBracket;ou&RightAngleBracket;, and &LeftAngleBracket;au&RightAngleBracket;. In all diphthongs, the first vowel is always the syllable nucleus and the second vowel is always non-syllabic.
+
+Any combination of consecutive vowels that is not one of the permissible diphthongs is realized as distinct syllables through hiatus.
+
+{{< gloss >}}
+  {{< gline free=true >}}Example needed{{< /gline >}}
+{{< /gloss >}}

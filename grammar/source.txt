@@ -385,7 +385,7 @@ Therefore, we will examine each of these areas---phonological fusion, formative 
 
 # Nouns
 
-Nouns in {{< param langName >}} decline to express number and gender and are marked for case to indicate their grammatical role within the clause. Noun affixes are exclusively suffixes.[^wals51] Nouns display no syncretism in case marking or number; all declensional forms are unique.[^wals28]
+Nouns in {{< param langName >}} decline to express number and gender and are marked for case to indicate their grammatical role within the clause. Noun affixes are exclusively suffixes.[^wals51] Nouns display very limited syncretism in case marking or number; nearly all declensional forms are unique, with only a few cases merging in specific cases.[^wals28]
 
 [^wals51]: Matthew S. Dryer, "Position of Case Affixes (V2020.6)," in <cite>The World Atlas of Language Structures Online</cite>, ed. Matthew S. Dryer and Martin Haspelmath, Zenodo, 2013, https://wals.info/chapter/51.
 [^wals28]: Matthew Baerman and Dunstan Brown, "Case Syncretism (V2020.6)," in <cite>The World Atlas of Language Structures Online</cite>, ed. Matthew S. Dryer and Martin Haspelmath, Zenodo, 2013, https://wals.info/chapter/28.
@@ -394,7 +394,7 @@ Nouns in {{< param langName >}} decline to express number and gender and are mar
 
 Common nouns are those that behave in a prototypical way with regards to their morphology and syntax. On the other hand,
 
->[p]roper names are nouns that are used to address and identify particular persons or culturally significant personages or places. Proper names are used to refer to specific indiiduals both speaker and hearer can identify, therefore they do not usually appear with... modifiers, possessors, [identifying] relative clauses, or other devices that render nouns more identifiable.[^dm39]
+>[p]roper names are nouns that are used to address and identify particular persons or culturally significant personages or places. Proper names are used to refer to specific individuals both speaker and hearer can identify, therefore they do not usually appear with... modifiers, possessors, [identifying] relative clauses, or other devices that render nouns more identifiable.[^dm39]
 
 [^dm39]: Thomas Edward Payne, <cite>Describing Morphosyntax: A Guide for Field Linguists</cite> (Cambridge University Press, 1997), 39.
 
@@ -422,7 +422,7 @@ Some nouns are able to change category in certain circumstances. For example, ma
 
 ## Number
 
-Grammatical number in {{< param langName >}} consists of three numbers, all of which are coded on the noun as a suffix.[^wals33] The singular is always used when there is only one of the referent noun, the paucal is used when there are two to five of the referent noun, and hte plural is used when there are more than five of the referent noun.
+Grammatical number in {{< param langName >}} consists of three numbers, all of which are coded on the noun as a suffix.[^wals33] The singular is always used when there is only one of the referent noun, the paucal is used when there are two to five of the referent noun, and the plural is used when there are more than five of the referent noun.
 
 [^wals33]: Matthew S. Dryer, “Coding of Nominal Plurality (V2020.6),” in <cite>The World Atlas of Language Structures Online</cite>, ed. Matthew S. Dryer and Martin Haspelmath, Zenodo, 2013, https://wals.info/chapter/33.
 
@@ -438,7 +438,7 @@ When a numeral is used to identify the number of a referent noun, the singular i
   {{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 
-Most nouns that represent concrete entities are countable, including some words that in English are uncountable like corn, and by default they are used in the singular form unlike English words like pants or glasses. However, many entities that are not easily split into discreet parts like liquids, grains, and certain abstract concepts are uncountable, such as ________. Occasionally, when a word's semantics cover multiple concepts, a word can be variably countable or uncountable; when ________, it is uncountable, but when it is used to mean ________, it is countable and can be made paucal or plural.
+Most nouns that represent concrete entities are countable, including some words that in English are uncountable like corn, and by default they are used in the singular form unlike English words like pants or glasses. However, many entities that are not easily split into discrete parts like liquids, grains, and certain abstract concepts are uncountable, such as ________. Occasionally, when a word's semantics cover multiple concepts, a word can be variably countable or uncountable; when ________, it is uncountable, but when it is used to mean ________, it is countable and can be made paucal or plural.
 
 People's names can also be declined to the paucal or plural number to indicate the associative plural.[^wals36] This form is used to refer to a person and the other people associated with that person. For example, ________ refers to ________ and two to five other people associated with him. Similarly, ________ refers to ________ and the group he is with.
 
@@ -463,7 +463,7 @@ Due to {{< param langName >}}'s phonology and phonotactics, as well as the syste
   | IV | Ending with a consonant that is not valid in a medial coda but does not lenite | ...q, ...ł |
 {{< /tab >}}
 
-If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic -l- is added. Class III nouns geminate if they can; in other cases, they add an epenthetic -i-; and in yet more cases, the suffix is broken apart and one letter is moved prior to the root's final consonant. Class IV nouns drop their word-final consonant before attaching the suffix and thereafter behave like a Class I noun. Note that all suffixes listed in table {{< ref noun-declensions >}} are the underlying forms and are subject to nasal assimilation and consonant gradation as appropriate. See table {{< ref example-declensions >}} for examples of all four noun classes in all declensions.
+If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic -l- is added. Class III nouns geminate if they can; in other cases, they add an epenthetic -i-; and in yet more cases, the suffix is broken apart and one letter is moved prior to the root's final consonant. Class IV nouns drop their word-final consonant (and revert to the underlying strong grade version, if appropriate) before attaching the suffix and thereafter behave like a Class I noun. Note that all suffixes listed in table {{< ref noun-declensions >}} are the underlying forms and are subject to nasal assimilation and consonant gradation as appropriate. See table {{< ref example-declensions >}} for examples of all four noun classes in all declensions.
 
 {{< tab name="noun-declensions" caption="Noun Declensions" >}}
   <table class="tab-nowrap-data tab-nowrap-headers">
@@ -747,11 +747,11 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
       <td>naihuqin</td>
       <td>naihurin</td>
       <td>maahunin</td>
-      <td>maahunqin</td>
-      <td>maahunrin</td>
+      <td>maahunjin</td>
+      <td>maahunnin</td>
       <td>kysärin</td>
-      <td>kysänryk</td>
-      <td>kysänryt</td>
+      <td>kysännyk</td>
+      <td>kysännyt</td>
       <td>tapon</td>
       <td>tapoqin</td>
       <td>taporin</td>
@@ -764,7 +764,7 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
       <td>maahunil</td>
       <td>maahunqal</td>
       <td>maahunral</td>
-      <td>kysätil</td>
+      <td>kysäril</td>
       <td>kysälräk</td>
       <td>kysälrät</td>
       <td>tapol</td>
@@ -779,7 +779,7 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
       <td>maahunes</td>
       <td>maahunqes</td>
       <td>maahunres</td>
-      <td>kysätes</td>
+      <td>kysäres</td>
       <td>kysäsrek</td>
       <td>kysäsret</td>
       <td>tapos</td>
@@ -809,7 +809,7 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
       <td>maahuniq</td>
       <td>maahunijaq</td>
       <td>maahuniraq</td>
-      <td>kysätiq</td>
+      <td>kysäriq</td>
       <td>kysätijäq</td>
       <td>kysätiräq</td>
       <td>tapoq</td>
@@ -839,7 +839,7 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
       <td>maahunan</td>
       <td>maahunqan</td>
       <td>maahunran</td>
-      <td>kysätän</td>
+      <td>kysärän</td>
       <td>kysätiqän</td>
       <td>kysätän</td>
       <td>tappolan</td>
@@ -854,7 +854,7 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
       <td>maahunen</td>
       <td>maahunqen</td>
       <td>maahunren</td>
-      <td>kysäten</td>
+      <td>kysären</td>
       <td>kysätiqen</td>
       <td>kysäten</td>
       <td>tappolen</td>
@@ -869,7 +869,7 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
       <td>maahunił</td>
       <td>maahunqił</td>
       <td>maahunrił</td>
-      <td>kysätił</td>
+      <td>kysärił</td>
       <td>kysätiqił</td>
       <td>kysätił</td>
       <td>tapoł</td>
@@ -884,7 +884,7 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
       <td>maahunat</td>
       <td>maahunqat</td>
       <td>maahunrat</td>
-      <td>kysätät</td>
+      <td>kysärät</td>
       <td>kysätiqät</td>
       <td>kysätät</td>
       <td>tappolat</td>
@@ -930,7 +930,7 @@ The direct case marks a noun that, generally, is the subject of the verb.[^wikid
 
 [^wikidirect]: "Direct case," <cite>Wikipedia</cite>, December 15, 2025, https://en.wikipedia.org/w/index.php?title=Direct_case&oldid=1327703563.
 
-In clauses where the verb is marked with the agent tricker, the direct case is similar to the nominative and marks the agent or instigator of the verb. With intransitive verbs, this role is the subject (the agent or experiencer) of the verb. With transitive verbs, this role is the agent, actor, or instigator of the action.
+In clauses where the verb is marked with the agent trigger, the direct case is similar to the nominative and marks the agent or instigator of the verb. With intransitive verbs, this role is the subject (the agent or experiencer) of the verb. With transitive verbs, this role is the agent, actor, or instigator of the action.
 
 {{< gloss >}}
   {{< gline free=true >}}Examples needed{{< /gline >}}
@@ -1042,7 +1042,7 @@ The ablative case is used to indicate motion away from or out of the marked noun
 
 ### Prolative
 
-The ablative case is used to indicate motion through, along, or by way of the marked noun.[^wikiprolative]
+The prolative case is used to indicate motion through, along, or by way of the marked noun.[^wikiprolative]
 
 [^wikiprolative]: "Prolative case," <cite>Wikipedia</cite>, July 1, 2026, https://en.wikipedia.org/w/index.php?title=Prolative_case&oldid=1362022499.
 

@@ -255,3 +255,10 @@ When a high front vowel (i.e., /i/ or /y/) immediately precedes /h/, the /h/ is 
 {{< gloss name="cons-palatal-h" >}}
   {{< gline free=true >}}Example needed{{< /gline >}}
 {{< /gloss >}}
+
+## Vowels
+
+{{< tab name="vowel-chart" caption="Vowel Chart" >}}
+  {{< vowel-chart "i e y ø æ u o ɑ" >}}
+{{< /tab >}}
+

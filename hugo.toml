@@ -1,7 +1,7 @@
 baseURL = 'https://nai888.github.io/massan/'
 locale = 'en-us'
 title = 'Massan Grammar'
-theme = ['hugo-gloss', 'hugo-ref', 'hugo-book']
+theme = ['hugo-gloss', 'hugo-ref', 'hugo-ipa-vowel-chart', 'hugo-book']
 
 copyright = "Copyright by Ian Cook"
 

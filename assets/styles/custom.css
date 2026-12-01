@@ -196,3 +196,9 @@ figure.tab,
 figure.gloss {
   scroll-margin-top: 2rem;
 }
+
+/* Size the vowel chart */
+
+svg.vowel-chart {
+  max-width: 32rem;
+}

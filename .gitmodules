@@ -7,3 +7,6 @@
 [submodule "themes/hugo-ref"]
 	path = themes/hugo-ref
 	url = https://github.com/nai888/hugo-ref.git
+[submodule "themes/hugo-ipa-vowel-chart"]
+	path = themes/hugo-ipa-vowel-chart
+	url = https://github.com/nai888/hugo-ipa-vowel-chart.git

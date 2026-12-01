@@ -39,7 +39,7 @@ const pages = [
     "/massan/",
     "/massan/grammar/",
     "/massan/posts/",
-    "/massan/book.min.a92187a186906a52b8b43bb5a1ab5f2ee4ce3ed0499ec4e91a4d3df91e609d06.css",
+    "/massan/book.min.6123530d6bede3049b4b5c765684f08d870fa422d369b11a89411fe8ecbd3a39.css",
   "/massan/en.search-data.min.d4162eecd425e0de9a55110d9e9b247ed52ef691af2661ef5ee90a4810232d50.json",
   "/massan/en.search.min.cce05256fd3e738d468df39a630656e54a95f9f54bab21b0c2c23875129b232c.js",
   

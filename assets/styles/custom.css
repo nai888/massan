@@ -35,6 +35,12 @@ body {
   font-family: "Fira Sans", "PT Sans", "Noto Sans", sans-serif;
 }
 
+/* override hugo-book theme for first header spacing */
+.markdown > :first-child,
+.markdown > section:first-child :first-child {
+  margin-top: 3rem;
+}
+
 /* tables only have horizontal lines */
 table {
   border-collapse: collapse;
@@ -69,6 +75,21 @@ table {
 
 .markdown .ortho {
   line-height: 1.4;
+}
+
+/* add more space around footnotes */
+.footnotes {
+  margin-bottom: 3rem;
+  margin-top: 3rem;
+}
+
+/* add more space around the footer elements */
+footer div {
+  margin-bottom: calc(1rem / 2);
+}
+
+.book-copyright {
+  margin-top: 1.5rem;
 }
 
 /*

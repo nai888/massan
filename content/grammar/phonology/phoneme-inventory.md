@@ -50,9 +50,9 @@ With approximately 16 consonants, {{< param langName >}} has a "moderately small
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>t</td>
-      <td></td>
-      <td></td>
       <td></td>
       <td></td>
       <td></td>
@@ -69,11 +69,11 @@ With approximately 16 consonants, {{< param langName >}} has a "moderately small
       <td></td>
       <td></td>
       <td></td>
+      <td></td>
+      <td></td>
       <td>s</td>
       <td></td>
       <td>ʃ</td>
-      <td></td>
-      <td></td>
       <td></td>
       <td>(ç)</td>
       <td></td>

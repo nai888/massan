@@ -22,8 +22,6 @@ Today I set up the project framework, and then spent time figuring out how to ha
   {{% gline line="trans" free=true %}}‘Colloquial language is a part of the human organism and is not less complicated than it.’ &mdash;Wittgenstein{{% /gline %}}
 {{< /gloss >}}
 
-I thought I was going to need to build similar shortcodes to handle footnotes, but that seems to be taken care of[^footnotes].
+I thought I was going to need to build similar shortcodes to handle footnotes, but that seems to be taken care of.[^footnotes]
 
 [^footnotes]: Hugo uses Goldmark for rendering, and includes certain extensions by default, [including footnotes](https://gohugo.io/configuration/markup/#footnote).
-
-I also created a series of Hugo shortcodes very similar to those used for the interlinear glosses that are more generic, used to number figures and tables. I've similarly published them as a Hugo theme [here](https://github.com/nai888/hugo-ref).

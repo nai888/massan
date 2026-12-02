@@ -1,7 +1,7 @@
 ---
 title: "Nouns Phonology and Vowel Chart"
 date: 2026-11-30
-tags: [progress, site, Hugo, shortcodes, theme]
+tags: [progress, site, Hugo, shortcodes, theme, lexicon]
 params:
   # bookComments: false
   # bookSearchExclude: false

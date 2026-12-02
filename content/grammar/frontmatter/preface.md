@@ -28,7 +28,7 @@ This site uses several linguistics conventions to clarify meaning. Any reference
 Many short examples are provided in one single line.
 
 {{< gloss name="inline" >}}
-  {{< gline free=true >}}**<span class="ortho">šek</span>** <i>šek</i> /ʃek/ 'ran' ({{< ilgl >}}run-IND.PST.PFV{{< /ilgl >}}){{< /gline >}}
+  {{< gline free=true >}}<span class="ortho">iinte</span> <i>iinte</i> /ˈiːn.te/ 'bird' ({{< ilgl >}}bird-DIR.SG{{< /ilgl >}}){{< /gline >}}
 {{< /gloss >}}
 
 Longer examples are usually provided with a multi-line, or interlinear, gloss. In these examples, the first lines present the text in {{< param langName >}}, one in its script and one using the romanization. There may be a line that indicates the pronunciation. After this, the text is broken into its component morphemes, and the following line provides a morpheme-by-morpheme gloss. The final line provides an English translation of the example phrase or sentence.

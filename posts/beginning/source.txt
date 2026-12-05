@@ -5,6 +5,7 @@ Massan Grammar
 - Phoneme Inventory: https://nai888.github.io/massan/grammar/phonology/phoneme-inventory/
 - Morphological Typology: https://nai888.github.io/massan/grammar/morphological-typology/morphological-typology/
 - Nouns: https://nai888.github.io/massan/grammar/grammatical-categories/nouns/
+- Numerals: https://nai888.github.io/massan/grammar/grammatical-categories/numerals/
 
 
 In the past, the grammars I've created have been built using TeX (XeLaTeX, to be precise). However, inspired by some issues getting packages to work on my current OS, I'm going to try building it as a website instead.

@@ -5,6 +5,7 @@ Massan Grammar
 - Phoneme Inventory: https://nai888.github.io/massan/grammar/phonology/phoneme-inventory/
 - Morphological Typology: https://nai888.github.io/massan/grammar/morphological-typology/morphological-typology/
 - Nouns: https://nai888.github.io/massan/grammar/grammatical-categories/nouns/
+- Numerals: https://nai888.github.io/massan/grammar/grammatical-categories/numerals/
 
 
 Today I built out a series of Hugo shortcodes that compliments the glossing shortcodes I built [yesterday](./beginning.md). The shortcodes I built today are more generic, used to number and reference figures and tables. Figure {{< ref example >}} is an example of what this can look like.

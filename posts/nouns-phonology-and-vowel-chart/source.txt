@@ -5,6 +5,7 @@ Massan Grammar
 - Phoneme Inventory: https://nai888.github.io/massan/grammar/phonology/phoneme-inventory/
 - Morphological Typology: https://nai888.github.io/massan/grammar/morphological-typology/morphological-typology/
 - Nouns: https://nai888.github.io/massan/grammar/grammatical-categories/nouns/
+- Numerals: https://nai888.github.io/massan/grammar/grammatical-categories/numerals/
 
 
 Today I built out much more of the skeleton of the site, and I added a lot of information to the phonology and nouns.

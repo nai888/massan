@@ -68,6 +68,10 @@ table {
   white-space: nowrap;
 }
 
+.markdown table .tab-right {
+  text-align: right;
+}
+
 /* make sufficient room for the orthography's wider line spacing */
 .markdown {
   line-height: 1.7
@@ -179,10 +183,8 @@ figure.gloss .gl-ortho,
   font-family: 'Massan';
 }
 
-figure.gloss .gl-ortho,
 figure.gloss .gl-source {
   padding-bottom: 1.5rem;
-  font-weight: bold;
 }
 
 figure.gloss .gl-rmn {
@@ -191,6 +193,14 @@ figure.gloss .gl-rmn {
 
 figure.gloss .gl-trans {
   padding-top: 1.5rem;
+}
+
+figure.gloss .gl-trans::before {
+  content: '‘'
+}
+
+figure.gloss .gl-trans::after {
+  content: '’'
 }
 
 figure.fig figcaption,

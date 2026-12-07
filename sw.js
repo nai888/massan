@@ -20,7 +20,7 @@ const pages = [
     "/massan/grammar/phonology/prosody/",
     "/massan/grammar/sociolinguistic-context/names/",
     "/massan/grammar/phonology/",
-    "/massan/grammar/grammatical-categories/modifiers/",
+    "/massan/grammar/grammatical-categories/adjectives/",
     "/massan/grammar/orthography/",
     "/massan/grammar/grammatical-categories/numerals/",
     "/massan/grammar/morphological-typology/",
@@ -49,8 +49,8 @@ const pages = [
     "/massan/grammar/",
     "/massan/posts/",
     "/massan/book.min.8d2fa7652e15722ec7147d63af8e9da28f221a0db16220fa52aefd27de6ad378.css",
-  "/massan/en.search-data.min.48833bb1f6d018e5af81b478849542ef9683569e0705bf6d70dc995ce6cbd8e2.json",
-  "/massan/en.search.min.ef6592a1916f6372a3aa9c5874e0dababc8f4593216ce97ecda7e3c570ae7d20.js",
+  "/massan/en.search-data.min.06c0b93af41d4ce4fe77bdddb1010114148a45720d91f56d0c85575705fc561a.json",
+  "/massan/en.search.min.0e0124ca8335114072e0a6ae1a4aa4950378d1d93a809b6d8238562838c9b8da.js",
   
 ];
 

@@ -21,7 +21,7 @@ An adjective agrees with its referent noun across three categories.
   {{< gline line="source rmn" free=true >}}ošor sopa{{< /gline >}}
   {{< gline line="rmn" >}}ošor sop-a{{< /gline >}}
   {{< gline line="ipa" >}}/ˈo.ʃor ˈso.pa/{{< /gline >}}
-  {{< gline line="gloss" >}}leaf.SG.DR big-N.SG.DIR{{< /gline >}}
+  {{< gline line="gloss" >}}leaf.SG.DR big.N.SG.DIR{{< /gline >}}
   {{< gline line="trans" free=true >}}the big leaf{{< /gline >}}
 {{< /gloss >}}
 
@@ -30,25 +30,25 @@ An adjective agrees with its referent noun across three categories.
   {{< gline line="source rmn" free=true >}}iinteka sopeja{{< /gline >}}
   {{< gline line="rmn" >}}iinte-ka sop-eja{{< /gline >}}
   {{< gline line="ipa" >}}/ˈiːn.te.ka ˈso.pe.ja/{{< /gline >}}
-  {{< gline line="gloss" >}}bird.PC.IDR big.F.PC.IDR{{< /gline >}}
+  {{< gline line="gloss" >}}bird-PC.IDR big-F.PC.IDR{{< /gline >}}
   {{< gline line="trans" free=true >}}a few large birds{{< /gline >}}
 {{< /gloss >}}
 
 {{< gloss name="adj-pl-loc" >}}
   {{< gline line="ortho" free=true >}}<span class="ortho">maahunnes sopece</span>{{< /gline >}}
   {{< gline line="source rmn" free=true >}}maahunnes sopece{{< /gline >}}
-  {{< gline line="rmn" >}}maahunnes sopece{{< /gline >}}
+  {{< gline line="rmn" >}}maahun-nes sop-ece{{< /gline >}}
   {{< gline line="ipa" >}}/ˈmaː.hun.nes ˈso.pe.tse/{{< /gline >}}
-  {{< gline line="gloss" >}}river.PL.LOC big.N.PL.LOC{{< /gline >}}
+  {{< gline line="gloss" >}}river-PL.LOC big-N.PL.LOC{{< /gline >}}
   {{< gline line="trans" free=true >}}in the big rivers{{< /gline >}}
 {{< /gloss >}}
 
 {{< gloss name="adj-sg-all" >}}
   {{< gline line="ortho" free=true >}}<span class="ortho">kysäty sopou</span>{{< /gline >}}
   {{< gline line="source rmn" free=true >}}kysäty sopou{{< /gline >}}
-  {{< gline line="rmn" >}}kysäty sopou{{< /gline >}}
+  {{< gline line="rmn" >}}kysät-y sop-ou{{< /gline >}}
   {{< gline line="ipa" >}}/ˈky.sæ.ty ˈso.pou/{{< /gline >}}
-  {{< gline line="gloss" >}}table.SG.ALL big.N.SG.ALL{{< /gline >}}
+  {{< gline line="gloss" >}}table-SG.ALL big-N.SG.ALL{{< /gline >}}
   {{< gline line="trans" free=true >}}toward the big table{{< /gline >}}
 {{< /gloss >}}
 

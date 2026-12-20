@@ -152,7 +152,7 @@ The declension of a back-harmony stem is given in table {{< ref adj-declension-b
       <td>sopei</td>
       <td>sopou</td>
       <td>sopuku</td>
-      <td>sopiju</td>
+      <td>sopije</td>
       <td>sopoohu</td>
       <td>sopuru</td>
       <td>sopasu</td>
@@ -196,7 +196,7 @@ The declension of a back-harmony stem is given in table {{< ref adj-declension-b
     </tr>
     <tr>
       <th>{{< ilgl >}}INS{{< /ilgl >}}</th>
-      <td>sopuen</td>
+      <td>sopaun</td>
       <td>sowiin</td>
       <td>soween</td>
       <td>sopuwen</td>
@@ -341,7 +341,7 @@ The declension of a back-harmony stem is given in table {{< ref adj-declension-b
       <td>mäkei</td>
       <td>mäköy</td>
       <td>mäkyky</td>
-      <td>mäkijy</td>
+      <td>mäkije</td>
       <td>mäkööhy</td>
       <td>mäkyry</td>
       <td>mäkäsy</td>
@@ -385,7 +385,7 @@ The declension of a back-harmony stem is given in table {{< ref adj-declension-b
     </tr>
     <tr>
       <th>{{< ilgl >}}INS{{< /ilgl >}}</th>
-      <td>mäkyen</td>
+      <td>mäkäyn</td>
       <td>mäqiin</td>
       <td>mäqeen</td>
       <td>mäkywen</td>
@@ -530,7 +530,7 @@ The declension of a back-harmony stem is given in table {{< ref adj-declension-b
       <td>lometei</td>
       <td>lometou</td>
       <td>lometuku</td>
-      <td>lometiju</td>
+      <td>lometije</td>
       <td>lometoohu</td>
       <td>lometuru</td>
       <td>lometasu</td>
@@ -574,7 +574,7 @@ The declension of a back-harmony stem is given in table {{< ref adj-declension-b
     </tr>
     <tr>
       <th>{{< ilgl >}}INS{{< /ilgl >}}</th>
-      <td>lometuen</td>
+      <td>lometaun</td>
       <td>lomeriin</td>
       <td>lomereen</td>
       <td>lometuwen</td>

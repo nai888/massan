@@ -49,8 +49,8 @@ const pages = [
     "/massan/grammar/",
     "/massan/posts/",
     "/massan/book.min.8d2fa7652e15722ec7147d63af8e9da28f221a0db16220fa52aefd27de6ad378.css",
-  "/massan/en.search-data.min.1fa24c481e7c06977dfc7264deff82fabb918aca3837e0ca007d8e451c0b500b.json",
-  "/massan/en.search.min.59f5e493c3ea8d10e7f578c2d66e963743fa66d6279ff0392fcc380199805413.js",
+  "/massan/en.search-data.min.e929e090cfdeae4b3139a80ed2be0a469db917536a60139ce1f51dc67256afae.json",
+  "/massan/en.search.min.22e2cb46bf31e7ca01396173af643d7bf0e6106bb42a9d7442454fbe4ff5b219.js",
   
 ];
 

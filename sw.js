@@ -34,12 +34,15 @@ const pages = [
     "/massan/grammar/sociolinguistic-context/",
     "/massan/grammar/example-texts/",
     "/massan/tags/Lexember/",
-    "/massan/posts/lexember-2026-day-1/",
+    "/massan/posts/lexember-2026-day-20-and-phonotactics/",
     "/massan/tags/lexicon/",
+    "/massan/tags/progress/",
     "/massan/tags/",
+    "/massan/posts/lexember-2026-day-06-and-adjectives/",
+    "/massan/posts/lexember-2026-day-05-and-numerals/",
+    "/massan/posts/lexember-2026-day-01/",
     "/massan/tags/Hugo/",
     "/massan/posts/nouns-phonology-and-vowel-chart/",
-    "/massan/tags/progress/",
     "/massan/tags/shortcodes/",
     "/massan/tags/site/",
     "/massan/tags/theme/",
@@ -49,8 +52,8 @@ const pages = [
     "/massan/grammar/",
     "/massan/posts/",
     "/massan/book.min.8d2fa7652e15722ec7147d63af8e9da28f221a0db16220fa52aefd27de6ad378.css",
-  "/massan/en.search-data.min.36475227833552848173520ec6187b349457c3d896ea922866c234fd4b4d2e52.json",
-  "/massan/en.search.min.87060340f62cad15a823c5b66b18a5d2d4930071bcb939b5dc91865df841c6cd.js",
+  "/massan/en.search-data.min.ce83d617ad05607f2776683fdba07230cf3e4c5848f5397df6b53f5de31ed004.json",
+  "/massan/en.search.min.5537a5fa1d31fb3f94062b0164e87a063a80c2d755622643845ec22b37820771.js",
   
 ];
 

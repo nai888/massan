@@ -262,3 +262,103 @@ meaning = "perfective"
 [[params.glossary]]
 abbr = "PRG"
 meaning = "progressive"
+
+[[params.glossary]]
+abbr = "AT"
+meaning = "agent trigger"
+
+[[params.glossary]]
+abbr = "PT"
+meaning = "patient trigger"
+
+[[params.glossary]]
+abbr = "EXCL"
+meaning = "exclusive"
+
+[[params.glossary]]
+abbr = "INCL"
+meaning = "inclusive"
+
+[[params.glossary]]
+abbr = "CAUS"
+meaning = "causative"
+
+[[params.glossary]]
+abbr = "APPL"
+meaning = "applicative"
+
+[[params.glossary]]
+abbr = "REFL"
+meaning = "reflexive"
+
+[[params.glossary]]
+abbr = "RECP"
+meaning = "reciprocal"
+
+[[params.glossary]]
+abbr = "ACT"
+meaning = "active"
+
+[[params.glossary]]
+abbr = "PASS"
+meaning = "passive"
+
+[[params.glossary]]
+abbr = "ANTIP"
+meaning = "antipassive"
+
+[[params.glossary]]
+abbr = "PLUR"
+meaning = "pluractional"
+
+[[params.glossary]]
+abbr = "EVT"
+meaning = "event"
+
+[[params.glossary]]
+abbr = "HAB"
+meaning = "habitual"
+
+[[params.glossary]]
+abbr = "EXCL"
+meaning = "exclusive"
+
+[[params.glossary]]
+abbr = "FUT"
+meaning = "future"
+
+[[params.glossary]]
+abbr = "IMP"
+meaning = "imperative"
+
+[[params.glossary]]
+abbr = "INT"
+meaning = "interrogative"
+
+[[params.glossary]]
+abbr = "SBJV"
+meaning = "subjunctive"
+
+[[params.glossary]]
+abbr = "COND"
+meaning = "conditional"
+
+[[params.glossary]]
+abbr = "TENT"
+meaning = "tentative"
+
+[[params.glossary]]
+abbr = "POT"
+meaning = "potential"
+
+[[params.glossary]]
+abbr = "PERM"
+meaning = "permissive"
+
+[[params.glossary]]
+abbr = "NEC"
+meaning = "necessitative"
+
+[[params.glossary]]
+abbr = "TOWARD"
+meaning = "toward"

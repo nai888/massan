@@ -1343,7 +1343,7 @@ The privative case is used to indicate the lack or absence of the marked noun. I
       <td><span class="ortho">poł</span> <i>poł</i></td>
       <td><span class="ortho">wik</span> <i>wik</i></td>
       <td><span class="ortho">pah</span> <i>pah</i></td>
-      <td><span class="ortho">wär</span> <i>wär</i></td>
+      <td><span class="ortho">wär</span> <i>wäs</i></td>
     </tr>
     <tr>
       <th>{{< ilgl >}}2{{< /ilgl >}}</th>
@@ -1374,6 +1374,7 @@ The privative case is used to indicate the lack or absence of the marked noun. I
 
 - A personal pronoun can be turned into a substantive alienable possessive pronoun by adding <i>-ar/-är</i> to the root. For example <i>čiq</i> 'she' &rarr; <i>čiqar</i> 'hers'.
 - A personal pronoun can be turned into a substantive inalienable possessive pronoun by adding <i>-aar/-äär</i> to the root. For example <i>čiq</i> 'she' &rarr; <i>čiqaar</i> 'hers'.
+- In both of the above cases, if this would create an illegal vowel combination, an epenthetic <i>-l-</i> is inserted. For example, <i>nuu</i> 'you' (plural) &rarr; <i>nuular</i> 'yours' (plural).
 
 # Adjectives
 

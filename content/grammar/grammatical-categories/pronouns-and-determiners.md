@@ -1,4 +1,4 @@
----
+b---
 weight: 20
 ---
 
@@ -24,7 +24,7 @@ weight: 20
       <td><span class="ortho">poł</span> <i>poł</i></td>
       <td><span class="ortho">wik</span> <i>wik</i></td>
       <td><span class="ortho">pah</span> <i>pah</i></td>
-      <td><span class="ortho">wär</span> <i>wäs</i></td>
+      <td><span class="ortho">wäs</span> <i>wäs</i></td>
     </tr>
     <tr>
       <th>{{< ilgl >}}2{{< /ilgl >}}</th>

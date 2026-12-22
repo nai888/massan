@@ -624,12 +624,12 @@ For full self-action, use the reflexive or reciprocal voice.
   | Infinitive | Suffix | Use | Example |
   |------------|--------|-----|---------|
   | First | <i>-ta/-tä</i> | 'to V', the action itself | <i>kapota</i> 'to carry' |
-  | Second | <i>-wa/-wä</i> | participle | <i>kapowa</i> 'carrying, carried' |
+  | Second | <i>-lle-</i> | participle | <i>kapowa</i> 'carrying, carried' |
   | Third | <i>-mis</i> | gerundive | <i>kapomis</i> 'carrying (as a thing)' |
 {{< /tab >}}
 
 - The **first infinitive** is the dictionary form of the verb.
-- The **second infinitive** is a participle. It can take tense, aspect, and mood suffixes. It then agrees like an [adjective](../grammatical-categories/adjectives.md) in gender, number, and case. The masculine singular direct, for example, is <i>kapowes</i>.
+- The **second infinitive** is a participle. It can take tense, aspect, and mood suffixes. It then agrees like an [adjective](../grammatical-categories/adjectives.md) in gender, number, and case. It can trigger gradation in the preceding consonant. The masculine singular direct, for example, is <i>kawolles</i>.
 - The **third infinitive** behaves like a Class II noun in the singular. It takes the [noun case endings](../grammatical-categories/nouns.md#case): <i>kapomis</i> in the instrumental is <i>kapomisen</i> 'with carrying'.
 
 Infinitives can take a **patient marker**, built from the one-argument shapes. A short vowel means that the patient is not triggered. A long vowel means that it is. For example, <span class="ortho">kapotanuk</span> <i>kapotanuk</i> &lsquo;to carry them&rsquo; ({{< ilgl >}}carry-INF-PC.M.AT{{< /ilgl >}}), while <span class="ortho">kapotanuuk</span> <i>kapotanuuk</i> means the same, but with the patient trigger ({{< ilgl >}}carry-INF-PC.M.PT{{< /ilgl >}}).

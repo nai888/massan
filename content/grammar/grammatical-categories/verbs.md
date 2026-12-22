@@ -614,7 +614,7 @@ For full self-action, use the reflexive or reciprocal voice.
   | Infinitive | Suffix | Use | Example |
   |------------|--------|-----|---------|
   | First | <i>-ta/-tä</i> | 'to V', the action itself | <i>kapota</i> 'to carry' |
-  | Second | <i>-lle-</i> | participle | <i>kapowa</i> 'carrying, carried' |
+  | Second | <i>-lle-</i> | participle | <i>kawolle</i> 'carrying, carried' |
   | Third | <i>-mis</i> | gerundive | <i>kapomis</i> 'carrying (as a thing)' |
 {{< /tab >}}
 

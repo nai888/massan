@@ -232,11 +232,11 @@ abbr = "INF"
 meaning = "infinitive"
 
 [[params.glossary]]
-abbr = "PTC"
+abbr = "PTCP"
 meaning = "participle"
 
 [[params.glossary]]
-abbr = "GRN"
+abbr = "GER"
 meaning = "gerundive"
 
 [[params.glossary]]

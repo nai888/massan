@@ -1,5 +1,5 @@
 ---
-title: "Lexember 2026 Day 20 and Phonotactics"
+title: "Lexember 2026 Day 20, Phonotactics, and Pronouns"
 date: 2026-12-20T14:56:04-06:00
 tags: [Lexember, lexicon, progress]
 params:

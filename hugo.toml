@@ -232,6 +232,14 @@ abbr = "INF"
 meaning = "infinitive"
 
 [[params.glossary]]
+abbr = "PTC"
+meaning = "participle"
+
+[[params.glossary]]
+abbr = "GRN"
+meaning = "gerundive"
+
+[[params.glossary]]
 abbr = "1"
 meaning = "first person"
 

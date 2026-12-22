@@ -6,10 +6,10 @@ Massan Grammar
 - Phonotactics: https://nai888.github.io/massan/grammar/phonology/phonotactics/
 - Morphological Typology: https://nai888.github.io/massan/grammar/morphological-typology/morphological-typology/
 - Nouns: https://nai888.github.io/massan/grammar/grammatical-categories/nouns/
-- Pronouns and Determiners: https://nai888.github.io/massan/grammar/grammatical-categories/pronouns-and-determiners/
 - Verbs: https://nai888.github.io/massan/grammar/grammatical-categories/verbs/
 - Adjectives: https://nai888.github.io/massan/grammar/grammatical-categories/adjectives/
 - Numerals: https://nai888.github.io/massan/grammar/grammatical-categories/numerals/
+- Pronouns and Determiners: https://nai888.github.io/massan/grammar/grammatical-categories/pronouns-and-determiners/
 
 
 # Nouns

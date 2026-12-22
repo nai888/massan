@@ -6,11 +6,14 @@ Massan Grammar
 - Phonotactics: https://nai888.github.io/massan/grammar/phonology/phonotactics/
 - Morphological Typology: https://nai888.github.io/massan/grammar/morphological-typology/morphological-typology/
 - Nouns: https://nai888.github.io/massan/grammar/grammatical-categories/nouns/
-- Pronouns and Determiners: https://nai888.github.io/massan/grammar/grammatical-categories/pronouns-and-determiners/
 - Verbs: https://nai888.github.io/massan/grammar/grammatical-categories/verbs/
 - Adjectives: https://nai888.github.io/massan/grammar/grammatical-categories/adjectives/
 - Numerals: https://nai888.github.io/massan/grammar/grammatical-categories/numerals/
+- Pronouns and Determiners: https://nai888.github.io/massan/grammar/grammatical-categories/pronouns-and-determiners/
 
+b---
+weight: 20
+---
 
 {{< tab name="personal-pronouns" caption="Personal Pronouns" >}}
   <table class="tab-nowrap-data tab-nowrap-headers">
@@ -34,7 +37,7 @@ Massan Grammar
       <td><span class="ortho">poł</span> <i>poł</i></td>
       <td><span class="ortho">wik</span> <i>wik</i></td>
       <td><span class="ortho">pah</span> <i>pah</i></td>
-      <td><span class="ortho">wär</span> <i>wäs</i></td>
+      <td><span class="ortho">wäs</span> <i>wäs</i></td>
     </tr>
     <tr>
       <th>{{< ilgl >}}2{{< /ilgl >}}</th>

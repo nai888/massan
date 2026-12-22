@@ -10,7 +10,6 @@ const pages = [
     "/massan/grammar/sociolinguistic-context/conceptual-metaphors/",
     "/massan/grammar/frontmatter/",
     "/massan/grammar/frontmatter/acknowledgments/",
-    "/massan/grammar/grammatical-categories/pronouns-and-determiners/",
     "/massan/grammar/lexical-operations/derivation/",
     "/massan/grammar/morphological-typology/morphological-processes/",
     "/massan/grammar/phonology/phonotactics/",
@@ -50,11 +49,12 @@ const pages = [
     "/massan/posts/figures-and-tables-in-hugo/",
     "/massan/posts/beginning/",
     "/massan/",
+    "/massan/grammar/grammatical-categories/pronouns-and-determiners/",
     "/massan/grammar/",
     "/massan/posts/",
     "/massan/book.min.3bd73aa7fe3de0e17f362f90e9bec76fe03b34207e77ba16e7f83aee5c51bdb1.css",
-  "/massan/en.search-data.min.68da12dfdb7bfda6d95c1b89c06a4637d506d1b9dfef851e13805ce531915124.json",
-  "/massan/en.search.min.d35db135a77ac27e25de9ed54bc2327c148d2c1d26528e7cb771eb8685872412.js",
+  "/massan/en.search-data.min.d2850787e39ecacdd0e961e9ba315bc6da653a08dd4bf2798043848aacdebece.json",
+  "/massan/en.search.min.d21e117cbaa758d92af8d49433ed3de6911010e79fc3e6483230817fd9555e41.js",
   
 ];
 

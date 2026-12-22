@@ -191,7 +191,7 @@ figure.gloss .gl-rmn {
   font-style: italic;
 }
 
-figure.gloss .gl-trans {
+figure.gloss :nth-child(1 of .gl-trans) {
   padding-top: 1.5rem;
 }
 

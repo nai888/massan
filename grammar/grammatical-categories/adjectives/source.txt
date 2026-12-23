@@ -290,8 +290,24 @@ Table {{< ref adj-endings >}} lists the back-vowel endings alone, without a stem
 
   <table class="tab-nowrap-data tab-nowrap-headers">
     <thead>
-      <tr><th></th><th colspan="3">{{< ilgl >}}SG{{< /ilgl >}}</th><th colspan="3">{{< ilgl >}}PC{{< /ilgl >}}</th><th colspan="3">{{< ilgl >}}PL{{< /ilgl >}}</th></tr>
-      <tr><th></th><th>{{< ilgl >}}M{{< /ilgl >}}</th><th>{{< ilgl >}}F{{< /ilgl >}}</th><th>{{< ilgl >}}N{{< /ilgl >}}</th><th>{{< ilgl >}}M{{< /ilgl >}}</th><th>{{< ilgl >}}F{{< /ilgl >}}</th><th>{{< ilgl >}}N{{< /ilgl >}}</th><th>{{< ilgl >}}M{{< /ilgl >}}</th><th>{{< ilgl >}}F{{< /ilgl >}}</th><th>{{< ilgl >}}N{{< /ilgl >}}</th></tr>
+      <tr>
+        <th></th>
+        <th colspan="3">{{< ilgl >}}SG{{< /ilgl >}}</th>
+        <th colspan="3">{{< ilgl >}}PC{{< /ilgl >}}</th>
+        <th colspan="3">{{< ilgl >}}PL{{< /ilgl >}}</th>
+      </tr>
+      <tr>
+        <th></th>
+        <th>{{< ilgl >}}M{{< /ilgl >}}</th>
+        <th>{{< ilgl >}}F{{< /ilgl >}}</th>
+        <th>{{< ilgl >}}N{{< /ilgl >}}</th>
+        <th>{{< ilgl >}}M{{< /ilgl >}}</th>
+        <th>{{< ilgl >}}F{{< /ilgl >}}</th>
+        <th>{{< ilgl >}}N{{< /ilgl >}}</th>
+        <th>{{< ilgl >}}M{{< /ilgl >}}</th>
+        <th>{{< ilgl >}}F{{< /ilgl >}}</th>
+        <th>{{< ilgl >}}N{{< /ilgl >}}</th>
+      </tr>
     </thead>
     <tr>
       <th>{{< ilgl >}}DIR{{< /ilgl >}}</th>

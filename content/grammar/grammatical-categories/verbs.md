@@ -45,7 +45,7 @@ Here is a long verb, built slot by slot (the example is explained in the section
   {{< gline line="ortho" free=true >}}<span class="ortho">Eikapojottaqontajanuna.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Eikapojottaqontajanuna.{{< /gline >}}
   {{< gline line="rmn" >}}ei- kapo -jo -tta -ko -nta -ja -nuna{{< /gline >}}
-  {{< gline line="gloss" >}}NEG- carry -PLUR.EVT -CAUS -TOWARD -HAB -PST -3.SG.M.DIR.AT/3.SG.N.IDR{{< /gline >}}
+  {{< gline line="gloss" >}}NEG- carry -PLUR.EVT -CAUS -TOWARD -HAB -PST -3SG.M.DIR.AT;3SG.N.IDR{{< /gline >}}
   {{< gline line="trans" free=true >}}He did not habitually make it carry bit by bit toward here.{{< /gline >}}
 {{< /gloss >}}
 
@@ -76,7 +76,7 @@ The negative prefix is <i>ei-</i>. It is neutral for harmony. A vowel-initial ro
   {{< gline line="ortho" free=true >}}<span class="ortho">Eikapojanuna.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Eikapojanuna.{{< /gline >}}
   {{< gline line="rmn" >}}ei- kapo -ja -nuna{{< /gline >}}
-  {{< gline line="gloss" >}}NEG- carry -PST -3.SG.M.DIR.AT/3.SG.N.IDR{{< /gline >}}
+  {{< gline line="gloss" >}}NEG- carry -PST -3SG.M.DIR.AT;3SG.N.IDR{{< /gline >}}
   {{< gline line="trans" free=true >}}He did not carry it.{{< /gline >}}
 {{< /gloss >}}
 
@@ -147,7 +147,7 @@ The following examples use the verbs <span class="ortho">saltata</span> <i>salta
   {{< gline line="ortho" free=true >}}<span class="ortho">Mankapojanuna.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Mankapojanuna.{{< /gline >}}
   {{< gline line="rmn" >}}man- kapo -ja -nuna{{< /gline >}}
-  {{< gline line="gloss" >}}by_hand- carry -PST -3.SG.M.DIR.AT/3.SG.N.IDR{{< /gline >}}
+  {{< gline line="gloss" >}}by_hand- carry -PST -3SG.M.DIR.AT;3SG.N.IDR{{< /gline >}}
   {{< gline line="trans" free=true >}}He carried it in his hands.{{< /gline >}}
 {{< /gloss >}}
  
@@ -155,7 +155,7 @@ The following examples use the verbs <span class="ortho">saltata</span> <i>salta
   {{< gline line="ortho" free=true >}}<span class="ortho">Kaskapojanuna.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Kaskapojanuna.{{< /gline >}}
   {{< gline line="rmn" >}}kas- kapo -ja -nuna{{< /gline >}}
-  {{< gline line="gloss" >}}by_mouth- carry -PST -3.SG.M.DIR.AT/3.SG.N.IDR{{< /gline >}}
+  {{< gline line="gloss" >}}by_mouth- carry -PST -3SG.M.DIR.AT;3SG.N.IDR{{< /gline >}}
   {{< gline line="trans" free=true >}}He carried it in his mouth.{{< /gline >}}
 {{< /gloss >}}
  
@@ -163,7 +163,7 @@ The following examples use the verbs <span class="ortho">saltata</span> <i>salta
   {{< gline line="ortho" free=true >}}<span class="ortho">Kurkapojanuna.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Kurkapojanuna.{{< /gline >}}
   {{< gline line="rmn" >}}kur- kapo -ja -nuna{{< /gline >}}
-  {{< gline line="gloss" >}}by_pulling- carry -PST -3.SG.M.DIR.AT/3.SG.N.IDR{{< /gline >}}
+  {{< gline line="gloss" >}}by_pulling- carry -PST -3SG.M.DIR.AT;3SG.N.IDR{{< /gline >}}
   {{< gline line="trans" free=true >}}He dragged it.{{< /gline >}}
 {{< /gloss >}}
  
@@ -171,7 +171,7 @@ The following examples use the verbs <span class="ortho">saltata</span> <i>salta
   {{< gline line="ortho" free=true >}}<span class="ortho">Tolisaltajanuna.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Tolisaltajanuna.{{< /gline >}}
   {{< gline line="rmn" >}}toli- salta -ja -nuna{{< /gline >}}
-  {{< gline line="gloss" >}}by_striking- split -PST -3.SG.M.DIR.AT/3.SG.N.IDR{{< /gline >}}
+  {{< gline line="gloss" >}}by_striking- split -PST -3SG.M.DIR.AT;3SG.N.IDR{{< /gline >}}
   {{< gline line="trans" free=true >}}He split it by pounding.{{< /gline >}}
 {{< /gloss >}}
  
@@ -179,7 +179,7 @@ The following examples use the verbs <span class="ortho">saltata</span> <i>salta
   {{< gline line="ortho" free=true >}}<span class="ortho">Corsaltalununa.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Corsaltalununa.{{< /gline >}}
   {{< gline line="rmn" >}}cor- salta -lu -nuna{{< /gline >}}
-  {{< gline line="gloss" >}}by_head- split -FUT -3.SG.M.DIR.AT/3.SG.N.IDR{{< /gline >}}
+  {{< gline line="gloss" >}}by_head- split -FUT -3SG.M.DIR.AT;3SG.N.IDR{{< /gline >}}
   {{< gline line="trans" free=true >}}He will break it apart with his head.{{< /gline >}}
 {{< /gloss >}}
  
@@ -187,7 +187,7 @@ The following examples use the verbs <span class="ortho">saltata</span> <i>salta
   {{< gline line="ortho" free=true >}}<span class="ortho">Mankysätikapojanu.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Mankysätikapojanu.{{< /gline >}}
   {{< gline line="rmn" >}}man- kysät -i- kapo -ja -nu{{< /gline >}}
-  {{< gline line="gloss" >}}by_hand- table -EP- carry -PST -3.SG.M.DIR.AT{{< /gline >}}
+  {{< gline line="gloss" >}}by_hand- table -EP- carry -PST -3SG.M.DIR.AT{{< /gline >}}
   {{< gline line="trans" free=true >}}He carried tables by hand.{{< /gline >}}
 {{< /gloss >}}
  
@@ -197,7 +197,7 @@ Action prefixes work in the same way. The negative example shows the weak grade 
   {{< gline line="ortho" free=true >}}<span class="ortho">Honkapojanuna.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Honkapojanuna.{{< /gline >}}
   {{< gline line="rmn" >}}hon- kapo -ja -nuna{{< /gline >}}
-  {{< gline line="gloss" >}}secretly- carry -PST -3.SG.M.DIR.AT/3.SG.N.IDR{{< /gline >}}
+  {{< gline line="gloss" >}}secretly- carry -PST -3SG.M.DIR.AT;3SG.N.IDR{{< /gline >}}
   {{< gline line="trans" free=true >}}He carried it secretly.{{< /gline >}}
 {{< /gloss >}}
  
@@ -207,7 +207,7 @@ Both slots can be filled in one verb. The second example shows the weak grade of
   {{< gline line="ortho" free=true >}}<span class="ortho">Eijanjurkapojanuna.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Eijanjurkapojanuna.{{< /gline >}}
   {{< gline line="rmn" >}}ei- jan- kur- kapo -ja -nuna{{< /gline >}}
-  {{< gline line="gloss" >}}NEG- gently- pull- carry -PST -3.SG.M.DIR.AT/3.SG.N.IDR{{< /gline >}}
+  {{< gline line="gloss" >}}NEG- gently- pull- carry -PST -3SG.M.DIR.AT;3SG.N.IDR{{< /gline >}}
   {{< gline line="trans" free=true >}}He did not drag it gently.{{< /gline >}}
 {{< /gloss >}}
  
@@ -223,7 +223,7 @@ Incorporation absorbs the patient, reducing the verb's valency. A transitive ver
   {{< gline line="ortho" free=true >}}<span class="ortho">Kysätikapojanu.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Kysätikapojanu.{{< /gline >}}
   {{< gline line="rmn" >}}kysät -i- kapo -ja -nu{{< /gline >}}
-  {{< gline line="gloss" >}}table -EP- carry -PST -3.SG.M.DIR.AT{{< /gline >}}
+  {{< gline line="gloss" >}}table -EP- carry -PST -3SG.M.DIR.AT{{< /gline >}}
   {{< gline line="trans" free=true >}}He table-carried.{{< /gline >}}
   {{< gline line="trans" free=true >}}He carried tables.{{< /gline >}}
 {{< /gloss >}}
@@ -234,7 +234,7 @@ Incorporation absorbs the patient, reducing the verb's valency. A transitive ver
   {{< gline line="ortho" free=true >}}<span class="ortho">Kysätikapojanuni čiqaraa.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Kysätikapojanuni čiqaraa.{{< /gline >}}
   {{< gline line="rmn" >}}kysät-i-kapo-ja-nuni čiqar-aa{{< /gline >}}
-  {{< gline line="gloss" >}}table-carry-PST-3.SG.M.DIR.AT/3.SG.F.IDR hers-SG.N.IDR{{< /gline >}}
+  {{< gline line="gloss" >}}table-carry-PST-3SG.M.DIR.AT;3SG.F.IDR hers-SG.N.IDR{{< /gline >}}
   {{< gline line="trans" free=true >}}He table-carried hers.{{< /gline >}}
   {{< gline line="trans" free=true >}}He carried her table.{{< /gline >}}
 {{< /gloss >}}
@@ -303,7 +303,7 @@ An applicative promotes an oblique argument to the patient role of the verb. If 
   {{< gline line="ortho" free=true >}}<span class="ortho">Kapokinejanaanu kysätä.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Kapokinejanaanu kysätä.{{< /gline >}}
   {{< gline line="rmn" >}}kapo -ki -ne -ja -naanu kysät -ä{{< /gline >}}
-  {{< gline line="gloss" >}}carry -APPL -INS -PST -3.SG.N.DIR.PT/3.SG.M.IDR table -IDR.SG{{< /gline >}}
+  {{< gline line="gloss" >}}carry -APPL -INS -PST -3SG.N.DIR.PT;3SG.M.IDR table -IDR.SG{{< /gline >}}
   {{< gline line="trans" free=true >}}'Using it, he carried the table.'{{< /gline >}}
 {{< /gloss >}}
 
@@ -404,7 +404,7 @@ The imperative takes no tense. Its actor is the addressed person (2nd), a group 
   {{< gline line="ortho" free=true >}}<span class="ortho">Kaponitona.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Kaponitona.{{< /gline >}}
   {{< gline line="rmn" >}}kapo -ni -tona{{< /gline >}}
-  {{< gline line="gloss" >}}carry -IMP -2.SG.DIR.AT/3.SG.N.IDR{{< /gline >}}
+  {{< gline line="gloss" >}}carry -IMP -2SG.DIR.AT;3SG.N.IDR{{< /gline >}}
   {{< gline line="trans" free=true >}}'Carry it!'{{< /gline >}}
 {{< /gloss >}}
 
@@ -506,7 +506,7 @@ The same event can be said with either trigger. Take 'I carried them (f.)':
   {{< gline line="ortho" free=true >}}<span class="ortho">Kapojaminit.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Kapojaminit.{{< /gline >}}
   {{< gline line="rmn" >}}kapo -ja -minit{{< /gline >}}
-  {{< gline line="gloss" >}}carry -PST -1.SG.DIR.AT/3.PL.F.IDR{{< /gline >}}
+  {{< gline line="gloss" >}}carry -PST -1SG.DIR.AT;3PL.F.IDR{{< /gline >}}
   {{< gline line="trans" free=true >}}I carried them.{{< /gline >}}
 {{< /gloss >}}
 
@@ -514,7 +514,7 @@ The same event can be said with either trigger. Take 'I carried them (f.)':
   {{< gline line="ortho" free=true >}}<span class="ortho">Kapojaniimis.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Kapojaniimis.{{< /gline >}}
   {{< gline line="rmn" >}}kapo -ja -niimis{{< /gline >}}
-  {{< gline line="gloss" >}}carry -PST -3.PL.F.DIR.PT/1.SG.IDR{{< /gline >}}
+  {{< gline line="gloss" >}}carry -PST -3PL.F.DIR.PT;1SG.IDR{{< /gline >}}
   {{< gline line="trans" free=true >}}Them I carried.{{< /gline >}}
 {{< /gloss >}}
 
@@ -586,7 +586,7 @@ For full self-action, use the reflexive or reciprocal voice.
   {{< gline line="ortho" free=true >}}<span class="ortho">Kysätikapojarok.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Kysätikapojarok.{{< /gline >}}
   {{< gline line="rmn" >}}kysät -i- kapo -ja -rok{{< /gline >}}
-  {{< gline line="gloss" >}}carry -PST -2.PC.AT{{< /gline >}}
+  {{< gline line="gloss" >}}carry -PST -2PC.AT{{< /gline >}}
   {{< gline line="trans" free=true >}}You (few) table-carried.{{< /gline >}}
 {{< /gloss >}}
 
@@ -594,7 +594,7 @@ For full self-action, use the reflexive or reciprocal voice.
   {{< gline line="ortho" free=true >}}<span class="ortho">Kapojatoonis.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Kapojatoonis.{{< /gline >}}
   {{< gline line="rmn" >}}kapo -ja -toonis{{< /gline >}}
-  {{< gline line="gloss" >}}carry -PST -2.PL.DIR.PT/3.SG.F.IDR{{< /gline >}}
+  {{< gline line="gloss" >}}carry -PST -2PL.DIR.PT;3SG.F.IDR{{< /gline >}}
   {{< gline line="trans" free=true >}}You all, she carried you.{{< /gline >}}
 {{< /gloss >}}
 
@@ -602,7 +602,7 @@ For full self-action, use the reflexive or reciprocal voice.
   {{< gline line="ortho" free=true >}}<span class="ortho">Kapojasak.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Kapojasak.{{< /gline >}}
   {{< gline line="rmn" >}}kapo -ja -sak{{< /gline >}}
-  {{< gline line="gloss" >}}carry -PST -1.SG.DIR.AT/2.PC.IDR{{< /gline >}}
+  {{< gline line="gloss" >}}carry -PST -1SG.DIR.AT;2PC.IDR{{< /gline >}}
   {{< gline line="trans" free=true >}}I carried you (few).{{< /gline >}}
 {{< /gloss >}}
 

@@ -244,12 +244,48 @@ abbr = "1"
 meaning = "first person"
 
 [[params.glossary]]
+abbr = "1SG"
+meaning = "first person singular"
+
+[[params.glossary]]
+abbr = "1PC"
+meaning = "first person paucal"
+
+[[params.glossary]]
+abbr = "1PL"
+meaning = "first person plural"
+
+[[params.glossary]]
 abbr = "2"
 meaning = "second person"
 
 [[params.glossary]]
+abbr = "2SG"
+meaning = "second person singular"
+
+[[params.glossary]]
+abbr = "2PC"
+meaning = "second person paucal"
+
+[[params.glossary]]
+abbr = "2PL"
+meaning = "second person plural"
+
+[[params.glossary]]
 abbr = "3"
 meaning = "third person"
+
+[[params.glossary]]
+abbr = "3SG"
+meaning = "third person singular"
+
+[[params.glossary]]
+abbr = "3PC"
+meaning = "third person paucal"
+
+[[params.glossary]]
+abbr = "3PL"
+meaning = "third person plural"
 
 [[params.glossary]]
 abbr = "NEG"

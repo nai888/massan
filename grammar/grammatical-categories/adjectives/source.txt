@@ -23,43 +23,43 @@ Adjectives in {{< param langName >}} agree with their referent nouns in gender, 
 An adjective agrees with its referent noun across three categories.
 
 - **Gender:** masculine, feminine, or neuter, as lexically assigned to the noun.
-- **Number:** singular, paucal, or plural, as marked on the noun. When a noun is used with a numeral, it is normally singular even if more than one is meant (see [numerals and nouns](../grammatical-categories/numerals.md#numerals-and-nouns)); the adjective then matches the *form of the noun*, so it is also singular.
+- **Number:** singular, paucal, or plural, as marked on the noun. When a noun is used with a numeral, it is normally singular even if more than one is meant (see [numerals and nouns](../grammatical-categories/numerals.md#numerals-and-nouns)); the adjective then matches the _form of the noun_, so it is also singular.
 - **Case:** whichever of the 15 cases the noun is in.
 
 {{< gloss name="adj-sg-dir" >}}
-  {{< gline line="ortho" free=true >}}<span class="ortho">ošor sopa</span>{{< /gline >}}
-  {{< gline line="source rmn" free=true >}}ošor sopa{{< /gline >}}
-  {{< gline line="rmn" >}}ošor sop-a{{< /gline >}}
-  {{< gline line="ipa" >}}/ˈo.ʃor ˈso.pa/{{< /gline >}}
-  {{< gline line="gloss" >}}leaf.SG.DR big.N.SG.DIR{{< /gline >}}
-  {{< gline line="trans" free=true >}}the big leaf{{< /gline >}}
+{{< gline line="ortho" free=true >}}<span class="ortho">ošor sopa</span>{{< /gline >}}
+{{< gline line="source rmn" free=true >}}ošor sopa{{< /gline >}}
+{{< gline line="rmn" >}}ošor sop-a{{< /gline >}}
+{{< gline line="ipa" >}}/ˈo.ʃor ˈso.pa/{{< /gline >}}
+{{< gline line="gloss" >}}leaf.SG.DR big.N.SG.DIR{{< /gline >}}
+{{< gline line="trans" free=true >}}the big leaf{{< /gline >}}
 {{< /gloss >}}
 
 {{< gloss name="adj-pc-idr" >}}
-  {{< gline line="ortho" free=true >}}<span class="ortho">iinteka sopeja</span>{{< /gline >}}
-  {{< gline line="source rmn" free=true >}}iinteka sopeja{{< /gline >}}
-  {{< gline line="rmn" >}}iinte-ka sop-eja{{< /gline >}}
-  {{< gline line="ipa" >}}/ˈiːn.te.ka ˈso.pe.ja/{{< /gline >}}
-  {{< gline line="gloss" >}}bird-PC.IDR big-F.PC.IDR{{< /gline >}}
-  {{< gline line="trans" free=true >}}a few large birds{{< /gline >}}
+{{< gline line="ortho" free=true >}}<span class="ortho">iinteka sopeja</span>{{< /gline >}}
+{{< gline line="source rmn" free=true >}}iinteka sopeja{{< /gline >}}
+{{< gline line="rmn" >}}iinte-ka sop-eja{{< /gline >}}
+{{< gline line="ipa" >}}/ˈiːn.te.ka ˈso.pe.ja/{{< /gline >}}
+{{< gline line="gloss" >}}bird-PC.IDR big-F.PC.IDR{{< /gline >}}
+{{< gline line="trans" free=true >}}a few large birds{{< /gline >}}
 {{< /gloss >}}
 
 {{< gloss name="adj-pl-loc" >}}
-  {{< gline line="ortho" free=true >}}<span class="ortho">maahunnes sopece</span>{{< /gline >}}
-  {{< gline line="source rmn" free=true >}}maahunnes sopece{{< /gline >}}
-  {{< gline line="rmn" >}}maahun-nes sop-ece{{< /gline >}}
-  {{< gline line="ipa" >}}/ˈmaː.hun.nes ˈso.pe.tse/{{< /gline >}}
-  {{< gline line="gloss" >}}river-PL.LOC big-N.PL.LOC{{< /gline >}}
-  {{< gline line="trans" free=true >}}in the big rivers{{< /gline >}}
+{{< gline line="ortho" free=true >}}<span class="ortho">maahunnes sopece</span>{{< /gline >}}
+{{< gline line="source rmn" free=true >}}maahunnes sopece{{< /gline >}}
+{{< gline line="rmn" >}}maahun-nes sop-ece{{< /gline >}}
+{{< gline line="ipa" >}}/ˈmaː.hun.nes ˈso.pe.tse/{{< /gline >}}
+{{< gline line="gloss" >}}river-PL.LOC big-N.PL.LOC{{< /gline >}}
+{{< gline line="trans" free=true >}}in the big rivers{{< /gline >}}
 {{< /gloss >}}
 
 {{< gloss name="adj-sg-all" >}}
-  {{< gline line="ortho" free=true >}}<span class="ortho">kysäty sopou</span>{{< /gline >}}
-  {{< gline line="source rmn" free=true >}}kysäty sopou{{< /gline >}}
-  {{< gline line="rmn" >}}kysät-y sop-ou{{< /gline >}}
-  {{< gline line="ipa" >}}/ˈky.sæ.ty ˈso.pou/{{< /gline >}}
-  {{< gline line="gloss" >}}table-SG.ALL big-N.SG.ALL{{< /gline >}}
-  {{< gline line="trans" free=true >}}toward the big table{{< /gline >}}
+{{< gline line="ortho" free=true >}}<span class="ortho">kysäty sopou</span>{{< /gline >}}
+{{< gline line="source rmn" free=true >}}kysäty sopou{{< /gline >}}
+{{< gline line="rmn" >}}kysät-y sop-ou{{< /gline >}}
+{{< gline line="ipa" >}}/ˈky.sæ.ty ˈso.pou/{{< /gline >}}
+{{< gline line="gloss" >}}table-SG.ALL big-N.SG.ALL{{< /gline >}}
+{{< gline line="trans" free=true >}}toward the big table{{< /gline >}}
 {{< /gloss >}}
 
 In examples {{< gref adj-sg-dir >}} through {{< gref adj-sg-all >}}, the adjective <i>sopa</i> 'big' takes a different ending for each noun, even though the meaning of the adjective is the same. Note that the same word shape can serve different declensions: for example, the masculine singular direct <i>sowes</i> is identical in form to the neuter singular locative.
@@ -76,9 +76,218 @@ Adjective stems are of three kinds, depending on how they end.
 
 ## Declension
 
-The declension of a back-harmony stem is given in table {{< ref adj-declension-back >}}, a front-harmony stem in table {{< ref adj-declension-front >}}, and a consonant-final stem in table {{< ref adj-declension-cons >}}.
+The endings themselves are given in table {{< ref adj-endings >}}. The declension of a back-harmony stem is given in table {{< ref adj-declension-back >}}, a front-harmony stem in table {{< ref adj-declension-front >}}, and a consonant-final stem in table {{< ref adj-declension-cons >}}.
+
+{{< tab name="adj-endings" caption="Adjective Endings (Back Harmony)" >}}
+
+  <table class="tab-nowrap-data tab-nowrap-headers">
+    <thead>
+      <tr>
+        <th></th>
+        <th colspan="3">{{< ilgl >}}SG{{< /ilgl >}}</th>
+        <th colspan="3">{{< ilgl >}}PC{{< /ilgl >}}</th>
+        <th colspan="3">{{< ilgl >}}PL{{< /ilgl >}}</th>
+      </tr>
+      <tr>
+        <th></th>
+        <th>{{< ilgl >}}M{{< /ilgl >}}</th>
+        <th>{{< ilgl >}}F{{< /ilgl >}}</th>
+        <th>{{< ilgl >}}N{{< /ilgl >}}</th>
+        <th>{{< ilgl >}}M{{< /ilgl >}}</th>
+        <th>{{< ilgl >}}F{{< /ilgl >}}</th>
+        <th>{{< ilgl >}}N{{< /ilgl >}}</th>
+        <th>{{< ilgl >}}M{{< /ilgl >}}</th>
+        <th>{{< ilgl >}}F{{< /ilgl >}}</th>
+        <th>{{< ilgl >}}N{{< /ilgl >}}</th>
+      </tr>
+    </thead>
+    <tr>
+      <th>{{< ilgl >}}DIR{{< /ilgl >}}</th>
+      <td>-es</td>
+      <td>-i</td>
+      <td>-∅</td>
+      <td>-uk</td>
+      <td>-ik</td>
+      <td>-ak</td>
+      <td>-ehet</td>
+      <td>-it</td>
+      <td>-at</td>
+    </tr>
+    <tr>
+      <th>{{< ilgl >}}IDR{{< /ilgl >}}</th>
+      <td>-oo</td>
+      <td>-ee</td>
+      <td>-aa</td>
+      <td>-ooha</td>
+      <td>-eja</td>
+      <td>-aha</td>
+      <td>-ora</td>
+      <td>-esa</td>
+      <td>-ara</td>
+    </tr>
+    <tr>
+      <th>{{< ilgl >}}VOC{{< /ilgl >}}</th>
+      <td>-uu</td>
+      <td>-eu</td>
+      <td>-au</td>
+      <td>-uwo</td>
+      <td>-ijo</td>
+      <td>-aho</td>
+      <td>-uro</td>
+      <td>-aso</td>
+      <td>-aro</td>
+    </tr>
+    <tr>
+    <th>{{< ilgl >}}GEN{{< /ilgl >}}</th>
+      <td>-in</td>
+      <td>-en</td>
+      <td>-an</td>
+      <td>-uqin</td>
+      <td>-iqin</td>
+      <td>-aqin</td>
+      <td>-uun</td>
+      <td>-isin</td>
+      <td>-asin</td>
+    </tr>
+    <tr>
+      <th>{{< ilgl >}}DAT{{< /ilgl >}}</th>
+      <td>-al</td>
+      <td>-il</td>
+      <td>-ol</td>
+      <td>-uul</td>
+      <td>-iil</td>
+      <td>-aal</td>
+      <td>-aał</td>
+      <td>-iił</td>
+      <td>-ooł</td>
+    </tr>
+    <tr>
+      <th>{{< ilgl >}}LOC{{< /ilgl >}}</th>
+      <td>-us</td>
+      <td>-as</td>
+      <td>-es</td>
+      <td>-usse</td>
+      <td>-asse</td>
+      <td>-esse</td>
+      <td>-uce</td>
+      <td>-ace</td>
+      <td>-ece</td>
+    </tr>
+    <tr>
+      <th>{{< ilgl >}}ALL{{< /ilgl >}}</th>
+      <td>-o</td>
+      <td>-ei</td>
+      <td>-ou</td>
+      <td>-uku</td>
+      <td>-ije</td>
+      <td>-oohu</td>
+      <td>-uru</td>
+      <td>-asu</td>
+      <td>-oru</td>
+    </tr>
+    <tr>
+      <th>{{< ilgl >}}ABL{{< /ilgl >}}</th>
+      <td>-uq</td>
+      <td>-iq</td>
+      <td>-aq</td>
+      <td>-ukka</td>
+      <td>-ikka</td>
+      <td>-akka</td>
+      <td>-uuq</td>
+      <td>-iiq</td>
+      <td>-aaq</td>
+    </tr>
+    <tr>
+      <th>{{< ilgl >}}PRO{{< /ilgl >}}</th>
+      <td>-uča</td>
+      <td>-iča</td>
+      <td>-ača</td>
+      <td>-uhka</td>
+      <td>-ihka</td>
+      <td>-ahka</td>
+      <td>-uuča</td>
+      <td>-iiča</td>
+      <td>-aača</td>
+    </tr>
+    <tr>
+      <th>{{< ilgl >}}ESS{{< /ilgl >}}</th>
+      <td>-oon</td>
+      <td>-een</td>
+      <td>-aan</td>
+      <td>-oohan</td>
+      <td>-ejan</td>
+      <td>-ahan</td>
+      <td>-oran</td>
+      <td>-esan</td>
+      <td>-aran</td>
+    </tr>
+    <tr>
+      <th>{{< ilgl >}}INS{{< /ilgl >}}</th>
+      <td>-aun</td>
+      <td>-iin</td>
+      <td>-een</td>
+      <td>-uwen</td>
+      <td>-iqen</td>
+      <td>-eqen</td>
+      <td>-usen</td>
+      <td>-iren</td>
+      <td>-eren</td>
+    </tr>
+    <tr>
+      <th>{{< ilgl >}}BEN{{< /ilgl >}}</th>
+      <td>-ał</td>
+      <td>-ił</td>
+      <td>-oł</td>
+      <td>-unłe</td>
+      <td>-inłe</td>
+      <td>-anłe</td>
+      <td>-uh</td>
+      <td>-ih</td>
+      <td>-ah</td>
+    </tr>
+    <tr>
+      <th>{{< ilgl >}}CAU{{< /ilgl >}}</th>
+      <td>-oot</td>
+      <td>-eet</td>
+      <td>-aat</td>
+      <td>-oohat</td>
+      <td>-ejat</td>
+      <td>-ahat</td>
+      <td>-orat</td>
+      <td>-esat</td>
+      <td>-arat</td>
+    </tr>
+    <tr>
+      <th>{{< ilgl >}}COM{{< /ilgl >}}</th>
+      <td>-uwe</td>
+      <td>-iwe</td>
+      <td>-owe</td>
+      <td>-oppe</td>
+      <td>-ippe</td>
+      <td>-oppe</td>
+      <td>-uuwe</td>
+      <td>-iiwe</td>
+      <td>-oowe</td>
+    </tr>
+    <tr>
+      <th>{{< ilgl >}}PRV{{< /ilgl >}}</th>
+      <td>-opa</td>
+      <td>-ipa</td>
+      <td>-upa</td>
+      <td>-oppa</td>
+      <td>-ippa</td>
+      <td>-uppa</td>
+      <td>-uhpa</td>
+      <td>-ihpa</td>
+      <td>-ahpa</td>
+    </tr>
+  </table>
+{{< /tab >}}
+
+Table {{< ref adj-endings >}} lists the back-vowel endings alone, without a stem. After a front-harmony stem, <i>a</i>, <i>o</i>, and <i>u</i> in the endings become <i>ä</i>, <i>ö</i>, and <i>y</i>. The neuter singular direct has no ending (-∅), so it is the bare stem.
 
 {{< tab name="adj-declension-back" caption="Adjective Declension, Back Harmony, ‘large’" >}}
+
   <table class="tab-nowrap-data tab-nowrap-headers">
     <thead>
       <tr><th></th><th colspan="3">{{< ilgl >}}SG{{< /ilgl >}}</th><th colspan="3">{{< ilgl >}}PC{{< /ilgl >}}</th><th colspan="3">{{< ilgl >}}PL{{< /ilgl >}}</th></tr>
@@ -268,6 +477,7 @@ The declension of a back-harmony stem is given in table {{< ref adj-declension-b
 {{< /tab >}}
 
 {{< tab name="adj-declension-front" caption="Adjective Declension, Front Harmony, ‘cold’" >}}
+
   <table class="tab-nowrap-data tab-nowrap-headers">
     <thead>
       <tr><th></th><th colspan="3">{{< ilgl >}}SG{{< /ilgl >}}</th><th colspan="3">{{< ilgl >}}PC{{< /ilgl >}}</th><th colspan="3">{{< ilgl >}}PL{{< /ilgl >}}</th></tr>
@@ -457,6 +667,7 @@ The declension of a back-harmony stem is given in table {{< ref adj-declension-b
 {{< /tab >}}
 
 {{< tab name="adj-declension-cons" caption="Adjective Declension, Consonant-Final Stem, ‘green’" >}}
+
   <table class="tab-nowrap-data tab-nowrap-headers">
     <thead>
       <tr><th></th><th colspan="3">{{< ilgl >}}SG{{< /ilgl >}}</th><th colspan="3">{{< ilgl >}}PC{{< /ilgl >}}</th><th colspan="3">{{< ilgl >}}PL{{< /ilgl >}}</th></tr>
@@ -658,7 +869,7 @@ Some adjectives are **suppletive**, using different stems in different forms. Th
 An attributive adjective follows its noun and agrees with it in gender, number, and case, as in the examples above. When a noun has several modifiers, each adjective agrees separately with the noun.
 
 {{< gloss name="adj-multiple" >}}
-  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 
 <!-- The relative order of adjectives with each other and with numerals is not yet settled. -->
@@ -668,7 +879,7 @@ An attributive adjective follows its noun and agrees with it in gender, number, 
 An adjective used as a predicate agrees in gender and number with the noun it describes and takes the direct case, regardless of which role the direct noun plays in the clause. The essive case remains available for meanings like 'as a (big)...' or 'becoming (big)', where the adjective agrees with its noun in the essive.
 
 {{< gloss name="adj-predicative" >}}
-  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 
 ### Adjectives Without Nouns
@@ -678,7 +889,7 @@ Because gender, number, and case are all marked on the adjective, an adjective c
 [^wals61]: David Gil, "Adjectives without Nouns (V2020.6)," in <cite>The World Atlas of Language Structures Online</cite>, ed. Matthew S. Dryer and Martin Haspelmath, Zenodo, 2013, https://wals.info/chapter/61.
 
 {{< gloss name="adj-substantive" >}}
-  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 
 ## Comparison
@@ -688,3 +899,4 @@ Because gender, number, and case are all marked on the adjective, an adjective c
 ## Deriving Adjectives
 
 Adjectives can be derived from other word classes through [derivation](../lexical-operations/derivation.md).
+

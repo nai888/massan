@@ -1365,7 +1365,7 @@ Here is a long verb, built slot by slot (the example is explained in the section
   {{< gline line="ortho" free=true >}}<span class="ortho">Eikapojottaqontajanuna.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Eikapojottaqontajanuna.{{< /gline >}}
   {{< gline line="rmn" >}}ei- kapo -jo -tta -ko -nta -ja -nuna{{< /gline >}}
-  {{< gline line="gloss" >}}NEG- carry -PLUR.EVT -CAUS -TOWARD -HAB -PST -3.SG.M.DIR.AT/3.SG.N.IDR{{< /gline >}}
+  {{< gline line="gloss" >}}NEG- carry -PLUR.EVT -CAUS -TOWARD -HAB -PST -3SG.M.DIR.AT;3SG.N.IDR{{< /gline >}}
   {{< gline line="trans" free=true >}}He did not habitually make it carry bit by bit toward here.{{< /gline >}}
 {{< /gloss >}}
 
@@ -1396,7 +1396,7 @@ The negative prefix is <i>ei-</i>. It is neutral for harmony. A vowel-initial ro
   {{< gline line="ortho" free=true >}}<span class="ortho">Eikapojanuna.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Eikapojanuna.{{< /gline >}}
   {{< gline line="rmn" >}}ei- kapo -ja -nuna{{< /gline >}}
-  {{< gline line="gloss" >}}NEG- carry -PST -3.SG.M.DIR.AT/3.SG.N.IDR{{< /gline >}}
+  {{< gline line="gloss" >}}NEG- carry -PST -3SG.M.DIR.AT;3SG.N.IDR{{< /gline >}}
   {{< gline line="trans" free=true >}}He did not carry it.{{< /gline >}}
 {{< /gloss >}}
 
@@ -1467,7 +1467,7 @@ The following examples use the verbs <span class="ortho">saltata</span> <i>salta
   {{< gline line="ortho" free=true >}}<span class="ortho">Mankapojanuna.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Mankapojanuna.{{< /gline >}}
   {{< gline line="rmn" >}}man- kapo -ja -nuna{{< /gline >}}
-  {{< gline line="gloss" >}}by_hand- carry -PST -3.SG.M.DIR.AT/3.SG.N.IDR{{< /gline >}}
+  {{< gline line="gloss" >}}by_hand- carry -PST -3SG.M.DIR.AT;3SG.N.IDR{{< /gline >}}
   {{< gline line="trans" free=true >}}He carried it in his hands.{{< /gline >}}
 {{< /gloss >}}
  
@@ -1475,7 +1475,7 @@ The following examples use the verbs <span class="ortho">saltata</span> <i>salta
   {{< gline line="ortho" free=true >}}<span class="ortho">Kaskapojanuna.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Kaskapojanuna.{{< /gline >}}
   {{< gline line="rmn" >}}kas- kapo -ja -nuna{{< /gline >}}
-  {{< gline line="gloss" >}}by_mouth- carry -PST -3.SG.M.DIR.AT/3.SG.N.IDR{{< /gline >}}
+  {{< gline line="gloss" >}}by_mouth- carry -PST -3SG.M.DIR.AT;3SG.N.IDR{{< /gline >}}
   {{< gline line="trans" free=true >}}He carried it in his mouth.{{< /gline >}}
 {{< /gloss >}}
  
@@ -1483,7 +1483,7 @@ The following examples use the verbs <span class="ortho">saltata</span> <i>salta
   {{< gline line="ortho" free=true >}}<span class="ortho">Kurkapojanuna.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Kurkapojanuna.{{< /gline >}}
   {{< gline line="rmn" >}}kur- kapo -ja -nuna{{< /gline >}}
-  {{< gline line="gloss" >}}by_pulling- carry -PST -3.SG.M.DIR.AT/3.SG.N.IDR{{< /gline >}}
+  {{< gline line="gloss" >}}by_pulling- carry -PST -3SG.M.DIR.AT;3SG.N.IDR{{< /gline >}}
   {{< gline line="trans" free=true >}}He dragged it.{{< /gline >}}
 {{< /gloss >}}
  
@@ -1491,7 +1491,7 @@ The following examples use the verbs <span class="ortho">saltata</span> <i>salta
   {{< gline line="ortho" free=true >}}<span class="ortho">Tolisaltajanuna.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Tolisaltajanuna.{{< /gline >}}
   {{< gline line="rmn" >}}toli- salta -ja -nuna{{< /gline >}}
-  {{< gline line="gloss" >}}by_striking- split -PST -3.SG.M.DIR.AT/3.SG.N.IDR{{< /gline >}}
+  {{< gline line="gloss" >}}by_striking- split -PST -3SG.M.DIR.AT;3SG.N.IDR{{< /gline >}}
   {{< gline line="trans" free=true >}}He split it by pounding.{{< /gline >}}
 {{< /gloss >}}
  
@@ -1499,7 +1499,7 @@ The following examples use the verbs <span class="ortho">saltata</span> <i>salta
   {{< gline line="ortho" free=true >}}<span class="ortho">Corsaltalununa.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Corsaltalununa.{{< /gline >}}
   {{< gline line="rmn" >}}cor- salta -lu -nuna{{< /gline >}}
-  {{< gline line="gloss" >}}by_head- split -FUT -3.SG.M.DIR.AT/3.SG.N.IDR{{< /gline >}}
+  {{< gline line="gloss" >}}by_head- split -FUT -3SG.M.DIR.AT;3SG.N.IDR{{< /gline >}}
   {{< gline line="trans" free=true >}}He will break it apart with his head.{{< /gline >}}
 {{< /gloss >}}
  
@@ -1507,7 +1507,7 @@ The following examples use the verbs <span class="ortho">saltata</span> <i>salta
   {{< gline line="ortho" free=true >}}<span class="ortho">Mankysätikapojanu.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Mankysätikapojanu.{{< /gline >}}
   {{< gline line="rmn" >}}man- kysät -i- kapo -ja -nu{{< /gline >}}
-  {{< gline line="gloss" >}}by_hand- table -EP- carry -PST -3.SG.M.DIR.AT{{< /gline >}}
+  {{< gline line="gloss" >}}by_hand- table -EP- carry -PST -3SG.M.DIR.AT{{< /gline >}}
   {{< gline line="trans" free=true >}}He carried tables by hand.{{< /gline >}}
 {{< /gloss >}}
  
@@ -1517,7 +1517,7 @@ Action prefixes work in the same way. The negative example shows the weak grade 
   {{< gline line="ortho" free=true >}}<span class="ortho">Honkapojanuna.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Honkapojanuna.{{< /gline >}}
   {{< gline line="rmn" >}}hon- kapo -ja -nuna{{< /gline >}}
-  {{< gline line="gloss" >}}secretly- carry -PST -3.SG.M.DIR.AT/3.SG.N.IDR{{< /gline >}}
+  {{< gline line="gloss" >}}secretly- carry -PST -3SG.M.DIR.AT;3SG.N.IDR{{< /gline >}}
   {{< gline line="trans" free=true >}}He carried it secretly.{{< /gline >}}
 {{< /gloss >}}
  
@@ -1527,7 +1527,7 @@ Both slots can be filled in one verb. The second example shows the weak grade of
   {{< gline line="ortho" free=true >}}<span class="ortho">Eijanjurkapojanuna.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Eijanjurkapojanuna.{{< /gline >}}
   {{< gline line="rmn" >}}ei- jan- kur- kapo -ja -nuna{{< /gline >}}
-  {{< gline line="gloss" >}}NEG- gently- pull- carry -PST -3.SG.M.DIR.AT/3.SG.N.IDR{{< /gline >}}
+  {{< gline line="gloss" >}}NEG- gently- pull- carry -PST -3SG.M.DIR.AT;3SG.N.IDR{{< /gline >}}
   {{< gline line="trans" free=true >}}He did not drag it gently.{{< /gline >}}
 {{< /gloss >}}
  
@@ -1543,7 +1543,7 @@ Incorporation absorbs the patient, reducing the verb's valency. A transitive ver
   {{< gline line="ortho" free=true >}}<span class="ortho">Kysätikapojanu.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Kysätikapojanu.{{< /gline >}}
   {{< gline line="rmn" >}}kysät -i- kapo -ja -nu{{< /gline >}}
-  {{< gline line="gloss" >}}table -EP- carry -PST -3.SG.M.DIR.AT{{< /gline >}}
+  {{< gline line="gloss" >}}table -EP- carry -PST -3SG.M.DIR.AT{{< /gline >}}
   {{< gline line="trans" free=true >}}He table-carried.{{< /gline >}}
   {{< gline line="trans" free=true >}}He carried tables.{{< /gline >}}
 {{< /gloss >}}
@@ -1554,7 +1554,7 @@ Incorporation absorbs the patient, reducing the verb's valency. A transitive ver
   {{< gline line="ortho" free=true >}}<span class="ortho">Kysätikapojanuni čiqaraa.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Kysätikapojanuni čiqaraa.{{< /gline >}}
   {{< gline line="rmn" >}}kysät-i-kapo-ja-nuni čiqar-aa{{< /gline >}}
-  {{< gline line="gloss" >}}table-carry-PST-3.SG.M.DIR.AT/3.SG.F.IDR hers-SG.N.IDR{{< /gline >}}
+  {{< gline line="gloss" >}}table-carry-PST-3SG.M.DIR.AT;3SG.F.IDR hers-SG.N.IDR{{< /gline >}}
   {{< gline line="trans" free=true >}}He table-carried hers.{{< /gline >}}
   {{< gline line="trans" free=true >}}He carried her table.{{< /gline >}}
 {{< /gloss >}}
@@ -1623,7 +1623,7 @@ An applicative promotes an oblique argument to the patient role of the verb. If 
   {{< gline line="ortho" free=true >}}<span class="ortho">Kapokinejanaanu kysätä.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Kapokinejanaanu kysätä.{{< /gline >}}
   {{< gline line="rmn" >}}kapo -ki -ne -ja -naanu kysät -ä{{< /gline >}}
-  {{< gline line="gloss" >}}carry -APPL -INS -PST -3.SG.N.DIR.PT/3.SG.M.IDR table -IDR.SG{{< /gline >}}
+  {{< gline line="gloss" >}}carry -APPL -INS -PST -3SG.N.DIR.PT;3SG.M.IDR table -IDR.SG{{< /gline >}}
   {{< gline line="trans" free=true >}}'Using it, he carried the table.'{{< /gline >}}
 {{< /gloss >}}
 
@@ -1724,7 +1724,7 @@ The imperative takes no tense. Its actor is the addressed person (2nd), a group 
   {{< gline line="ortho" free=true >}}<span class="ortho">Kaponitona.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Kaponitona.{{< /gline >}}
   {{< gline line="rmn" >}}kapo -ni -tona{{< /gline >}}
-  {{< gline line="gloss" >}}carry -IMP -2.SG.DIR.AT/3.SG.N.IDR{{< /gline >}}
+  {{< gline line="gloss" >}}carry -IMP -2SG.DIR.AT;3SG.N.IDR{{< /gline >}}
   {{< gline line="trans" free=true >}}'Carry it!'{{< /gline >}}
 {{< /gloss >}}
 
@@ -1826,7 +1826,7 @@ The same event can be said with either trigger. Take 'I carried them (f.)':
   {{< gline line="ortho" free=true >}}<span class="ortho">Kapojaminit.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Kapojaminit.{{< /gline >}}
   {{< gline line="rmn" >}}kapo -ja -minit{{< /gline >}}
-  {{< gline line="gloss" >}}carry -PST -1.SG.DIR.AT/3.PL.F.IDR{{< /gline >}}
+  {{< gline line="gloss" >}}carry -PST -1SG.DIR.AT;3PL.F.IDR{{< /gline >}}
   {{< gline line="trans" free=true >}}I carried them.{{< /gline >}}
 {{< /gloss >}}
 
@@ -1834,7 +1834,7 @@ The same event can be said with either trigger. Take 'I carried them (f.)':
   {{< gline line="ortho" free=true >}}<span class="ortho">Kapojaniimis.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Kapojaniimis.{{< /gline >}}
   {{< gline line="rmn" >}}kapo -ja -niimis{{< /gline >}}
-  {{< gline line="gloss" >}}carry -PST -3.PL.F.DIR.PT/1.SG.IDR{{< /gline >}}
+  {{< gline line="gloss" >}}carry -PST -3PL.F.DIR.PT;1SG.IDR{{< /gline >}}
   {{< gline line="trans" free=true >}}Them I carried.{{< /gline >}}
 {{< /gloss >}}
 
@@ -1906,7 +1906,7 @@ For full self-action, use the reflexive or reciprocal voice.
   {{< gline line="ortho" free=true >}}<span class="ortho">Kysätikapojarok.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Kysätikapojarok.{{< /gline >}}
   {{< gline line="rmn" >}}kysät -i- kapo -ja -rok{{< /gline >}}
-  {{< gline line="gloss" >}}carry -PST -2.PC.AT{{< /gline >}}
+  {{< gline line="gloss" >}}carry -PST -2PC.AT{{< /gline >}}
   {{< gline line="trans" free=true >}}You (few) table-carried.{{< /gline >}}
 {{< /gloss >}}
 
@@ -1914,7 +1914,7 @@ For full self-action, use the reflexive or reciprocal voice.
   {{< gline line="ortho" free=true >}}<span class="ortho">Kapojatoonis.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Kapojatoonis.{{< /gline >}}
   {{< gline line="rmn" >}}kapo -ja -toonis{{< /gline >}}
-  {{< gline line="gloss" >}}carry -PST -2.PL.DIR.PT/3.SG.F.IDR{{< /gline >}}
+  {{< gline line="gloss" >}}carry -PST -2PL.DIR.PT;3SG.F.IDR{{< /gline >}}
   {{< gline line="trans" free=true >}}You all, she carried you.{{< /gline >}}
 {{< /gloss >}}
 
@@ -1922,7 +1922,7 @@ For full self-action, use the reflexive or reciprocal voice.
   {{< gline line="ortho" free=true >}}<span class="ortho">Kapojasak.</span>{{< /gline >}}
   {{< gline line="source" free=true >}}Kapojasak.{{< /gline >}}
   {{< gline line="rmn" >}}kapo -ja -sak{{< /gline >}}
-  {{< gline line="gloss" >}}carry -PST -1.SG.DIR.AT/2.PC.IDR{{< /gline >}}
+  {{< gline line="gloss" >}}carry -PST -1SG.DIR.AT;2PC.IDR{{< /gline >}}
   {{< gline line="trans" free=true >}}I carried you (few).{{< /gline >}}
 {{< /gloss >}}
 
@@ -1963,43 +1963,43 @@ Adjectives in {{< param langName >}} agree with their referent nouns in gender, 
 An adjective agrees with its referent noun across three categories.
 
 - **Gender:** masculine, feminine, or neuter, as lexically assigned to the noun.
-- **Number:** singular, paucal, or plural, as marked on the noun. When a noun is used with a numeral, it is normally singular even if more than one is meant (see [numerals and nouns](../grammatical-categories/numerals.md#numerals-and-nouns)); the adjective then matches the *form of the noun*, so it is also singular.
+- **Number:** singular, paucal, or plural, as marked on the noun. When a noun is used with a numeral, it is normally singular even if more than one is meant (see [numerals and nouns](../grammatical-categories/numerals.md#numerals-and-nouns)); the adjective then matches the _form of the noun_, so it is also singular.
 - **Case:** whichever of the 15 cases the noun is in.
 
 {{< gloss name="adj-sg-dir" >}}
-  {{< gline line="ortho" free=true >}}<span class="ortho">ošor sopa</span>{{< /gline >}}
-  {{< gline line="source rmn" free=true >}}ošor sopa{{< /gline >}}
-  {{< gline line="rmn" >}}ošor sop-a{{< /gline >}}
-  {{< gline line="ipa" >}}/ˈo.ʃor ˈso.pa/{{< /gline >}}
-  {{< gline line="gloss" >}}leaf.SG.DR big.N.SG.DIR{{< /gline >}}
-  {{< gline line="trans" free=true >}}the big leaf{{< /gline >}}
+{{< gline line="ortho" free=true >}}<span class="ortho">ošor sopa</span>{{< /gline >}}
+{{< gline line="source rmn" free=true >}}ošor sopa{{< /gline >}}
+{{< gline line="rmn" >}}ošor sop-a{{< /gline >}}
+{{< gline line="ipa" >}}/ˈo.ʃor ˈso.pa/{{< /gline >}}
+{{< gline line="gloss" >}}leaf.SG.DR big.N.SG.DIR{{< /gline >}}
+{{< gline line="trans" free=true >}}the big leaf{{< /gline >}}
 {{< /gloss >}}
 
 {{< gloss name="adj-pc-idr" >}}
-  {{< gline line="ortho" free=true >}}<span class="ortho">iinteka sopeja</span>{{< /gline >}}
-  {{< gline line="source rmn" free=true >}}iinteka sopeja{{< /gline >}}
-  {{< gline line="rmn" >}}iinte-ka sop-eja{{< /gline >}}
-  {{< gline line="ipa" >}}/ˈiːn.te.ka ˈso.pe.ja/{{< /gline >}}
-  {{< gline line="gloss" >}}bird-PC.IDR big-F.PC.IDR{{< /gline >}}
-  {{< gline line="trans" free=true >}}a few large birds{{< /gline >}}
+{{< gline line="ortho" free=true >}}<span class="ortho">iinteka sopeja</span>{{< /gline >}}
+{{< gline line="source rmn" free=true >}}iinteka sopeja{{< /gline >}}
+{{< gline line="rmn" >}}iinte-ka sop-eja{{< /gline >}}
+{{< gline line="ipa" >}}/ˈiːn.te.ka ˈso.pe.ja/{{< /gline >}}
+{{< gline line="gloss" >}}bird-PC.IDR big-F.PC.IDR{{< /gline >}}
+{{< gline line="trans" free=true >}}a few large birds{{< /gline >}}
 {{< /gloss >}}
 
 {{< gloss name="adj-pl-loc" >}}
-  {{< gline line="ortho" free=true >}}<span class="ortho">maahunnes sopece</span>{{< /gline >}}
-  {{< gline line="source rmn" free=true >}}maahunnes sopece{{< /gline >}}
-  {{< gline line="rmn" >}}maahun-nes sop-ece{{< /gline >}}
-  {{< gline line="ipa" >}}/ˈmaː.hun.nes ˈso.pe.tse/{{< /gline >}}
-  {{< gline line="gloss" >}}river-PL.LOC big-N.PL.LOC{{< /gline >}}
-  {{< gline line="trans" free=true >}}in the big rivers{{< /gline >}}
+{{< gline line="ortho" free=true >}}<span class="ortho">maahunnes sopece</span>{{< /gline >}}
+{{< gline line="source rmn" free=true >}}maahunnes sopece{{< /gline >}}
+{{< gline line="rmn" >}}maahun-nes sop-ece{{< /gline >}}
+{{< gline line="ipa" >}}/ˈmaː.hun.nes ˈso.pe.tse/{{< /gline >}}
+{{< gline line="gloss" >}}river-PL.LOC big-N.PL.LOC{{< /gline >}}
+{{< gline line="trans" free=true >}}in the big rivers{{< /gline >}}
 {{< /gloss >}}
 
 {{< gloss name="adj-sg-all" >}}
-  {{< gline line="ortho" free=true >}}<span class="ortho">kysäty sopou</span>{{< /gline >}}
-  {{< gline line="source rmn" free=true >}}kysäty sopou{{< /gline >}}
-  {{< gline line="rmn" >}}kysät-y sop-ou{{< /gline >}}
-  {{< gline line="ipa" >}}/ˈky.sæ.ty ˈso.pou/{{< /gline >}}
-  {{< gline line="gloss" >}}table-SG.ALL big-N.SG.ALL{{< /gline >}}
-  {{< gline line="trans" free=true >}}toward the big table{{< /gline >}}
+{{< gline line="ortho" free=true >}}<span class="ortho">kysäty sopou</span>{{< /gline >}}
+{{< gline line="source rmn" free=true >}}kysäty sopou{{< /gline >}}
+{{< gline line="rmn" >}}kysät-y sop-ou{{< /gline >}}
+{{< gline line="ipa" >}}/ˈky.sæ.ty ˈso.pou/{{< /gline >}}
+{{< gline line="gloss" >}}table-SG.ALL big-N.SG.ALL{{< /gline >}}
+{{< gline line="trans" free=true >}}toward the big table{{< /gline >}}
 {{< /gloss >}}
 
 In examples {{< gref adj-sg-dir >}} through {{< gref adj-sg-all >}}, the adjective <i>sopa</i> 'big' takes a different ending for each noun, even though the meaning of the adjective is the same. Note that the same word shape can serve different declensions: for example, the masculine singular direct <i>sowes</i> is identical in form to the neuter singular locative.
@@ -2016,9 +2016,218 @@ Adjective stems are of three kinds, depending on how they end.
 
 ## Declension
 
-The declension of a back-harmony stem is given in table {{< ref adj-declension-back >}}, a front-harmony stem in table {{< ref adj-declension-front >}}, and a consonant-final stem in table {{< ref adj-declension-cons >}}.
+The endings themselves are given in table {{< ref adj-endings >}}. The declension of a back-harmony stem is given in table {{< ref adj-declension-back >}}, a front-harmony stem in table {{< ref adj-declension-front >}}, and a consonant-final stem in table {{< ref adj-declension-cons >}}.
+
+{{< tab name="adj-endings" caption="Adjective Endings (Back Harmony)" >}}
+
+  <table class="tab-nowrap-data tab-nowrap-headers">
+    <thead>
+      <tr>
+        <th></th>
+        <th colspan="3">{{< ilgl >}}SG{{< /ilgl >}}</th>
+        <th colspan="3">{{< ilgl >}}PC{{< /ilgl >}}</th>
+        <th colspan="3">{{< ilgl >}}PL{{< /ilgl >}}</th>
+      </tr>
+      <tr>
+        <th></th>
+        <th>{{< ilgl >}}M{{< /ilgl >}}</th>
+        <th>{{< ilgl >}}F{{< /ilgl >}}</th>
+        <th>{{< ilgl >}}N{{< /ilgl >}}</th>
+        <th>{{< ilgl >}}M{{< /ilgl >}}</th>
+        <th>{{< ilgl >}}F{{< /ilgl >}}</th>
+        <th>{{< ilgl >}}N{{< /ilgl >}}</th>
+        <th>{{< ilgl >}}M{{< /ilgl >}}</th>
+        <th>{{< ilgl >}}F{{< /ilgl >}}</th>
+        <th>{{< ilgl >}}N{{< /ilgl >}}</th>
+      </tr>
+    </thead>
+    <tr>
+      <th>{{< ilgl >}}DIR{{< /ilgl >}}</th>
+      <td>-es</td>
+      <td>-i</td>
+      <td>-∅</td>
+      <td>-uk</td>
+      <td>-ik</td>
+      <td>-ak</td>
+      <td>-ehet</td>
+      <td>-it</td>
+      <td>-at</td>
+    </tr>
+    <tr>
+      <th>{{< ilgl >}}IDR{{< /ilgl >}}</th>
+      <td>-oo</td>
+      <td>-ee</td>
+      <td>-aa</td>
+      <td>-ooha</td>
+      <td>-eja</td>
+      <td>-aha</td>
+      <td>-ora</td>
+      <td>-esa</td>
+      <td>-ara</td>
+    </tr>
+    <tr>
+      <th>{{< ilgl >}}VOC{{< /ilgl >}}</th>
+      <td>-uu</td>
+      <td>-eu</td>
+      <td>-au</td>
+      <td>-uwo</td>
+      <td>-ijo</td>
+      <td>-aho</td>
+      <td>-uro</td>
+      <td>-aso</td>
+      <td>-aro</td>
+    </tr>
+    <tr>
+    <th>{{< ilgl >}}GEN{{< /ilgl >}}</th>
+      <td>-in</td>
+      <td>-en</td>
+      <td>-an</td>
+      <td>-uqin</td>
+      <td>-iqin</td>
+      <td>-aqin</td>
+      <td>-uun</td>
+      <td>-isin</td>
+      <td>-asin</td>
+    </tr>
+    <tr>
+      <th>{{< ilgl >}}DAT{{< /ilgl >}}</th>
+      <td>-al</td>
+      <td>-il</td>
+      <td>-ol</td>
+      <td>-uul</td>
+      <td>-iil</td>
+      <td>-aal</td>
+      <td>-aał</td>
+      <td>-iił</td>
+      <td>-ooł</td>
+    </tr>
+    <tr>
+      <th>{{< ilgl >}}LOC{{< /ilgl >}}</th>
+      <td>-us</td>
+      <td>-as</td>
+      <td>-es</td>
+      <td>-usse</td>
+      <td>-asse</td>
+      <td>-esse</td>
+      <td>-uce</td>
+      <td>-ace</td>
+      <td>-ece</td>
+    </tr>
+    <tr>
+      <th>{{< ilgl >}}ALL{{< /ilgl >}}</th>
+      <td>-o</td>
+      <td>-ei</td>
+      <td>-ou</td>
+      <td>-uku</td>
+      <td>-ije</td>
+      <td>-oohu</td>
+      <td>-uru</td>
+      <td>-asu</td>
+      <td>-oru</td>
+    </tr>
+    <tr>
+      <th>{{< ilgl >}}ABL{{< /ilgl >}}</th>
+      <td>-uq</td>
+      <td>-iq</td>
+      <td>-aq</td>
+      <td>-ukka</td>
+      <td>-ikka</td>
+      <td>-akka</td>
+      <td>-uuq</td>
+      <td>-iiq</td>
+      <td>-aaq</td>
+    </tr>
+    <tr>
+      <th>{{< ilgl >}}PRO{{< /ilgl >}}</th>
+      <td>-uča</td>
+      <td>-iča</td>
+      <td>-ača</td>
+      <td>-uhka</td>
+      <td>-ihka</td>
+      <td>-ahka</td>
+      <td>-uuča</td>
+      <td>-iiča</td>
+      <td>-aača</td>
+    </tr>
+    <tr>
+      <th>{{< ilgl >}}ESS{{< /ilgl >}}</th>
+      <td>-oon</td>
+      <td>-een</td>
+      <td>-aan</td>
+      <td>-oohan</td>
+      <td>-ejan</td>
+      <td>-ahan</td>
+      <td>-oran</td>
+      <td>-esan</td>
+      <td>-aran</td>
+    </tr>
+    <tr>
+      <th>{{< ilgl >}}INS{{< /ilgl >}}</th>
+      <td>-aun</td>
+      <td>-iin</td>
+      <td>-een</td>
+      <td>-uwen</td>
+      <td>-iqen</td>
+      <td>-eqen</td>
+      <td>-usen</td>
+      <td>-iren</td>
+      <td>-eren</td>
+    </tr>
+    <tr>
+      <th>{{< ilgl >}}BEN{{< /ilgl >}}</th>
+      <td>-ał</td>
+      <td>-ił</td>
+      <td>-oł</td>
+      <td>-unłe</td>
+      <td>-inłe</td>
+      <td>-anłe</td>
+      <td>-uh</td>
+      <td>-ih</td>
+      <td>-ah</td>
+    </tr>
+    <tr>
+      <th>{{< ilgl >}}CAU{{< /ilgl >}}</th>
+      <td>-oot</td>
+      <td>-eet</td>
+      <td>-aat</td>
+      <td>-oohat</td>
+      <td>-ejat</td>
+      <td>-ahat</td>
+      <td>-orat</td>
+      <td>-esat</td>
+      <td>-arat</td>
+    </tr>
+    <tr>
+      <th>{{< ilgl >}}COM{{< /ilgl >}}</th>
+      <td>-uwe</td>
+      <td>-iwe</td>
+      <td>-owe</td>
+      <td>-oppe</td>
+      <td>-ippe</td>
+      <td>-oppe</td>
+      <td>-uuwe</td>
+      <td>-iiwe</td>
+      <td>-oowe</td>
+    </tr>
+    <tr>
+      <th>{{< ilgl >}}PRV{{< /ilgl >}}</th>
+      <td>-opa</td>
+      <td>-ipa</td>
+      <td>-upa</td>
+      <td>-oppa</td>
+      <td>-ippa</td>
+      <td>-uppa</td>
+      <td>-uhpa</td>
+      <td>-ihpa</td>
+      <td>-ahpa</td>
+    </tr>
+  </table>
+{{< /tab >}}
+
+Table {{< ref adj-endings >}} lists the back-vowel endings alone, without a stem. After a front-harmony stem, <i>a</i>, <i>o</i>, and <i>u</i> in the endings become <i>ä</i>, <i>ö</i>, and <i>y</i>. The neuter singular direct has no ending (-∅), so it is the bare stem.
 
 {{< tab name="adj-declension-back" caption="Adjective Declension, Back Harmony, ‘large’" >}}
+
   <table class="tab-nowrap-data tab-nowrap-headers">
     <thead>
       <tr><th></th><th colspan="3">{{< ilgl >}}SG{{< /ilgl >}}</th><th colspan="3">{{< ilgl >}}PC{{< /ilgl >}}</th><th colspan="3">{{< ilgl >}}PL{{< /ilgl >}}</th></tr>
@@ -2208,6 +2417,7 @@ The declension of a back-harmony stem is given in table {{< ref adj-declension-b
 {{< /tab >}}
 
 {{< tab name="adj-declension-front" caption="Adjective Declension, Front Harmony, ‘cold’" >}}
+
   <table class="tab-nowrap-data tab-nowrap-headers">
     <thead>
       <tr><th></th><th colspan="3">{{< ilgl >}}SG{{< /ilgl >}}</th><th colspan="3">{{< ilgl >}}PC{{< /ilgl >}}</th><th colspan="3">{{< ilgl >}}PL{{< /ilgl >}}</th></tr>
@@ -2397,6 +2607,7 @@ The declension of a back-harmony stem is given in table {{< ref adj-declension-b
 {{< /tab >}}
 
 {{< tab name="adj-declension-cons" caption="Adjective Declension, Consonant-Final Stem, ‘green’" >}}
+
   <table class="tab-nowrap-data tab-nowrap-headers">
     <thead>
       <tr><th></th><th colspan="3">{{< ilgl >}}SG{{< /ilgl >}}</th><th colspan="3">{{< ilgl >}}PC{{< /ilgl >}}</th><th colspan="3">{{< ilgl >}}PL{{< /ilgl >}}</th></tr>
@@ -2598,7 +2809,7 @@ Some adjectives are **suppletive**, using different stems in different forms. Th
 An attributive adjective follows its noun and agrees with it in gender, number, and case, as in the examples above. When a noun has several modifiers, each adjective agrees separately with the noun.
 
 {{< gloss name="adj-multiple" >}}
-  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 
 <!-- The relative order of adjectives with each other and with numerals is not yet settled. -->
@@ -2608,7 +2819,7 @@ An attributive adjective follows its noun and agrees with it in gender, number, 
 An adjective used as a predicate agrees in gender and number with the noun it describes and takes the direct case, regardless of which role the direct noun plays in the clause. The essive case remains available for meanings like 'as a (big)...' or 'becoming (big)', where the adjective agrees with its noun in the essive.
 
 {{< gloss name="adj-predicative" >}}
-  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 
 ### Adjectives Without Nouns
@@ -2618,7 +2829,7 @@ Because gender, number, and case are all marked on the adjective, an adjective c
 [^wals61]: David Gil, "Adjectives without Nouns (V2020.6)," in <cite>The World Atlas of Language Structures Online</cite>, ed. Matthew S. Dryer and Martin Haspelmath, Zenodo, 2013, https://wals.info/chapter/61.
 
 {{< gloss name="adj-substantive" >}}
-  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 
 ## Comparison
@@ -2628,6 +2839,7 @@ Because gender, number, and case are all marked on the adjective, an adjective c
 ## Deriving Adjectives
 
 Adjectives can be derived from other word classes through [derivation](../lexical-operations/derivation.md).
+
 
 # Numerals
 

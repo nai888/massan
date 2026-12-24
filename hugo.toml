@@ -406,3 +406,31 @@ meaning = "necessitative"
 [[params.glossary]]
 abbr = "TOWARD"
 meaning = "toward"
+
+[[params.glossary]]
+abbr = "POSS"
+meaning = "possessive"
+
+[[params.glossary]]
+abbr = "INDF"
+meaning = "indefinite"
+
+[[params.glossary]]
+abbr = "DEM"
+meaning = "demonstrative"
+
+[[params.glossary]]
+abbr = "REL"
+meaning = "relative"
+
+[[params.glossary]]
+abbr = "PROX"
+meaning = "proximal"
+
+[[params.glossary]]
+abbr = "MED"
+meaning = "medial"
+
+[[params.glossary]]
+abbr = "DIST"
+meaning = "distal"

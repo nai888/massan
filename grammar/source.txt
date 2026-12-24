@@ -3756,7 +3756,7 @@ Conjunctions join words, phrases, or clauses. {{< param langName >}} has no sepa
 A linking suffix comes last, after all other endings. It joins to its host more loosely than other suffixes do.
 
 - **Harmony.** It follows the harmony of the word it attaches to. The forms are given as back / front.
-- **Clusters.** If the word ends in <i>t k q ł</i>, add <i>-i-</i> first. If the person suffix ends in <i>-n</i>, it will chaneg to an <i>m</i> before <i>-mo/-mö</i> or <i>-ma/-mä</i>.
+- **Clusters.** If the word ends in <i>t k q ł</i>, add <i>-i-</i> first. If the person suffix ends in <i>-n</i>, it will change to an <i>m</i> before <i>-mo/-mö</i> or <i>-ma/-mä</i>.
 
 ## Joining Nouns
 

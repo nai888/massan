@@ -389,7 +389,7 @@ The **perfective** is the unmarked viewpoint, like the active voice and the indi
 |------|--------|---------|
 | Indicative | <i>-&empty;</i> | statement of fact (unmarked) |
 | Subjunctive | <i>-ne</i> | wishes, doubt, subordinate events |
-| Conditional | <i>-ke</i> | 'if' and 'would' |
+| Conditional | <i>-ke</i> | 'would' |
 | Tentative | <i>-te</i> | 'maybe', 'I suppose' |
 | Potential | <i>-čo/-čö</i> | 'can', ability |
 | Permissive | <i>-pe</i> | 'may', permission |

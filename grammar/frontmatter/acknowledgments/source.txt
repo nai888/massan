@@ -10,6 +10,7 @@ Massan Grammar
 - Verbs: https://nai888.github.io/massan/grammar/grammatical-categories/verbs/
 - Adjectives: https://nai888.github.io/massan/grammar/grammatical-categories/adjectives/
 - Numerals: https://nai888.github.io/massan/grammar/grammatical-categories/numerals/
+- Conjunctions: https://nai888.github.io/massan/grammar/grammatical-categories/conjunctions/
 - Word Order: https://nai888.github.io/massan/grammar/syntax/word-order/
 
 # Acknowledgments

@@ -10,6 +10,7 @@ Massan Grammar
 - Verbs: https://nai888.github.io/massan/grammar/grammatical-categories/verbs/
 - Adjectives: https://nai888.github.io/massan/grammar/grammatical-categories/adjectives/
 - Numerals: https://nai888.github.io/massan/grammar/grammatical-categories/numerals/
+- Conjunctions: https://nai888.github.io/massan/grammar/grammatical-categories/conjunctions/
 - Word Order: https://nai888.github.io/massan/grammar/syntax/word-order/
 
 
@@ -400,7 +401,7 @@ The **perfective** is the unmarked viewpoint, like the active voice and the indi
 |------|--------|---------|
 | Indicative | <i>-&empty;</i> | statement of fact (unmarked) |
 | Subjunctive | <i>-ne</i> | wishes, doubt, subordinate events |
-| Conditional | <i>-ke</i> | 'if' and 'would' |
+| Conditional | <i>-ke</i> | 'would' |
 | Tentative | <i>-te</i> | 'maybe', 'I suppose' |
 | Potential | <i>-čo/-čö</i> | 'can', ability |
 | Permissive | <i>-pe</i> | 'may', permission |

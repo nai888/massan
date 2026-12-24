@@ -434,3 +434,19 @@ meaning = "medial"
 [[params.glossary]]
 abbr = "DIST"
 meaning = "distal"
+
+[[params.glossary]]
+abbr = "SS"
+meaning = "same subject"
+
+[[params.glossary]]
+abbr = "DS"
+meaning = "different subject"
+
+[[params.glossary]]
+abbr = "RETRO"
+meaning = "retrospective"
+
+[[params.glossary]]
+abbr = "PROSP"
+meaning = "prospective"

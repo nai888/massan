@@ -10,10 +10,12 @@ const pages = [
     "/massan/grammar/sociolinguistic-context/conceptual-metaphors/",
     "/massan/grammar/frontmatter/",
     "/massan/grammar/frontmatter/acknowledgments/",
+    "/massan/grammar/grammatical-categories/pronouns-and-determiners/",
     "/massan/grammar/lexical-operations/derivation/",
     "/massan/grammar/morphological-typology/morphological-processes/",
     "/massan/grammar/phonology/phonotactics/",
     "/massan/grammar/sociolinguistic-context/kinship-terms/",
+    "/massan/grammar/syntax/word-order/",
     "/massan/grammar/grammatical-categories/verbs/",
     "/massan/grammar/morphological-typology/locus-of-marking/",
     "/massan/grammar/phonology/prosody/",
@@ -49,12 +51,11 @@ const pages = [
     "/massan/posts/figures-and-tables-in-hugo/",
     "/massan/posts/beginning/",
     "/massan/",
-    "/massan/grammar/grammatical-categories/pronouns-and-determiners/",
     "/massan/grammar/",
     "/massan/posts/",
     "/massan/book.min.3bd73aa7fe3de0e17f362f90e9bec76fe03b34207e77ba16e7f83aee5c51bdb1.css",
-  "/massan/en.search-data.min.4431ec2258ad1670678ebd34cb3f213725b448106c8c0d5b130a15ef2e7c70a5.json",
-  "/massan/en.search.min.3e3aedc73250e3d632523bf6e97792c04baa963b7c38238de07d3997bb63b5d3.js",
+  "/massan/en.search-data.min.b3db9f561818acda537f142ac35b068e56430023e48e5725924aa6bc68a49b31.json",
+  "/massan/en.search.min.1ea9500e2f68e7ccc1715e4a0d148396e332d9450397c15e3c5e1d979f4aea42.js",
   
 ];
 

@@ -6,10 +6,11 @@ Massan Grammar
 - Phonotactics: https://nai888.github.io/massan/grammar/phonology/phonotactics/
 - Morphological Typology: https://nai888.github.io/massan/grammar/morphological-typology/morphological-typology/
 - Nouns: https://nai888.github.io/massan/grammar/grammatical-categories/nouns/
+- Pronouns and Determiners: https://nai888.github.io/massan/grammar/grammatical-categories/pronouns-and-determiners/
 - Verbs: https://nai888.github.io/massan/grammar/grammatical-categories/verbs/
 - Adjectives: https://nai888.github.io/massan/grammar/grammatical-categories/adjectives/
 - Numerals: https://nai888.github.io/massan/grammar/grammatical-categories/numerals/
-- Pronouns and Determiners: https://nai888.github.io/massan/grammar/grammatical-categories/pronouns-and-determiners/
+- Word Order: https://nai888.github.io/massan/grammar/syntax/word-order/
 
 
 Today I built out a series of Hugo shortcodes that compliments the glossing shortcodes I built [yesterday](./beginning.md). The shortcodes I built today are more generic, used to number and reference figures and tables. Figure {{< ref example >}} is an example of what this can look like.

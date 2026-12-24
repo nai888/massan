@@ -6,45 +6,49 @@ Massan Grammar
 - Phonotactics: https://nai888.github.io/massan/grammar/phonology/phonotactics/
 - Morphological Typology: https://nai888.github.io/massan/grammar/morphological-typology/morphological-typology/
 - Nouns: https://nai888.github.io/massan/grammar/grammatical-categories/nouns/
+- Pronouns and Determiners: https://nai888.github.io/massan/grammar/grammatical-categories/pronouns-and-determiners/
 - Verbs: https://nai888.github.io/massan/grammar/grammatical-categories/verbs/
 - Adjectives: https://nai888.github.io/massan/grammar/grammatical-categories/adjectives/
 - Numerals: https://nai888.github.io/massan/grammar/grammatical-categories/numerals/
-- Pronouns and Determiners: https://nai888.github.io/massan/grammar/grammatical-categories/pronouns-and-determiners/
+- Word Order: https://nai888.github.io/massan/grammar/syntax/word-order/
 
 
 # Nouns
 
-Nouns in {{< param langName >}} decline to express number and gender and are marked for case to indicate their grammatical role within the clause. Noun affixes are exclusively suffixes.[^wals51] Nouns display very limited syncretism in case marking or number; nearly all declensional forms are unique, with only a few cases merging in specific cases.[^wals28]
+Nouns in {{< param langName >}} decline to express number and gender and are marked for case to indicate their grammatical role within the clause. Noun declensional affixes are exclusively suffixes.[^wals51] Possessive affixes are prefixes. Nouns display very limited syncretism in case marking or number; nearly all declensional forms are unique, with only a few cases merging in specific cases.[^wals28]
 
 [^wals51]: Matthew S. Dryer, "Position of Case Affixes (V2020.6)," in <cite>The World Atlas of Language Structures Online</cite>, ed. Matthew S. Dryer and Martin Haspelmath, Zenodo, 2013, https://wals.info/chapter/51.
+
 [^wals28]: Matthew Baerman and Dunstan Brown, "Case Syncretism (V2020.6)," in <cite>The World Atlas of Language Structures Online</cite>, ed. Matthew S. Dryer and Martin Haspelmath, Zenodo, 2013, https://wals.info/chapter/28.
 
 ## Proper Names and Common Nouns
 
 Common nouns are those that behave in a prototypical way with regards to their morphology and syntax. On the other hand,
 
->[p]roper names are nouns that are used to address and identify particular persons or culturally significant personages or places. Proper names are used to refer to specific individuals both speaker and hearer can identify, therefore they do not usually appear with... modifiers, possessors, [identifying] relative clauses, or other devices that render nouns more identifiable.[^dm39]
+> [p]roper names are nouns that are used to address and identify particular persons or culturally significant personages or places. Proper names are used to refer to specific individuals both speaker and hearer can identify, therefore they do not usually appear with... modifiers, possessors, [identifying] relative clauses, or other devices that render nouns more identifiable.[^dm39]
 
 [^dm39]: Thomas Edward Payne, <cite>Describing Morphosyntax: A Guide for Field Linguists</cite> (Cambridge University Press, 1997), 39.
 
 {{< gloss >}}
-  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 
-In all the examples above, the treatment of the common noun is perfectly acceptable. However, whenever the noun is modified in some way, such as by specifying the number, adding a descriptive adjective, or adding an identifying relative clause, the treatment of the proper name is questionable. These expressions are possible, but the context must be such that the specific referent is not automatically identifiable, which is unusual for proper names. Meanwhile, using the paucal or plural form with a proper name, such as in example ________, changes the meaning to signify the proper name *and their associates*. This is called the associative plural.
+In all the examples above, the treatment of the common noun is perfectly acceptable. However, whenever the noun is modified in some way, such as by specifying the number, adding a descriptive adjective, or adding an identifying relative clause, the treatment of the proper name is questionable. These expressions are possible, but the context must be such that the specific referent is not automatically identifiable, which is unusual for proper names. Meanwhile, using the paucal or plural form with a proper name, such as in example **\_\_\_\_**, changes the meaning to signify the proper name _and their associates_. This is called the associative plural.
 
 ## Gender
 
 Grammatical gender in {{< param langName >}} consists of three[^wals30] sex-based[^wals31] classes. For sex-differentiable nouns, the gender assignment is fairly straightforwardly semantic, and the masculine and feminine genders are used. Other nouns, however, so-called "semantic residue", are distributed between all three genders, including the neuter gender.[^wals32] Thus, while masculine and feminine refer primarily to entities that are considered male or female, numerous exceptions exist, including inanimate objects being classified as one or the other that you might otherwise expect to be in the neuter gender.
 
 [^wals30]: Greville G. Corbett, “Number of Genders (V2020.6),” in <cite>The World Atlas of Language Structures Online</cite>, ed. Matthew S. Dryer and Martin Haspelmath, Zenodo, 2013, https://wals.info/chapter/30.
+
 [^wals31]: Greville G. Corbett, “Sex-Based and Non-Sex-Based Gender Systems (V2020.6),” in <cite>The World Atlas of Language Structures Online</cite>, ed. Matthew S. Dryer and Martin Haspelmath, Zenodo, 2013, https://wals.info/chapter/31.
+
 [^wals32]: Greville G. Corbett, “Systems of Gender Assignment (V2020.6),” in <cite>The World Atlas of Language Structures Online</cite>, ed. Matthew S. Dryer and Martin Haspelmath, Zenodo, 2013, https://wals.info/chapter/32.
 
 A noun's gender is not marked on the noun itself; rather, it is lexicalized. The gender instead affects other morphology like adjective agreement and verbal marking.
 
 {{< gloss >}}
-  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 
 Some nouns are able to change category in certain circumstances. For example, masculine or feminine plants and animals may switch to the neuter gender when they serve as food.
@@ -56,7 +60,7 @@ Grammatical number in {{< param langName >}} consists of three numbers, all of w
 [^wals33]: Matthew S. Dryer, “Coding of Nominal Plurality (V2020.6),” in <cite>The World Atlas of Language Structures Online</cite>, ed. Matthew S. Dryer and Martin Haspelmath, Zenodo, 2013, https://wals.info/chapter/33.
 
 {{< gloss >}}
-  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 
 When a numeral is used to identify the number of a referent noun, the singular is normally used instead of the paucal or plural, even if without the numeral the other forms would be used. Nevertheless, using the other forms in such a situation is not considered ungrammatical.[^wals34]
@@ -64,12 +68,12 @@ When a numeral is used to identify the number of a referent noun, the singular i
 [^wals34]: Martin Haspelmath, “Occurrence of Nominal Plurality (V2020.6),” in <cite>The World Atlas of Language Structures Online</cite>, ed. Matthew S. Dryer and Martin Haspelmath, Zenodo, 2013, https://wals.info/chapter/34.
 
 {{< gloss >}}
-  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 
-Most nouns that represent concrete entities are countable, including some words that in English are uncountable like corn, and by default they are used in the singular form unlike English words like pants or glasses. However, many entities that are not easily split into discrete parts like liquids, grains, and certain abstract concepts are uncountable, such as ________. Occasionally, when a word's semantics cover multiple concepts, a word can be variably countable or uncountable; when ________, it is uncountable, but when it is used to mean ________, it is countable and can be made paucal or plural.
+Most nouns that represent concrete entities are countable, including some words that in English are uncountable like corn, and by default they are used in the singular form unlike English words like pants or glasses. However, many entities that are not easily split into discrete parts like liquids, grains, and certain abstract concepts are uncountable, such as **\_\_\_\_**. Occasionally, when a word's semantics cover multiple concepts, a word can be variably countable or uncountable; when **\_\_\_\_**, it is uncountable, but when it is used to mean **\_\_\_\_**, it is countable and can be made paucal or plural.
 
-People's names can also be declined to the paucal or plural number to indicate the associative plural.[^wals36] This form is used to refer to a person and the other people associated with that person. For example, ________ refers to ________ and two to five other people associated with him. Similarly, ________ refers to ________ and the group he is with.
+People's names can also be declined to the paucal or plural number to indicate the associative plural.[^wals36] This form is used to refer to a person and the other people associated with that person. For example, **\_\_\_\_** refers to **\_\_\_\_** and two to five other people associated with him. Similarly, **\_\_\_\_** refers to **\_\_\_\_** and the group he is with.
 
 [^wals36]: Michael Daniel and Edith Moravcsik, “The Associative Plural (V2020.6),” in <cite>The World Atlas of Language Structures Online</cite>, ed. Matthew S. Dryer and Martin Haspelmath, Zenodo, 2013, https://wals.info/chapter/36.
 
@@ -84,17 +88,18 @@ Since the terms 'subject' and 'object' are so often conflated with case role inc
 Due to {{< param langName >}}'s phonology and phonotactics, as well as the system of consonant gradation, there are four classes of nouns that decline slightly differently for some of the endings.
 
 {{< tab name="noun-classes" caption="Noun Classes" >}}
-  | Class | Description | Root&nbsp;Shape |
-  |-------|-------------|-----------------|
-  | I | Ending with a vowel | ...V, ...VV |
-  | II | Ending with a consonant that is valid in a medial coda | ...n, ...l, ...r, ...s, ...h |
-  | III | Ending with a consonant that is not valid in a medial coda but can lenite | ...t, ...k |
-  | IV | Ending with a consonant that is not valid in a medial coda but does not lenite | ...q, ...ł |
+| Class | Description | Root&nbsp;Shape |
+|-------|-------------|-----------------|
+| I | Ending with a vowel | ...V, ...VV |
+| II | Ending with a consonant that is valid in a medial coda | ...n, ...l, ...r, ...s, ...h |
+| III | Ending with a consonant that is not valid in a medial coda but can lenite | ...t, ...k |
+| IV | Ending with a consonant that is not valid in a medial coda but does not lenite | ...q, ...ł |
 {{< /tab >}}
 
 If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic -l- is added. Class III nouns geminate if they can; in other cases, they add an epenthetic -i-; and in yet more cases, the suffix is broken apart and one letter is moved prior to the root's final consonant. Class IV nouns drop their word-final consonant (and revert to the underlying strong grade version, if appropriate) before attaching the suffix and thereafter behave like a Class I noun. Note that all suffixes listed in table {{< ref noun-declensions >}} are the underlying forms and are subject to nasal assimilation and consonant gradation as appropriate. See table {{< ref example-declensions >}} for examples of all four noun classes in all declensions.
 
 {{< tab name="noun-declensions" caption="Noun Declensions" >}}
+
   <table class="tab-nowrap-data tab-nowrap-headers">
     <thead>
       <tr>
@@ -300,6 +305,7 @@ If a suffix would produce a hiatus in a Class I or Class IV noun, an epenthetic 
 {{< /tab >}}
 
 {{< tab name="example-declensions" caption="Example Declensions" >}}
+
   <table class="tab-nowrap-data tab-nowrap-headers">
     <thead>
       <tr>
@@ -562,13 +568,13 @@ The direct case marks a noun that, generally, is the subject of the verb.[^wikid
 In clauses where the verb is marked with the agent trigger, the direct case is similar to the nominative and marks the agent or instigator of the verb. With intransitive verbs, this role is the subject (the agent or experiencer) of the verb. With transitive verbs, this role is the agent, actor, or instigator of the action.
 
 {{< gloss >}}
-  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 
 In clauses where the verb is marked with the patient trigger, the direct case is similar to the absolutive and marks the patient or experiencer of the verb. With intransitive verbs, this role is the subject (the patient or experiencer) of the verb. With transitive verbs, this role is the patient, experiencer, or receiver of the action.
 
 {{< gloss >}}
-  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 
 ### Indirect
@@ -580,13 +586,13 @@ The indirect case marks a noun that, generally, is the object of the verb. The i
 In clauses where the verb is marked with the agent trigger, the indirect case is similar to the accusative and marks the patient, experiencer, or receiver of the action.
 
 {{< gloss >}}
-  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 
 In clauses where the verb is marked with the patient trigger, the indirect case is similar to the ergative and marks the agent, actor, or instigator of the action.
 
 {{< gloss >}}
-  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 
 ### Vocative
@@ -596,14 +602,14 @@ The vocative case is used to identify the noun (usually a person) being addresse
 [^wikivocative]: "Vocative case," <cite>Wikipedia</cite>, November 5, 2026, https://en.wikipedia.org/w/index.php?title=Vocative_case&oldid=1383963460.
 
 {{< gloss name="vocative-false" >}}
-  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 
 {{< gloss name="vocative-true" >}}
-  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 
-Note that in example {{< gref vocative-false >}}, where ________ is declined to the direct case, ________ plays a semantic role within the clause, being the person who has not been met. On the other hand, in example {{< gref vocative-true >}}, where ________ is declined to the vocative case, ________ has no semantic role within the clause, rather being identified as the person being addressed.
+Note that in example {{< gref vocative-false >}}, where **\_\_\_\_** is declined to the direct case, **\_\_\_\_** plays a semantic role within the clause, being the person who has not been met. On the other hand, in example {{< gref vocative-true >}}, where **\_\_\_\_** is declined to the vocative case, **\_\_\_\_** has no semantic role within the clause, rather being identified as the person being addressed.
 
 ### Genitive
 
@@ -614,14 +620,14 @@ The genitive case is used to identify the possessor of another noun. In other wo
 As with other modifiers, the genitive noun normally follows after the noun it modifies.
 
 {{< gloss name="genitive-single" >}}
-  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 
 {{< gloss name="genitive-multiple" >}}
-  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 
-Note how multiple genitive constructions can be stacked atop each other, as in example {{< gref genitive-multiple >}}. The horse in the example sentence is owned by someone's sister, that person being the sister of ________. This example also demonstrates how the genitive does not necessarily always indicate physical possession, but also association or belonging, such as the relationship between siblings.
+Note how multiple genitive constructions can be stacked atop each other, as in example {{< gref genitive-multiple >}}. The horse in the example sentence is owned by someone's sister, that person being the sister of **\_\_\_\_**. This example also demonstrates how the genitive does not necessarily always indicate physical possession, but also association or belonging, such as the relationship between siblings.
 
 ### Dative
 
@@ -630,13 +636,13 @@ The dative case is used to indicate the indirect object of the verb. Oftentimes 
 [^wikidative]: "Dative case," <cite>Wikipedia</cite>, November 27, 2026, https://en.wikipedia.org/w/index.php?title=Dative_case&oldid=1388240173.
 
 {{< gloss >}}
-  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 
 This arises any time a transitive verb is conjugated to the causative voice, increasing its valency, or to the antipassive voice while still stating the omitted patient of the action.
 
 {{< gloss >}}
-  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 
 ### Locative
@@ -646,7 +652,7 @@ The locative case is used to indicate the location of the action.[^wikilocative]
 [^wikilocative]: "Locative case," <cite>Wikipedia</cite>, July 8, 2026, https://en.wikipedia.org/w/index.php?title=Locative_case&oldid=1363135993.
 
 {{< gloss >}}
-  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 
 ### Allative
@@ -656,7 +662,7 @@ The allative case is used to indicate motion to, onto, or toward the marked noun
 [^wikiallative]: "Allative case," <cite>Wikipedia</cite>, June 22, 2026, https://en.wikipedia.org/w/index.php?title=Allative_case&oldid=1360644190.
 
 {{< gloss >}}
-  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 
 ### Ablative
@@ -666,7 +672,7 @@ The ablative case is used to indicate motion away from or out of the marked noun
 [^wikiablative]: "Ablative case," <cite>Wikipedia</cite>, November 12, 2025, https://en.wikipedia.org/w/index.php?title=Ablative_case&oldid=1321685716.
 
 {{< gloss >}}
-  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 
 ### Prolative
@@ -676,15 +682,15 @@ The prolative case is used to indicate motion through, along, or by way of the m
 [^wikiprolative]: "Prolative case," <cite>Wikipedia</cite>, July 1, 2026, https://en.wikipedia.org/w/index.php?title=Prolative_case&oldid=1362022499.
 
 {{< gloss >}}
-  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 
 ### Essive
 
-The essive case is used to denote a temporary state of being or character in which the subject was at a given time, similar to the English phrase "as a(n) ____".
+The essive case is used to denote a temporary state of being or character in which the subject was at a given time, similar to the English phrase "as a(n) \_\_\_\_".
 
 {{< gloss >}}
-  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 
 The essive case is also used in a temporal sense with certain time-based nouns like the names of weekdays, time periods, and dates.[^wikiessive]
@@ -692,7 +698,7 @@ The essive case is also used in a temporal sense with certain time-based nouns l
 [^wikiessive]: "Essive case," <cite>Wikipedia</cite>, November 27, 2026, https://en.wikipedia.org/w/index.php?title=Essive_case&oldid=1388360721.
 
 {{< gloss >}}
-  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 
 ### Instrumental
@@ -702,7 +708,7 @@ The instrumental case is used to indicate the tool or method by which an action 
 [^wikiinstrumental]: "Instrumental case," <cite>Wikipedia</cite>, November 1, 2026, https://en.wikipedia.org/w/index.php?title=Instrumental_case&oldid=1383130866.
 
 {{< gloss >}}
-  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 
 ### Benefactive
@@ -712,7 +718,7 @@ The benefactive case is used to indicate the benefactor of an action, typically 
 [^wikibenefactive]: "Benefactive case," <cite>Wikipedia</cite>, September 14, 2026, https://en.wikipedia.org/w/index.php?title=Benefactive_case&oldid=1374819564.
 
 {{< gloss >}}
-  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 
 ### Causal
@@ -722,7 +728,7 @@ The causal case is used to indicate the marked noun is the cause or reason for a
 [^wikicausal]: "Causative," <cite>Wikipedia</cite>, November 3, 2026, https://en.wikipedia.org/w/index.php?title=Causative&oldid=1383517788#Causal_case.
 
 {{< gloss >}}
-  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 
 ### Comitative
@@ -732,7 +738,7 @@ The comitative case is used to indicate accompaniment. It is typically used wher
 [^wikicomitative]: "Comitative case," <cite>Wikipedia</cite>, March 22, 2026, https://en.wikipedia.org/w/index.php?title=Comitative_case&oldid=1344772662.
 
 {{< gloss >}}
-  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 
 ### Privative
@@ -742,6 +748,6 @@ The privative case is used to indicate the lack or absence of the marked noun. I
 [^wikiprivative]: "Abessive case," <cite>Wikipedia</cite>, June 22, 2026, https://en.wikipedia.org/w/index.php?title=Abessive_case&oldid=1360606472.
 
 {{< gloss >}}
-  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 

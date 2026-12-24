@@ -43,7 +43,7 @@ The suffix goes on the last noun only. In a list of three or more, the earlier n
 {{< gline line="ortho" free=true >}}<span class="ortho">Kapojaminak kysätä ošorati.</span>{{< /gline >}}
 {{< gline line="source rmn" free=true >}}Kapojaminak kysätä ošorati.{{< /gline >}}
 {{< gline line="rmn" >}}kapo-ja-minak kysät-ä ošor-a-ti{{< /gline >}}
-{{< gline line="gloss" >}}carry-PST-1SG.DIR.AT/3PC.N.IDR table-SG.IDR leaf-SG.IDR-and{{< /gline >}}
+{{< gline line="gloss" >}}carry-PST-1SG.DIR.AT;3PC.N.IDR table-SG.IDR leaf-SG.IDR-and{{< /gline >}}
 {{< gline line="trans" free=true >}}I carried a table and a leaf.{{< /gline >}}
 {{< /gloss >}}
 
@@ -65,7 +65,7 @@ The suffix <i>-po/-pö</i> leaves room for both choices. The suffix <i>-pu/-py</
 {{< gline line="ortho" free=true >}}<span class="ortho">Kapojahitona kysätä ošorapo?</span>{{< /gline >}}
 {{< gline line="source rmn" free=true >}}Kapojahitona kysätä ošorapo?{{< /gline >}}
 {{< gline line="rmn" >}}kapo-ja-hi-tona kysät-ä ošor-a-po{{< /gline >}}
-{{< gline line="gloss" >}}carry-PST-INT-2SG.DIR.AT/3SG.N.IDR table-SG.IDR leaf-SG.IDR-or.INCL{{< /gline >}}
+{{< gline line="gloss" >}}carry-PST-INT-2SG.DIR.AT;3SG.N.IDR table-SG.IDR leaf-SG.IDR-or.INCL{{< /gline >}}
 {{< gline line="trans" free=true >}}Did you carry a table or a leaf (or both)?{{< /gline >}}
 {{< /gloss >}}
 
@@ -73,7 +73,7 @@ The suffix <i>-po/-pö</i> leaves room for both choices. The suffix <i>-pu/-py</
 {{< gline line="ortho" free=true >}}<span class="ortho">Kapojahitona kysätä ošorapu?</span>{{< /gline >}}
 {{< gline line="source rmn" free=true >}}Kapojahitona kysätä ošorapu?{{< /gline >}}
 {{< gline line="rmn" >}}kapo-ja-hi-tona kysät-ä ošor-a-pu{{< /gline >}}
-{{< gline line="gloss" >}}carry-PST-INT-2SG.DIR.AT/3SG.N.IDR table-SG.IDR leaf-SG.IDR-or.EXCL{{< /gline >}}
+{{< gline line="gloss" >}}carry-PST-INT-2SG.DIR.AT;3SG.N.IDR table-SG.IDR leaf-SG.IDR-or.EXCL{{< /gline >}}
 {{< gline line="trans" free=true >}}Did you carry a table or a leaf (one or the other)?{{< /gline >}}
 {{< /gloss >}}
 

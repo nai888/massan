@@ -35,10 +35,11 @@ const pages = [
     "/massan/grammar/sociolinguistic-context/",
     "/massan/grammar/example-texts/",
     "/massan/tags/Lexember/",
-    "/massan/posts/lexember-2026-day-21-and-verbs/",
+    "/massan/posts/lexember-2026-day-24-pronouns-determiners-and-conjunctions/",
     "/massan/tags/lexicon/",
     "/massan/tags/progress/",
     "/massan/tags/",
+    "/massan/posts/lexember-2026-day-21-and-verbs/",
     "/massan/posts/lexember-2026-day-20-phonotactics-and-pronouns/",
     "/massan/posts/lexember-2026-day-06-and-adjectives/",
     "/massan/posts/lexember-2026-day-05-and-numerals/",
@@ -54,8 +55,8 @@ const pages = [
     "/massan/grammar/",
     "/massan/posts/",
     "/massan/book.min.3bd73aa7fe3de0e17f362f90e9bec76fe03b34207e77ba16e7f83aee5c51bdb1.css",
-  "/massan/en.search-data.min.ddc2b2a4c07cd39cf71ea2d2f1f23f05cd6f1364024112aaba4ebf669cd6feb7.json",
-  "/massan/en.search.min.727dfda18f24fef6ad728b4d98d234c2731746ef0a62d9075dcb36929eb995e9.js",
+  "/massan/en.search-data.min.9b1b8fb2e16be787c69a6a472ae31ae8f2615f624ada5093cca7da43c3d6c962.json",
+  "/massan/en.search.min.d77585b8784135c6ea3992137d5ef620c964e8fe34c29818c5ba085632b39a76.js",
   
 ];
 

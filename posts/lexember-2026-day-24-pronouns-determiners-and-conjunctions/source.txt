@@ -1,0 +1,19 @@
+Massan Grammar
+
+- Preface: https://nai888.github.io/massan/grammar/frontmatter/preface/
+- Acknowledgments: https://nai888.github.io/massan/grammar/frontmatter/acknowledgments/
+- Phoneme Inventory: https://nai888.github.io/massan/grammar/phonology/phoneme-inventory/
+- Phonotactics: https://nai888.github.io/massan/grammar/phonology/phonotactics/
+- Morphological Typology: https://nai888.github.io/massan/grammar/morphological-typology/morphological-typology/
+- Nouns: https://nai888.github.io/massan/grammar/grammatical-categories/nouns/
+- Pronouns and Determiners: https://nai888.github.io/massan/grammar/grammatical-categories/pronouns-and-determiners/
+- Verbs: https://nai888.github.io/massan/grammar/grammatical-categories/verbs/
+- Adjectives: https://nai888.github.io/massan/grammar/grammatical-categories/adjectives/
+- Numerals: https://nai888.github.io/massan/grammar/grammatical-categories/numerals/
+- Adverbs: https://nai888.github.io/massan/grammar/grammatical-categories/adverbs/
+- Conjunctions: https://nai888.github.io/massan/grammar/grammatical-categories/conjunctions/
+- Word Order: https://nai888.github.io/massan/grammar/syntax/word-order/
+
+
+Today I filled out the [pronouns and determiners](../grammar/grammatical-categories/pronouns-and-determiners.md) page with a lot more detail and added the [conjunctions](../grammar/grammatical-categories/conjunctions.md) page.
+

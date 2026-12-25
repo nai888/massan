@@ -450,3 +450,7 @@ meaning = "retrospective"
 [[params.glossary]]
 abbr = "PROSP"
 meaning = "prospective"
+
+[[params.glossary]]
+abbr = "ADV"
+meaning = "adverb"

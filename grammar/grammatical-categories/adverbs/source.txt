@@ -186,5 +186,7 @@ A degree word cannot go inside a verb. To strengthen a manner prefix, place the 
 
 ## Comparison
 
-<!-- Comparative and superlative adverbs wait on the design of adjective comparison. -->
+A derived adverb can be compared. Add the adverb suffix <i>-sti</i> to the comparative or superlative stem of the adjective (see [comparison of adjectives](../grammatical-categories/adjectives.md#comparison)). With the adverb <span class="ortho">nalasti</span> <i>nalasti</i> 'well', the comparative is <span class="ortho">nalalisti</span> <i>nalalisti</i> 'better', and the superlative is <span class="ortho">nalanesti</span> <i>nalanesti</i> 'best'. The standard of comparison takes the ablative case.
+
+The degree words <span class="ortho">moc</span> <i>moc</i> 'more', <span class="ortho">mooč</span> <i>mooč</i> 'most', <span class="ortho">wes</span> <i>wes</i> 'less', and <span class="ortho">woos</span> <i>woos</i> 'least' compare adverbs that are not derived from adjectives. They follow the adverb or the verb, like other degree words.
 

@@ -3392,7 +3392,149 @@ Because gender, number, and case are all marked on the adjective, an adjective c
 
 ## Comparison
 
-<!-- Comparative and superlative constructions have not yet been designed. -->
+{{< param langName >}} marks the comparison of adjectives with two bound suffixes, one for the comparative and one for the superlative. The standard of comparison, the thing something is compared with, takes the ablative case. This is the "from" type of locational comparative, in which the standard is marked like the source of a movement.[^wals121] Equality and lesser degree use free degree words instead.
+
+[^wals121]: Leon Stassen, "Comparative Constructions (V2020.6)," in <cite>The World Atlas of Language Structures Online</cite>, ed. Matthew S. Dryer and Martin Haspelmath, Zenodo, 2013, https://wals.info/chapter/121.
+
+{{< tab name="degree-overview" caption="Degrees of Comparison" >}}
+| Degree | Marking | Standard | Example meaning |
+|---|---|---|---|
+| comparative | suffix <i>-lis</i> | ablative | bigger than the river |
+| superlative | suffix <i>-nir</i> | genitive plural (optional) | the biggest of the birds |
+| equative | degree word <i>tuur</i> | comitative | as big as the river |
+| inferior | degree word <i>wes</i> | ablative | less big than the river |
+{{< /tab >}}
+
+### The Comparative
+
+The comparative suffix is <i>-lis</i>. Its vowel is neutral, so it has one form for both [harmony](../phonology/phonotactics.md#vowel-harmony) sets. It joins the stem in much the same way as the adverb suffix <i>-sti</i> (see [derived adverbs](../grammatical-categories/adverbs.md#derived-adverbs)).
+
+- **Short-vowel stems** keep their final vowel. This differs from adjective declension, where the vowel drops before an ending. The suffix begins with a single consonant, so it does not close the stem's last syllable and the stem keeps its strong grade: <i>sopa</i> gives <span class="ortho">sopalis</span> <i>sopalis</i>, not \*<i>sowalis</i>.
+- **Long-vowel and diphthong stems** add <i>-lis</i> directly.
+- **Consonant-final stems** add an epenthetic <i>-i-</i>, so <i>lomet</i> gives <span class="ortho">lometilis</span> <i>lometilis</i>.
+- **Suppletive stems** normally use the singular stem, as they do for adverbs.
+
+Every comparative stem ends in <i>s</i>, so the comparative declines like any other consonant-final stem. It takes the full set of [endings](#declension) and agrees with its noun in gender, number, and case. The neuter singular direct is the bare stem, <span class="ortho">sopalis</span> <i>sopalis</i>. The masculine singular direct is <span class="ortho">sopalises</span> <i>sopalises</i>, and the feminine singular direct is <span class="ortho">sopalisi</span> <i>sopalisi</i>.
+
+The standard of comparison follows the adjective in the ablative case. It does not agree with the adjective. The adjective agrees with the noun that is being described, which comes first in the examples below.
+
+{{< gloss name="adj-cmp-f" >}}
+{{< gline line="ortho" free=true >}}<span class="ortho">iinte sopaliseen maahuniq</span>{{< /gline >}}
+{{< gline line="source rmn" free=true >}}iintelan sopaliseen maahuniq{{< /gline >}}
+{{< gline line="rmn" >}}iinte-lan sopa-lis-een maahun-iq{{< /gline >}}
+{{< gline line="ipa" >}}/ˈiːn.te.lan ˈso.pa.li.seen ˈmaː.hu.niʔ/{{< /gline >}}
+{{< gline line="gloss" >}}bird.SG.ESS big-CMP-F.SG.ESS river-SG.ABL{{< /gline >}}
+{{< gline line="trans" free=true >}}as a bird bigger than the river{{< /gline >}}
+{{< /gloss >}}
+
+{{< gloss name="adj-cmp-n" >}}
+{{< gline line="ortho" free=true >}}<span class="ortho">kysät sopalis iinteq</span>{{< /gline >}}
+{{< gline line="source rmn" free=true >}}kysät sopalis iinteq{{< /gline >}}
+{{< gline line="rmn" >}}kysät sopa-lis iinte-q{{< /gline >}}
+{{< gline line="ipa" >}}/ˈky.sæt ˈso.pa.lis ˈiːn.teʔ/{{< /gline >}}
+{{< gline line="gloss" >}}table.SG.DIR big-CMP.N.SG.DIR bird-SG.ABL{{< /gline >}}
+{{< gline line="trans" free=true >}}the table bigger than the bird{{< /gline >}}
+{{< /gloss >}}
+
+### The Superlative
+
+The superlative suffix is <i>-nir</i>. It joins a stem in the same way as <i>-lis</i>, and the stem takes the full set of endings: <span class="ortho">sopanir</span> <i>sopanir</i>, <span class="ortho">sopaniri</span> <i>sopaniri</i> (feminine singular direct), and so on. After a consonant-final stem it gives <span class="ortho">lometinir</span> <i>lometinir</i>.
+
+A superlative needs no other word. <span class="ortho">sopanir</span> <i>sopanir</i> by itself means &lsquo;the biggest&rsquo; of whatever group the context makes clear. The group may be named in the genitive plural, as in example {{< gref adj-sup-gen >}}, which follows the adjective. As with normal adjectives, superlatives can [stand in as nouns](#adjectives-without-nouns), as in example {{< gref adj-sup-noun-gen >}}.
+
+{{< gloss name="adj-sup" >}}
+{{< gline line="ortho" free=true >}}<span class="ortho">iinte sopaniri</span>{{< /gline >}}
+{{< gline line="source rmn" free=true >}}iinte sopaniri{{< /gline >}}
+{{< gline line="rmn" >}}iinte sopa-nir-i{{< /gline >}}
+{{< gline line="ipa" >}}/ˈiːn.te ˈso.pa.ni.ri/{{< /gline >}}
+{{< gline line="gloss" >}}bird.SG.DIR big-SUP-F.SG.DIR{{< /gline >}}
+{{< gline line="trans" free=true >}}the biggest bird{{< /gline >}}
+{{< /gloss >}}
+
+{{< gloss name="adj-sup-gen" >}}
+{{< gline line="ortho" free=true >}}<span class="ortho">iinte sopaniri iinterin</span>{{< /gline >}}
+{{< gline line="source rmn" free=true >}}iinte sopaniri iinterin{{< /gline >}}
+{{< gline line="rmn" >}}iinte sopa-nir-i iinte-rin{{< /gline >}}
+{{< gline line="ipa" >}}/ˈiːn.te ˈso.pa.ni.ri ˈiːn.te.rin/{{< /gline >}}
+{{< gline line="gloss" >}}bird.SG.DIR big-SUP-F.SG.DIR bird-PL.GEN{{< /gline >}}
+{{< gline line="trans" free=true >}}the biggest bird of the birds{{< /gline >}}
+{{< /gloss >}}
+
+{{< gloss name="adj-sup-noun-gen" >}}
+{{< gline line="ortho" free=true >}}<span class="ortho">sopaniri iinterin</span>{{< /gline >}}
+{{< gline line="source rmn" free=true >}}sopaniri iinterin{{< /gline >}}
+{{< gline line="rmn" >}}sopa-nir-i iinte-rin{{< /gline >}}
+{{< gline line="ipa" >}}/ˈso.pa.ni.ri ˈiːn.te.rin/{{< /gline >}}
+{{< gline line="gloss" >}}big-SUP-F.SG.DIR bird-PL.GEN{{< /gline >}}
+{{< gline line="trans" free=true >}}the biggest of the birds{{< /gline >}}
+{{< /gloss >}}
+
+The superlative marks only the highest degree within a group. A very high degree without a group, as in 'very big', uses the degree word <span class="ortho">moh</span> <i>moh</i> instead.
+
+### The Equative
+
+Equality uses the degree word <span class="ortho">tuur</span> <i>tuur</i> 'as, equally'. It follows the unchanged adjective, and the standard takes the comitative case, as in 'big together with the river'.
+
+{{< gloss name="adj-equ" >}}
+{{< gline line="ortho" free=true >}}<span class="ortho">kysät sopa tuur maahunewe</span>{{< /gline >}}
+{{< gline line="source rmn" free=true >}}kysät sopa tuur maahunewe{{< /gline >}}
+{{< gline line="rmn" >}}kysät sopa tuur maahun-ewe{{< /gline >}}
+{{< gline line="ipa" >}}/ˈky.sæt ˈso.pa ˈtuːr ˈmaː.hu.ne.we/{{< /gline >}}
+{{< gline line="gloss" >}}table.SG.DIR big.N.SG.DIR as river-SG.COM{{< /gline >}}
+{{< gline line="trans" free=true >}}a table as big as the river{{< /gline >}}
+{{< /gloss >}}
+
+### The Inferior Degree
+
+A lesser degree uses the degree words <span class="ortho">wes</span> <i>wes</i> &lsquo;less&rsquo; or <span class="ortho">woos</span> <i>woos</i> &lsquo;least&rsquo;. As with the equative, the adjective keeps its positive form and the degree word follows it. The standard is ablative, as in the comparative.
+
+{{< gloss name="adj-less" >}}
+{{< gline line="ortho" free=true >}}<span class="ortho">kysät sopa wes maahuniq</span>{{< /gline >}}
+{{< gline line="source rmn" free=true >}}kysät sopa wes maahuniq{{< /gline >}}
+{{< gline line="rmn" >}}kysät sopa wes maahun-iq{{< /gline >}}
+{{< gline line="ipa" >}}/ˈky.sæt ˈso.pa ˈwes ˈmaː.hu.niʔ/{{< /gline >}}
+{{< gline line="gloss" >}}table.SG.DIR big.N.SG.DIR less river-SG.ABL{{< /gline >}}
+{{< gline line="trans" free=true >}}a table less big than the river{{< /gline >}}
+{{< /gloss >}}
+
+{{< gloss name="adj-least" >}}
+{{< gline line="ortho" free=true >}}<span class="ortho">kysät sopa woos</span>{{< /gline >}}
+{{< gline line="source rmn" free=true >}}kysät sopa woos{{< /gline >}}
+{{< gline line="rmn" >}}kysät sopa woos{{< /gline >}}
+{{< gline line="ipa" >}}/ˈky.sæt ˈso.pa ˈwoːs/{{< /gline >}}
+{{< gline line="gloss" >}}table.SG.DIR big.N.SG.DIR least{{< /gline >}}
+{{< gline line="trans" free=true >}}the least big table{{< /gline >}}
+{{< /gloss >}}
+
+### Degree Words with Comparison
+
+The degree words of the [adverb](../grammatical-categories/adverbs.md) system combine with comparison. They stay uninflected and follow the adjective, and the standard follows them.
+
+- <span class="ortho">nih</span> <i>nih</i> 'a little' and <span class="ortho">moh</span> <i>moh</i> 'very, much' show how large the difference is, as in <span class="ortho">kysät sopalis nih maahuniq</span> <i>kysät sopalis nih maahuniq</i> 'a table a little bigger than the river'.
+- <span class="ortho">laaq</span> <i>laaq</i> 'too much' goes with the positive and marks excess, as in <span class="ortho">kysät sopa laaq</span> <i>kysät sopa laaq</i> 'a table that is too big'. It can take an ablative standard, 'too big for the river'.
+- <span class="ortho">mooł</span> <i>mooł</i> 'more' is the free counterpart of <i>-lis</i>. It compares things that cannot take the suffix, such as verbs, nouns, and adverbs that are not derived from an adjective. The standard is ablative.
+
+### Forms
+
+{{< tab name="degree-forms" caption="Degree Forms of Sample Adjectives" >}}
+| Positive | Meaning | Comparative | Superlative | Comparative adverb | Superlative adverb |
+|---|---|---|---|---|---|
+| <span class="ortho">sopa</span> <i>sopa</i> | big | <span class="ortho">sopalis</span> <i>sopalis</i> | <span class="ortho">sopanir</span> <i>sopanir</i> | <span class="ortho">sopalisti</span> <i>sopalisti</i> | <span class="ortho">sopanesti</span> <i>sopanesti</i> |
+| <span class="ortho">mäkö</span> <i>mäkö</i> | cold | <span class="ortho">mäkölis</span> <i>mäkölis</i> | <span class="ortho">mäkönir</span> <i>mäkönir</i> | <span class="ortho">mäkölisti</span> <i>mäkölisti</i> | <span class="ortho">mäkönesti</span> <i>mäkönesti</i> |
+| <span class="ortho">nala</span> <i>nala</i> | good | <span class="ortho">nalalis</span> <i>nalalis</i> | <span class="ortho">nalanir</span> <i>nalanir</i> | <span class="ortho">nalalisti</span> <i>nalalisti</i> | <span class="ortho">nalanesti</span> <i>nalanesti</i> |
+| <span class="ortho">lomet</span> <i>lomet</i> | green | <span class="ortho">lometilis</span> <i>lometilis</i> | <span class="ortho">lometinir</span> <i>lometinir</i> | <span class="ortho">lometilisti</span> <i>lometilisti</i> | <span class="ortho">lometinesti</span> <i>lometinesti</i> |
+{{< /tab >}}
+
+The comparative adverb comes from adding <i>-sti</i> to the comparative stem. Because the stem already ends in <i>s</i>, the two <i>s</i> merge, so <i>sopalis</i> gives <span class="ortho">sopalisti</span> <i>sopalisti</i>, not \*<i>sopalissti</i>. For the superlative before the <i>-sti</i> suffix, <i>-nir</i> becomes <i>ne</i>: <span class="ortho">sopanesti</span> <i>sopanesti</i>. Both can take a standard in the ablative.
+
+{{< gloss name="adj-cmp-adv" >}}
+{{< gline line="ortho" free=true >}}<span class="ortho">Kapojanuna nalalisti.</span>{{< /gline >}}
+{{< gline line="source rmn" free=true >}}Kapojanuna nalalisti.{{< /gline >}}
+{{< gline line="rmn" >}}kapo-ja-nuna nala-lis-ti{{< /gline >}}
+{{< gline line="ipa" >}}/ˈka.po.ja.nu.na ˈna.la.lis.ti/{{< /gline >}}
+{{< gline line="gloss" >}}carry-PST-3SG.M.DIR.AT;3SG.N.IDR good-CMP-ADV{{< /gline >}}
+{{< gline line="trans" free=true >}}He carried it better.{{< /gline >}}
+{{< /gloss >}}
 
 ## Deriving Adjectives
 
@@ -3919,7 +4061,9 @@ A degree word cannot go inside a verb. To strengthen a manner prefix, place the 
 
 ## Comparison
 
-<!-- Comparative and superlative adverbs wait on the design of adjective comparison. -->
+A derived adverb can be compared. Add the adverb suffix <i>-sti</i> to the comparative or superlative stem of the adjective (see [comparison of adjectives](../grammatical-categories/adjectives.md#comparison)). With the adverb <span class="ortho">nalasti</span> <i>nalasti</i> 'well', the comparative is <span class="ortho">nalalisti</span> <i>nalalisti</i> 'better', and the superlative is <span class="ortho">nalanesti</span> <i>nalanesti</i> 'best'. The standard of comparison takes the ablative case.
+
+The degree words <span class="ortho">moc</span> <i>moc</i> 'more', <span class="ortho">mooč</span> <i>mooč</i> 'most', <span class="ortho">wes</span> <i>wes</i> 'less', and <span class="ortho">woos</span> <i>woos</i> 'least' compare adverbs that are not derived from adjectives. They follow the adverb or the verb, like other degree words.
 
 
 # Conjunctions

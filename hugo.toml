@@ -454,3 +454,11 @@ meaning = "prospective"
 [[params.glossary]]
 abbr = "ADV"
 meaning = "adverb"
+
+[[params.glossary]]
+abbr = "CMP"
+meaning = "comparative"
+
+[[params.glossary]]
+abbr = "SUP"
+meaning = "superlative"

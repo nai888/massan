@@ -1,6 +1,6 @@
 ---
 title: 'Lexember 2026 Day 25 and Adverbs'
-date: 2026-12-30T21:04:38-06:00
+date: 2026-12-25T15:08:58-06:00
 tags: [Lexember, lexicon, progress]
 params:
   # bookComments: false

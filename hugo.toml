@@ -462,3 +462,23 @@ meaning = "comparative"
 [[params.glossary]]
 abbr = "SUP"
 meaning = "superlative"
+
+[[params.glossary]]
+abbr = "DIM"
+meaning = "diminutive"
+
+[[params.glossary]]
+abbr = "AUG"
+meaning = "augmentative"
+
+[[params.glossary]]
+abbr = "LAU"
+meaning = "laudative"
+
+[[params.glossary]]
+abbr = "PEJ"
+meaning = "pejorative"
+
+[[params.glossary]]
+abbr = "COLL"
+meaning = "collective"

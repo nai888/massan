@@ -35,7 +35,8 @@ const pages = [
     "/massan/grammar/sociolinguistic-context/",
     "/massan/grammar/example-texts/",
     "/massan/tags/Lexember/",
-    "/massan/posts/lexember-2026-day-25-and-adverbs/",
+    "/massan/posts/lexember-2026-day-30-and-derivation/",
+    "/massan/posts/lexember-2026-day-25-and-adverbs-copy/",
     "/massan/tags/lexicon/",
     "/massan/tags/progress/",
     "/massan/tags/",
@@ -56,8 +57,8 @@ const pages = [
     "/massan/grammar/",
     "/massan/posts/",
     "/massan/book.min.6af42a2fcb0ac4f4a3bed0f0ce48f3e9f04a5049696109fe7e887d1d4ce69bce.css",
-  "/massan/en.search-data.min.92108a8845a603a55acd52f29a351d2d51b8c68f33f7c981e705de216cbed384.json",
-  "/massan/en.search.min.4b1a9074ec4c2314005c195b8a73a03c7b746eb50ac2e51404effd7ac8eadff1.js",
+  "/massan/en.search-data.min.8c7bd658a2b709caedb52e616bd1616b2a0c51147896f16f082182bd4352384b.json",
+  "/massan/en.search.min.7362ed4ee332f5ae00cff0416e3d79f61bcbee0f1b836c569fcadc7bea1fb25d.js",
   
 ];
 

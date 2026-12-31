@@ -965,7 +965,7 @@ A superlative needs no other word. <span class="ortho">sopanir</span> <i>sopanir
 {{< gline line="rmn" >}}iinte sopa-nir-i iinte-rin{{< /gline >}}
 {{< gline line="ipa" >}}/ˈiːn.te ˈso.pa.ni.ri ˈiːn.te.rin/{{< /gline >}}
 {{< gline line="gloss" >}}bird.SG.DIR big-SUP-F.SG.DIR bird-PL.GEN{{< /gline >}}
-{{< gline line="trans" free=true >}}the biggest bird of the birds{{< /gline >}}
+{{< gline line="trans" free=true class="questionable" >}}the biggest bird of the birds{{< /gline >}}
 {{< /gloss >}}
 
 {{< gloss name="adj-sup-noun-gen" >}}

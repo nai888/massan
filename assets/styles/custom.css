@@ -36,8 +36,8 @@ body {
 }
 
 /* override hugo-book theme for first header spacing */
-.markdown > :first-child,
-.markdown > section:first-child :first-child {
+.markdown> :first-child,
+.markdown>section:first-child :first-child {
   margin-top: 3rem;
 }
 
@@ -195,12 +195,28 @@ figure.gloss :nth-child(1 of .gl-trans) {
   padding-top: 1.5rem;
 }
 
+.questionable::before {
+  content: 'ˀ ';
+}
+
+.ungrammatical::before {
+  content: '* ';
+}
+
 figure.gloss .gl-trans::before {
-  content: '‘'
+  content: '‘';
+}
+
+figure.gloss .gl-trans.questionable::before {
+  content: 'ˀ ‘';
+}
+
+figure.gloss .gl-trans.ungrammatical::before {
+  content: '* ‘';
 }
 
 figure.gloss .gl-trans::after {
-  content: '’'
+  content: '’';
 }
 
 figure.fig figcaption,

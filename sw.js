@@ -11,11 +11,11 @@ const pages = [
     "/massan/grammar/frontmatter/",
     "/massan/grammar/frontmatter/acknowledgments/",
     "/massan/grammar/grammatical-categories/pronouns-and-determiners/",
-    "/massan/grammar/lexical-operations/derivation/",
     "/massan/grammar/morphological-typology/morphological-processes/",
     "/massan/grammar/phonology/phonotactics/",
     "/massan/grammar/sociolinguistic-context/kinship-terms/",
     "/massan/grammar/syntax/word-order/",
+    "/massan/grammar/lexical-operations/derivation/",
     "/massan/grammar/grammatical-categories/verbs/",
     "/massan/grammar/morphological-typology/locus-of-marking/",
     "/massan/grammar/phonology/prosody/",
@@ -56,8 +56,8 @@ const pages = [
     "/massan/grammar/",
     "/massan/posts/",
     "/massan/book.min.6af42a2fcb0ac4f4a3bed0f0ce48f3e9f04a5049696109fe7e887d1d4ce69bce.css",
-  "/massan/en.search-data.min.55dae9fe625cc1152c05b6635b2171519a068af10c9419753ec3c951012a64d8.json",
-  "/massan/en.search.min.c8ecc3267a672dfd2d876e57d486702ad996b626252b5328d3b1cab03b78a805.js",
+  "/massan/en.search-data.min.92108a8845a603a55acd52f29a351d2d51b8c68f33f7c981e705de216cbed384.json",
+  "/massan/en.search.min.4b1a9074ec4c2314005c195b8a73a03c7b746eb50ac2e51404effd7ac8eadff1.js",
   
 ];
 

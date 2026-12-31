@@ -13,6 +13,7 @@ Massan Grammar
 - Adverbs: https://nai888.github.io/massan/grammar/grammatical-categories/adverbs/
 - Conjunctions: https://nai888.github.io/massan/grammar/grammatical-categories/conjunctions/
 - Word Order: https://nai888.github.io/massan/grammar/syntax/word-order/
+- Derivation: https://nai888.github.io/massan/grammar/lexical-operations/derivation/
 
 
 # Preface
@@ -391,18 +392,18 @@ In this chapter, `C` is any single consonant, `V` is any short or long vowel, `D
 ## At a Glance
 
 {{< tab name="phonotactics-summary" caption="Phonotactic Summary" >}}
-  | Property | Massan |
-  |:---------|:-------|
-  | Canonical syllable | `(C)V(C)` |
-  | Onset clusters | None |
-  | Coda inside a word | <i>n l r s h</i> |
-  | Word-final coda | <i>n l r s h t k q ł</i> |
-  | Nuclei | 8 short vowels, 8 long vowels, 11 diphthongs |
-  | Onsetless syllables | First syllable of a word only, including one-syllable words |
-  | Medial consonant clusters | 45, including 8 geminate consonants |
-  | Word-initial consonants | 15 (all except <i>q</i>) |
-  | Vowel harmony | Back/front; <i>e</i> and <i>i</i> are neutral |
-  | Consonant gradation | 11 strong~weak alternations |
+| Property | Massan |
+|:---------|:-------|
+| Canonical syllable | `(C)V(C)` |
+| Onset clusters | None |
+| Coda inside a word | <i>n l r s h</i> |
+| Word-final coda | <i>n l r s h t k q ł</i> |
+| Nuclei | 8 short vowels, 8 long vowels, 11 diphthongs |
+| Onsetless syllables | First syllable of a word only, including one-syllable words |
+| Medial consonant clusters | 46, including 8 geminate consonants |
+| Word-initial consonants | 15 (all except <i>q</i>) |
+| Vowel harmony | Back/front; <i>e</i> and <i>i</i> are neutral |
+| Consonant gradation | 11 strong~weak alternations |
 {{< /tab >}}
 
 ## Syllable Structure
@@ -410,19 +411,19 @@ In this chapter, `C` is any single consonant, `V` is any short or long vowel, `D
 Every syllable has a nucleus: a short vowel, a long vowel, or a diphthong. Table {{< ref syllable-types >}} shows which syllable types may occur in each position in a word.
 
 {{< tab name="syllable-types" caption="Syllable Types by Position" >}}
-  | Type | Alone | Initial | Medial | Final | Example |
-  |:-----|:-----:|:-------:|:------:|:-----:|:--------|
-  | `V` | ✓ | ✓ |  |  | <span class="ortho">äčö</span> <i>äčö</i> /ˈæ.tʃø/ 'zero' |
-  | `VC` | ✓ | ✓ |  |  | <span class="ortho">ohta-</span> <i>ohta-</i> /ˈoh.ta/ 'good' ({{< ilgl >}}PL{{< /ilgl >}}) |
-  | `D` | ✓ | ✓ |  |  | <sup>†</sup> <span class="ortho">ai</span> <i>ai</i> /ai/ |
-  | `DC` | ✓ | ✓ |  |  | <sup>†</sup> <span class="ortho">aul</span> <i>aul</i> /aul/ |
-  | `CV` | ✓ | ✓ | ✓ | ✓ | <span class="ortho">karu</span> <i>karu</i> /ˈka.ru/ &lsquo;twenty&rsquo; |
-  | `CVC` | ✓ | ✓ | ✓ | ✓ | <span class="ortho">jantu</span> <i>jantu</i> /ˈjan.tu/ &lsquo;thousand&rsquo;<br /><span class="ortho">kysät</span> <i>kysät</i> /ˈky.sæt/ &lsquo;table&rsquo; |
-  | `CD` | ✓ | ✓ | ✓ | ✓ | <span class="ortho">naihu</span> <i>naihu</i> /ˈnai.hu/ 'wind'<br /><span class="ortho">šau</span> <i>šau</i> /ʃau/ 'one' |
-  | `CDC` | ✓ | ✓ | ✓ | ✓ | <sup>†</sup> <span class="ortho">naih</span> <i>naih</i> /naih/ [naiç] (rare) |
-  | `GV` |  |  | ✓ | ✓ | <span class="ortho">tappola</span> <i>tappola</i> /ˈtap.po.la/ ({{< ilgl >}}star-IDR{{< /ilgl >}}) |
-  | `GD` |  |  | ✓ | ✓ | <sup>†</sup> <span class="ortho">tappai</span> <i>tappai</i> /ˈtap.pai/ (rare) |
-  | `GVC`, `GDC` |  |  | ✓* | ✓* | underlying only |
+| Type | Alone | Initial | Medial | Final | Example |
+|:-----|:-----:|:-------:|:------:|:-----:|:--------|
+| `V` | ✓ | ✓ | | | <span class="ortho">äčö</span> <i>äčö</i> /ˈæ.tʃø/ 'zero' |
+| `VC` | ✓ | ✓ | | | <span class="ortho">ohta-</span> <i>ohta-</i> /ˈoh.ta/ 'good' ({{< ilgl >}}PL{{< /ilgl >}}) |
+| `D` | ✓ | ✓ | | | <sup>†</sup> <span class="ortho">ai</span> <i>ai</i> /ai/ |
+| `DC` | ✓ | ✓ | | | <sup>†</sup> <span class="ortho">aul</span> <i>aul</i> /aul/ |
+| `CV` | ✓ | ✓ | ✓ | ✓ | <span class="ortho">karu</span> <i>karu</i> /ˈka.ru/ &lsquo;twenty&rsquo; |
+| `CVC` | ✓ | ✓ | ✓ | ✓ | <span class="ortho">jantu</span> <i>jantu</i> /ˈjan.tu/ &lsquo;thousand&rsquo;<br /><span class="ortho">kysät</span> <i>kysät</i> /ˈky.sæt/ &lsquo;table&rsquo; |
+| `CD` | ✓ | ✓ | ✓ | ✓ | <span class="ortho">naihu</span> <i>naihu</i> /ˈnai.hu/ 'wind'<br /><span class="ortho">šau</span> <i>šau</i> /ʃau/ 'one' |
+| `CDC` | ✓ | ✓ | ✓ | ✓ | <sup>†</sup> <span class="ortho">naih</span> <i>naih</i> /naih/ [naiç] (rare) |
+| `GV` | | | ✓ | ✓ | <span class="ortho">tappola</span> <i>tappola</i> /ˈtap.po.la/ ({{< ilgl >}}star-IDR{{< /ilgl >}}) |
+| `GD` | | | ✓ | ✓ | <sup>†</sup> <span class="ortho">tappai</span> <i>tappai</i> /ˈtap.pai/ (rare) |
+| `GVC`, `GDC` | | | ✓* | ✓* | underlying only |
 {{< /tab >}}
 
 \* A geminate cannot begin a closed syllable on the surface; it is shortened (see [Consonant Gradation](#consonant-gradation)), so GVC syllables are never pronounced as such.
@@ -443,16 +444,16 @@ Because every syllable after the first begins with a consonant, roots contain no
 There are eight short vowels (<i>a o u ä ö y e i</i>), eight long vowels (<i>aa oo uu ää öö yy ee ii</i>), and eleven diphthongs. A long vowel or diphthong is a single nucleus. Diphthongs consist of a non-high vowel followed by a high one, and they obey vowel harmony, which explains the gaps in table {{< ref diphthongs >}}.
 
 {{< tab name="diphthongs" caption="Diphthongs" >}}
-  | | <i>-i</i> | <i>-u</i> | <i>-y</i> |
-  |:--|:--:|:--:|:--:|
-  | <i>a-</i> | ai | au | |
-  | <i>o-</i> | oi | ou | |
-  | <i>ä-</i> | äi | | äy |
-  | <i>ö-</i> | öi | | öy |
-  | <i>e-</i> | ei | eu | ey |
+| | <i>-i</i> | <i>-u</i> | <i>-y</i> |
+|:--|:--:|:--:|:--:|
+| <i>a-</i> | ai | au | |
+| <i>o-</i> | oi | ou | |
+| <i>ä-</i> | äi | | äy |
+| <i>ö-</i> | öi | | öy |
+| <i>e-</i> | ei | eu | ey |
 {{< /tab >}}
 
-The combinations *<i>ay</i>, *<i>oy</i>, *<i>äu</i>, and *<i>öu</i> would mix a back vowel with a front one and so do not occur.
+The combinations _<i>ay</i>, _<i>oy</i>, _<i>äu</i>, and _<i>öu</i> would mix a back vowel with a front one and so do not occur.
 
 ### Onsets
 
@@ -465,36 +466,36 @@ Any of the sixteen single consonants may begin a syllable inside a word. Word-in
 ### Codas
 
 {{< tab name="codas" caption="Coda Consonants" >}}
-  | Position | Consonants | Examples |
-  |:---------|:-----------|:---------|
-  | Inside a word | <i>n l r s h</i> | <span class="ortho">jantu</span> <i>jantu</i> /ˈjan.tu/ &lsquo;thousand&rsquo;<br /><span class="ortho">naihulka</span> <i>naihulka</i> /ˈnai.hul.ka/ ({{< ilgl >}}wind-DAT.PC{{< /ilgl >}})<br /><span class="ortho">piirkaru</span> <i>piirkaru</i> /ˈpiːr.ka.ru/ 'one hundred twenty'<br /><span class="ortho">naihuste</span> <i>naihuste</i> /ˈnai.hus.te/ ({{< ilgl >}}wind-LOC.PL{{< /ilgl >}})<br /><span class="ortho">sowuhka</span> <i>sowuhka</i> /ˈso.wuh.ka/ ({{< ilgl >}}large-M.PRO.PC{{< /ilgl >}}) |
-  | Word-final | <i>n l r s h t k q ł</i> | <span class="ortho">maahun</span> <i>maahun</i> /ˈmaː.hun/ ({{< ilgl >}}river-DIR.SG{{< /ilgl >}})<br /><span class="ortho">łöpiir</span> <i>łöpiir</i> /ˈtłø.piːr/ &lsquo;three hundred&rsquo;<br /><span class="ortho">kysät</span> <i>kysät</i> /ˈky.sæt/ ({{< ilgl >}}table-DIR.SG{{< /ilgl >}})<br /><span class="ortho">sowuk</span> <i>sowuk</i> /ˈso.wuk/ ({{< ilgl >}}large-M.DIR.PC{{< /ilgl >}})<br /><span class="ortho">sowuq</span> <i>sowuq</i> /ˈso.wuʔ/ ({{< ilgl >}}large-M.ABL.SG{{< /ilgl >}})<br /><span class="ortho">tapoł</span> <i>tapoł</i> /ˈta.potł/ ({{< ilgl >}}star-DIR.SG{{< /ilgl >}}) |
+| Position | Consonants | Examples |
+|:---------|:-----------|:---------|
+| Inside a word | <i>n l r s h</i> | <span class="ortho">jantu</span> <i>jantu</i> /ˈjan.tu/ &lsquo;thousand&rsquo;<br /><span class="ortho">naihulka</span> <i>naihulka</i> /ˈnai.hul.ka/ ({{< ilgl >}}wind-DAT.PC{{< /ilgl >}})<br /><span class="ortho">piirkaru</span> <i>piirkaru</i> /ˈpiːr.ka.ru/ 'one hundred twenty'<br /><span class="ortho">naihuste</span> <i>naihuste</i> /ˈnai.hus.te/ ({{< ilgl >}}wind-LOC.PL{{< /ilgl >}})<br /><span class="ortho">sowuhka</span> <i>sowuhka</i> /ˈso.wuh.ka/ ({{< ilgl >}}large-M.PRO.PC{{< /ilgl >}}) |
+| Word-final | <i>n l r s h t k q ł</i> | <span class="ortho">maahun</span> <i>maahun</i> /ˈmaː.hun/ ({{< ilgl >}}river-DIR.SG{{< /ilgl >}})<br /><span class="ortho">łöpiir</span> <i>łöpiir</i> /ˈtłø.piːr/ &lsquo;three hundred&rsquo;<br /><span class="ortho">kysät</span> <i>kysät</i> /ˈky.sæt/ ({{< ilgl >}}table-DIR.SG{{< /ilgl >}})<br /><span class="ortho">sowuk</span> <i>sowuk</i> /ˈso.wuk/ ({{< ilgl >}}large-M.DIR.PC{{< /ilgl >}})<br /><span class="ortho">sowuq</span> <i>sowuq</i> /ˈso.wuʔ/ ({{< ilgl >}}large-M.ABL.SG{{< /ilgl >}})<br /><span class="ortho">tapoł</span> <i>tapoł</i> /ˈta.potł/ ({{< ilgl >}}star-DIR.SG{{< /ilgl >}}) |
 {{< /tab >}}
 
-The consonants <i>t k q ł</i> may end a word but may not close a syllable inside it. This is why stems ending in them change before a consonant-initial suffix (see [Repairs at Morpheme Boundaries](#repairs-at-morpheme-boundaries)). The consonant <i>m</i> is never a coda in underlying forms; it appears as one only through assimilation (<i>mp</i>) and gradation (<i>mm</i>). The consonants <i>m p c č š j w</i> and geminates never end a word.
+The consonants <i>t k q ł</i> may end a word but may not close a syllable inside it. This is why stems ending in them change before a consonant-initial suffix (see [Repairs at Morpheme Boundaries](#repairs-at-morpheme-boundaries)). The consonant <i>m</i> is never a coda in underlying forms; it appears as one only through assimilation (<i>np &rarr; mp</i> and <i>nm &rarr; mm</i>) and gradation (<i>mp &rarr; mm</i>). The consonants <i>m p c č š j w</i> and geminates never end a word.
 
 ### Clusters
 
-Clusters occur only inside a word, across a syllable boundary. Table {{< ref clusters >}} lists all 42.
+Clusters occur only inside a word, across a syllable boundary. Table {{< ref clusters >}} lists all of them.
 
 {{< tab name="clusters" caption="Medial Clusters" >}}
-  | First | May be followed by |
-  |:------|:-------------------|
-  | <i>n</i> | <i>t k q c č ł s š r n j</i> (and <i>p</i>, assimilates to <i>mp</i>) |
-  | <i>m</i> | <i>p m</i> (derived only) |
-  | <i>l</i> | <i>p t k q m n l r</i> |
-  | <i>r</i> | <i>p t k q m n l r</i> |
-  | <i>s</i> | <i>p t k q m n r s</i> |
-  | <i>h</i> | <i>p t k m n</i> |
+| First | May be followed by |
+|:------|:-------------------|
+| <i>n</i> | <i>t k q c č ł s š r n j w</i> (and <i>m</i> and <i>p</i>, assimilates to <i>m</i>) |
+| <i>m</i> | <i>p m</i> (derived only) |
+| <i>l</i> | <i>p t k q m n l r</i> |
+| <i>r</i> | <i>p t k q m n l r</i> |
+| <i>s</i> | <i>p t k q m n r s</i> |
+| <i>h</i> | <i>p t k m n</i> |
 {{< /tab >}}
 
 The pattern can be summarized as follows.
 
 - Only <i>n l r s h</i> (and derived <i>m</i>) can be the first member. Stops, affricates, <i>š</i>, <i>j</i>, and <i>w</i> never are.
-- The affricates <i>c č ł</i>, the consonant <i>š</i>, and the glide <i>j</i> can follow only <i>n</i>. The glide <i>w</i> and the consonant <i>h</i> never follow another consonant.
+- The affricates <i>c č ł</i>, the consonant <i>š</i>, and the glides <i>j w</i> can follow only <i>n</i>. The consonant <i>h</i> never follows another consonant.
 - After <i>l</i> or <i>r</i>, only stops, <i>q</i>, nasals, and liquids may follow. After <i>s</i> the same set is allowed, with <i>s</i> instead of <i>l</i>. After <i>h</i>, only <i>p t k m n</i>.
-- The nasal <i>n</i> cannot be followed by <i>m l w h</i>.
-- Identical consonants may cluster only as <i>pp tt kk nn ll rr ss</i> (and <i>mm</i>, from gradation). These occur only after a vowel.
+- The nasal <i>n</i> cannot be followed by <i>l h</i>.
+- Identical consonants may cluster only as <i>pp tt kk nn ll rr ss</i> (and <i>mm</i>, from assimilation or gradation). These occur only after a vowel.
 - A diphthong is treated like any other nucleus: it may be followed by a single consonant, a geminate, or any of the clusters.
 
 When <i>r</i> takes part in a cluster it tends toward an approximant (see [Phoneme Inventory](./phoneme-inventory.md)).
@@ -504,7 +505,7 @@ When <i>r</i> takes part in a cluster it tends toward an approximant (see [Phone
 The stops <i>pp</i>, <i>tt</i>, and <i>kk</i> are phonemically long. They contrast with the short stops and appear only after a vowel and before an open syllable. Doubled <i>nn</i>, <i>ll</i>, <i>rr</i>, <i>mm</i>, and <i>ss</i> also occur, arising from clusters or gradation, and are pronounced long; <i>rr</i> is trilled.
 
 {{< gloss name="phon-geminate" >}}
-  {{< gline free=true >}}<span class="ortho">tappola</span> <i>tappola</i> 'star' ({{< ilgl >}}star-IDR.SG{{< /ilgl >}}){{< /gline >}}
+{{< gline free=true >}}<span class="ortho">tappola</span> <i>tappola</i> 'star' ({{< ilgl >}}star-IDR.SG{{< /ilgl >}}){{< /gline >}}
 {{< /gloss >}}
 
 ## Syllabification
@@ -526,36 +527,36 @@ Because clusters are always divided and only the first syllable can lack an onse
 Within a word, vowels agree in backness. The back vowels are <i>a o u</i> (and <i>aa oo uu</i>); the front vowels are <i>ä ö y</i> (and <i>ää öö yy</i>). The vowels <i>e</i> and <i>i</i> (and <i>ee</i> and <i>ii</i>) are neutral: they occur with either set and do not affect it. The first non-neutral vowel of the root determines the harmony of the whole word, including any prefixes and suffixes. If a root contains only neutral vowels, it is considered to have back vowels for the sake of vowel harmony with affixes.
 
 {{< tab name="harmony-sets" caption="Harmony Sets" >}}
-  | Set | Vowels | Examples |
-  |:----|:-------|:---------|
-  | Back | <i>a o u aa oo uu</i> | <span class="ortho">naihu</span> <i>naihu</i> 'wind'<br /><span class="ortho">maahun</span> <i>maahun</i> 'river'<br /><span class="ortho">tapoł</span> <i>tapoł</i> 'star'<br /><span class="ortho">cen</span> <i>cen</i> 'four'<br /><span class="ortho">piir</span> <i>piir</i> 'hundred' |
-  | Front | <i>ä ö y ää öö yy</i> | <span class="ortho">kysät</span> <i>kysät</i> &lsquo;table&rsquo;<br /><span class="ortho">mäkö</span> <i>mäkö</i> 'cold' |
+| Set | Vowels | Examples |
+|:----|:-------|:---------|
+| Back | <i>a o u aa oo uu</i> | <span class="ortho">naihu</span> <i>naihu</i> 'wind'<br /><span class="ortho">maahun</span> <i>maahun</i> 'river'<br /><span class="ortho">tapoł</span> <i>tapoł</i> 'star'<br /><span class="ortho">cen</span> <i>cen</i> 'four'<br /><span class="ortho">piir</span> <i>piir</i> 'hundred' |
+| Front | <i>ä ö y ää öö yy</i> | <span class="ortho">kysät</span> <i>kysät</i> &lsquo;table&rsquo;<br /><span class="ortho">mäkö</span> <i>mäkö</i> 'cold' |
 {{< /tab >}}
 
 Non-neutral affix vowels alternate with the root: <i>a</i>\~<i>ä</i>, <i>o</i>\~<i>ö</i>, and <i>u</i>\~<i>y</i>, and likewise for their long counterparts. In compounds, harmony is checked separately within each member, so a single compound word can include both front and back vowels (see [numerals](../grammatical-categories/numerals.md) for several examples).
 
 ### Assimilation and Allophony
 
-The nasal <i>n</i> becomes <i>m</i> before <i>p</i>. Before <i>k</i> it is pronounced [ŋ], though the orthography is not changed. Other allophony, such as [ç] for <i>h</i> after <i>i</i> or <i>y</i> and the realizations of <i>r</i>, is described in the [Phoneme Inventory](./phoneme-inventory.md).
+The nasal <i>n</i> becomes <i>m</i> before <i>m p</i>. Before <i>k</i> it is pronounced [ŋ], though the orthography is not changed. Other allophony, such as [ç] for <i>h</i> after <i>i</i> or <i>y</i> and the realizations of <i>r</i>, is described in the [Phoneme Inventory](./phoneme-inventory.md).
 
 ### Consonant Gradation
 
 Gradation alternates a stem's consonant between a strong grade and a weak grade. A gradable consonant is strong when it begins an open syllable, and weak when it begins a closed syllable that is not the first syllable of the word. A syllable counts as closed if it has a coda (i.e., a consonant cluster or geminate). Adding or removing a suffix changes which syllables are closed, so a stem alternates across its paradigm.
 
 {{< tab name="gradation" caption="Consonant Gradation" >}}
-  | Strong | Weak | Example |
-  |:-----:|:----:|:--------|
-  | pp | p | <i>tappola</i> \~ <i>tapoł</i> |
-  | tt | t | <i>kysät-tän</i> &rarr; <i>kysätän</i> |
-  | kk | k | <sup>†</sup> <i>akka</i> \~ <sup>†</sup> <i>akan</i> |
-  | p | w | <i>sopi</i> \~ <i>sowes</i> |
-  | t | r | <i>lometi</i> \~ <i>lomeres</i> |
-  | k | q | <i>mäki</i> \~ <i>mäqes</i> |
-  | mp | mm | <i>maahumpa</i> \~ <i>maahummak</i> |
-  | nt | nn | <i>maahun-tin</i> &rarr; <i>maahunnin</i> |
-  | nk | nj | <i>maahun-kin</i> &rarr; <i>maahunjin</i> |
-  | lt | ll | <sup>†</sup> <i>joltee</i> \~ <sup>†</sup> <i>jolleen</i> |
-  | rt | rr | <sup>†</sup> <i>marte</i> \~ <sup>†</sup> <i>marret</i> |
+| Strong | Weak | Example |
+|:-----:|:----:|:--------|
+| pp | p | <i>tappola</i> \~ <i>tapoł</i> |
+| tt | t | <i>kysät-tän</i> &rarr; <i>kysätän</i> |
+| kk | k | <sup>†</sup> <i>akka</i> \~ <sup>†</sup> <i>akan</i> |
+| p | w | <i>sopi</i> \~ <i>sowes</i> |
+| t | r | <i>lometi</i> \~ <i>lomeres</i> |
+| k | q | <i>mäki</i> \~ <i>mäqes</i> |
+| mp | mm | <i>maahumpa</i> \~ <i>maahummak</i> |
+| nt | nn | <i>maahun-tin</i> &rarr; <i>maahunnin</i> |
+| nk | nj | <i>maahun-kin</i> &rarr; <i>maahunjin</i> |
+| lt | ll | <sup>†</sup> <i>joltee</i> \~ <sup>†</sup> <i>jolleen</i> |
+| rt | rr | <sup>†</sup> <i>marte</i> \~ <sup>†</sup> <i>marret</i> |
 {{< /tab >}}
 
 Several points follow from table {{< ref gradation >}}.
@@ -570,15 +571,16 @@ Several points follow from table {{< ref gradation >}}.
 When affixation or compounding would break the phonotactics, one of several repairs applies. The [nouns chapter](../grammatical-categories/nouns.md) gives the full pattern.
 
 {{< tab name="repairs" caption="Repairs" >}}
-  | Problem | Repair | Example |
-  |:--------|:-------|:--------|
-  | Hiatus at a vowel-final stem | Epenthetic <i>-l-</i> | <i>naihu-a</i> &rarr; <i>naihula</i> |
-  | Stem-final <i>t k</i> before a consonant | Gemination, epenthetic <i>-i-</i>, or metathesis | <i>kysät-tä</i> &rarr; <i>kysättä</i><br /><i>kysät-kä</i> &rarr; <i>kysätikä</i> |
-  | Stem-final <i>q ł</i> before a suffix | Final consonant dropped | <i>tapoł-la</i> → <i>tappola</i> |
-  | Illegal cluster at a compound junction | Epenthetic <i>-i-</i> | <i>piir</i> + <i>cen</i> → <i>piiricen</i> |
+| Problem | Repair | Example |
+|:--------|:-------|:--------|
+| Hiatus at a vowel-final stem | Epenthetic <i>-l-</i> | <i>naihu-a</i> &rarr; <i>naihula</i> |
+| Stem-final <i>t k</i> before a consonant | Gemination, epenthetic <i>-i-</i>, or metathesis | <i>kysät-tä</i> &rarr; <i>kysättä</i><br /><i>kysät-kä</i> &rarr; <i>kysätikä</i> |
+| Stem-final <i>q ł</i> before a suffix | Final consonant dropped | <i>tapoł-la</i> → <i>tappola</i> |
+| Illegal cluster at a compound junction | Epenthetic <i>-i-</i> | <i>piir</i> + <i>cen</i> → <i>piiricen</i> |
 {{< /tab >}}
 
 In compounds, nasal assimilation applies across the join (<i>ran</i> + <i>piir</i> → <i>rampiir</i>), but gradation does not.
+
 
 # Morphological Typology
 
@@ -1997,7 +1999,7 @@ The two slots can both be filled. The action prefix stands outside the means pre
 
 **Joins.** The coda of a prefix meets the first consonant of what follows: the next prefix, or the root. If the cluster is legal, the two simply join. If it is forbidden, the epenthetic <i>-i-</i> separates them.
 
-- After <i>-n</i>, the prefix needs <i>-i-</i> before <i>h m l w</i>.
+- After <i>-n</i>, the prefix needs <i>-i-</i> before <i>h l</i>.
 - After <i>-l</i> and <i>-r</i>, it needs <i>-i-</i> before <i>c ł č s š h j w</i>.
 - After <i>-s</i>, it needs <i>-i-</i> before <i>c ł č š h l j w</i>.
 - No prefix ends in <i>-h</i>, so that coda is not a concern.
@@ -2006,7 +2008,7 @@ The two slots can both be filled. The action prefix stands outside the means pre
 **Gradation.** Because the prefix is part of the word, normal [gradation](../phonology/phonotactics.md) applies. It has three visible effects:
 
 - **After the negative prefix.** Once <i>ei-</i> stands before it, a prefix is no longer in the first syllable of the word, and its closed syllable weakens. Seven prefixes show this: <i>tol-</i> gives <i>eirol-</i>, <i>kur-</i> gives <i>eiqur-</i>, <i>pus-</i> gives <i>eiwus-</i>, <i>tar-</i> gives <i>eirar-</i>, <i>kas-</i> gives <i>eiqas-</i>, <i>tuh-</i> gives <i>eiruh-</i>, and <i>poh-</i> gives <i>eiwoh-</i>. For example, <span class="ortho">eiqurkapojanuna</span> <i>eiqurkapojanuna</i> 'He did not drag it.' The other 21 prefixes do not begin with a gradable consonant, so they do not change.
-- **Between the two prefixes.** A means prefix is a closed syllable. When it follows an action prefix that ends in a nasal or <i>l</i>, its onset weakens by the usual rules. The action prefixes <i>jan-</i> and <i>hon-</i> end in <i>n</i>: <i>jan-</i> + <i>kas-</i> gives <i>janjas-</i> (<i>nk</i> → <i>nj</i>), <i>hon-</i> + <i>tol-</i> gives <i>honnol-</i> (<i>nt</i> → <i>nn</i>), and <i>jan-</i> + <i>pus-</i> gives <i>jammus-</i> (<i>np</i> → <i>mm</i>). The action prefix <i>sul-</i> ends in <i>l</i>: <i>sul-</i> + <i>tol-</i> gives <i>sullol-</i> (<i>lt</i> → <i>ll</i>). The prefixes <i>was-</i>, <i>lah-</i>, and <i>poh-</i> end in <i>s</i> or <i>h</i> and cause no change.
+- **Between the two prefixes.** A means prefix is a closed syllable. When it follows an action prefix that ends in a nasal or <i>l</i>, its onset weakens by the usual rules. The action prefixes <i>jan-</i> and <i>hon-</i> end in <i>n</i> and can further cause assimilation: <i>jan-</i> + <i>kas-</i> gives <i>janjas-</i> (<i>nk</i> → <i>nj</i>), <i>hon-</i> + <i>tol-</i> gives <i>honnol-</i> (<i>nt</i> → <i>nn</i>), <i>jan-</i> + <i>pus-</i> gives <i>jammus-</i> (<i>np</i> → <i>mm</i>), <i>jan-</i> + <i>man-</i> gives <i>jamman-</i> (<i>nm</i> → <i>mm</i>), <i>jan-</i> + <i>mes-</i> gives <i>jammes-</i> (<i>nm</i> → <i>mm</i>) and <i>jan-</i> + <i>wuh-</i> gives <i>janwuh-</i>. The action prefix <i>sul-</i> ends in <i>l</i>: <i>sul-</i> + <i>tol-</i> gives <i>sullol-</i> (<i>lt</i> → <i>ll</i>). The prefixes <i>was-</i>, <i>lah-</i>, and <i>poh-</i> end in <i>s</i> or <i>h</i> and cause no change.
 - **Before a root with a closed first syllable.** The first syllable of the root is no longer the first syllable of the word, so its onset can weaken after the prefix coda. With a root such as <i>kalto</i>, <i>man-</i> + <i>kalto</i> gives <i>manjalto</i> (<i>nk</i> → <i>nj</i>). With a root such as <i>talto</i>, <i>kur-</i> + <i>talto</i> gives <i>kurralto</i> (<i>rt</i> → <i>rr</i>), and <i>tol-</i> + <i>talto</i> gives <i>tollalto</i> (<i>lt</i> → <i>ll</i>). Roots with an open first syllable, such as <i>kapo</i> and <i>sala</i>, are never affected. (The roots <i>kalto</i> and <i>talto</i> are invented.)
 
 After an incorporated noun, the root keeps its strong grade, because the noun is a compound member.
@@ -2484,7 +2486,7 @@ For full self-action, use the reflexive or reciprocal voice.
 | Infinitive | Suffix | Use | Example |
 |------------|--------|-----|---------|
 | First | <i>-ta/-tä</i> | 'to V', the action itself | <i>kapota</i> 'to carry' |
-| Second | <i>-lle-</i> | participle | <i>kawolle</i> 'carrying, carried' |
+| Second | <i>-lle-</i> | participle | <i>kawolle</i> 'carrying', <i>kaponulle</i> 'carried' |
 | Third | <i>-mis</i> | gerundive | <i>kapomis</i> 'carrying (as a thing)' |
 {{< /tab >}}
 
@@ -3552,7 +3554,6 @@ Adjectives can be derived from other word classes through [derivation](../lexica
 
 # Numerals
 
-
 {{< param langName >}} cardinal numerals form a hybrid vigesimal--decimal system.[^wals131] Counting proceeds in fives up to twenty, in twenties up to one hundred, and by powers of ten thereafter. Numerals are built from twelve different roots, which are combined into a single compound word for any number larger than a root itself.
 
 [^wals131]: Bernard Comrie, "Numeral Bases (V2020.6)," in <cite>The World Atlas of Language Structures Online</cite>, ed. Matthew S. Dryer and Martin Haspelmath, Zenodo, 2013, https://wals.info/chapter/131.
@@ -3562,6 +3563,7 @@ Adjectives can be derived from other word classes through [derivation](../lexica
 {{< param langName >}} has a root for each of the digits zero through four, for the sub-bases five, ten, and fifteen, and for the bases twenty, one hundred, one thousand, and one million, as shown in table {{< ref numeral-roots >}}. None of these roots can be analyzed further. Each numeral root follows the vowel harmony of its own vowels, so the roots are a mix of front, back, and neutral.
 
 {{< tab name="numeral-roots" caption="Numeral Roots" >}}
+
   <table class="tab-nowrap-data tab-nowrap-headers">
     <thead>
       <tr>
@@ -3650,9 +3652,9 @@ Adjectives can be derived from other word classes through [derivation](../lexica
     <tr>
       <td class="tab-right ortho">1,000,000</td>
       <td class="tab-right">1,000,000</td>
-      <td class="ortho">mołuta</td>
-      <td>mołuta</td>
-      <td>/ˈmo.tɬu.ta/</td>
+      <td class="ortho">mołutu</td>
+      <td>mołutu</td>
+      <td>/ˈmo.tɬu.tu/</td>
     </tr>
   </table>
 {{< /tab >}}
@@ -3666,41 +3668,41 @@ Numerals are combined into compound words, from largest to smallest element.
 When a larger value precedes a smaller value, the effect is additive; the following number is added to the value of the preceding number. Numbers from 6--9, 11--14, and 16--19 are formed this way.
 
 {{< gloss name="num-eleven" >}}
-  {{< gline line="ortho" free=true >}}<span class="ortho">maašau</span>{{< /gline >}}
-  {{< gline line="source rmn" free=true >}}maašau{{< /gline >}}
-  {{< gline line="rmn" >}}maa - šau{{< /gline >}}
-  {{< gline line="ipa" >}}/ˈmaː - ʃau/{{< /gline >}}
-  {{< gline line="gloss" >}}ten - one{{< /gline >}}
-  {{< gline line="trans" free=true >}}eleven{{< /gline >}}
+{{< gline line="ortho" free=true >}}<span class="ortho">maašau</span>{{< /gline >}}
+{{< gline line="source rmn" free=true >}}maašau{{< /gline >}}
+{{< gline line="rmn" >}}maa - šau{{< /gline >}}
+{{< gline line="ipa" >}}/ˈmaː - ʃau/{{< /gline >}}
+{{< gline line="gloss" >}}ten - one{{< /gline >}}
+{{< gline line="trans" free=true >}}eleven{{< /gline >}}
 {{< /gloss >}}
 
 {{< gloss name="num-nineteen" >}}
-  {{< gline line="ortho" free=true >}}<span class="ortho">säncen</span>{{< /gline >}}
-  {{< gline line="source rmn" free=true >}}säncen{{< /gline >}}
-  {{< gline line="rmn" >}}sän - cen{{< /gline >}}
-  {{< gline line="ipa" >}}/ˈsæn - tsen/{{< /gline >}}
-  {{< gline line="gloss" >}}fifteen - four{{< /gline >}}
-  {{< gline line="trans" free=true >}}nineteen{{< /gline >}}
+{{< gline line="ortho" free=true >}}<span class="ortho">säncen</span>{{< /gline >}}
+{{< gline line="source rmn" free=true >}}säncen{{< /gline >}}
+{{< gline line="rmn" >}}sän - cen{{< /gline >}}
+{{< gline line="ipa" >}}/ˈsæn - tsen/{{< /gline >}}
+{{< gline line="gloss" >}}fifteen - four{{< /gline >}}
+{{< gline line="trans" free=true >}}nineteen{{< /gline >}}
 {{< /gloss >}}
 
 When a smaller value precedes a larger value, the effect is multiplicative; the following number is multiplied by the value of the preceding number. The numbers up to one hundred are vigesimal: forty is &lsquo;two twenties', sixty is &lsquo;three twenties', and eighty is 'four twenties'.
 
 {{< gloss name="num-forty" >}}
-  {{< gline line="ortho" free=true >}}<span class="ortho">cykaru</span>{{< /gline >}}
-  {{< gline line="source rmn" free=true >}}cykaru{{< /gline >}}
-  {{< gline line="rmn" >}}cy - karu{{< /gline >}}
-  {{< gline line="ipa" >}}/ˈtsy - ka.ru/{{< /gline >}}
-  {{< gline line="gloss" >}}two - twenty{{< /gline >}}
-  {{< gline line="trans" free=true >}}forty{{< /gline >}}
+{{< gline line="ortho" free=true >}}<span class="ortho">cykaru</span>{{< /gline >}}
+{{< gline line="source rmn" free=true >}}cykaru{{< /gline >}}
+{{< gline line="rmn" >}}cy - karu{{< /gline >}}
+{{< gline line="ipa" >}}/ˈtsy - ka.ru/{{< /gline >}}
+{{< gline line="gloss" >}}two - twenty{{< /gline >}}
+{{< gline line="trans" free=true >}}forty{{< /gline >}}
 {{< /gloss >}}
 
 {{< gloss name="num-seventy-four" >}}
-  {{< gline line="ortho" free=true >}}<span class="ortho">łökarumaacen</span>{{< /gline >}}
-  {{< gline line="source rmn" free=true >}}łökarumaacen{{< /gline >}}
-  {{< gline line="rmn" >}}ło - karu - maa - cen{{< /gline >}}
-  {{< gline line="ipa" >}}/ˈtłø - ka.ru - maː - tsen/{{< /gline >}}
-  {{< gline line="gloss" >}}three - twenty - ten - four{{< /gline >}}
-  {{< gline line="trans" free=true >}}seventy-four{{< /gline >}}
+{{< gline line="ortho" free=true >}}<span class="ortho">łökarumaacen</span>{{< /gline >}}
+{{< gline line="source rmn" free=true >}}łökarumaacen{{< /gline >}}
+{{< gline line="rmn" >}}ło - karu - maa - cen{{< /gline >}}
+{{< gline line="ipa" >}}/ˈtłø - ka.ru - maː - tsen/{{< /gline >}}
+{{< gline line="gloss" >}}three - twenty - ten - four{{< /gline >}}
+{{< gline line="trans" free=true >}}seventy-four{{< /gline >}}
 {{< /gloss >}}
 
 In example {{< gref num-seventy-four >}}, <i>łö</i> &lsquo;three' multiplies <i>karu</i> &lsquo;twenty' to give sixty, and <i>maa</i> &lsquo;ten' and <i>cen</i> 'four' are then added: 3 × 20 + 10 + 4. The largest number that can be written with the vigesimal numerals alone is ninety-nine, <span class="ortho">cenkarusäncen</span> <i>cenkarusäncen</i> ({{< ilgl >}}four-twenty-fifteen-four{{< /ilgl >}}).
@@ -3708,32 +3710,33 @@ In example {{< gref num-seventy-four >}}, <i>łö</i> &lsquo;three' multiplies <
 One hundred is a root of its own and is not formed as 'five twenties'. Above one hundred, the roots act like a decimal system atop the vigesimal system.
 
 {{< gloss name="num-hundred-twenty" >}}
-  {{< gline line="ortho" free=true >}}<span class="ortho">piirkaru</span>{{< /gline >}}
-  {{< gline line="source rmn" free=true >}}piirkaru{{< /gline >}}
-  {{< gline line="rmn" >}}piir - karu{{< /gline >}}
-  {{< gline line="ipa" >}}/ˈpiːr - ka.ru/{{< /gline >}}
-  {{< gline line="gloss" >}}hundred - twenty{{< /gline >}}
-  {{< gline line="trans" free=true >}}one hundred twenty{{< /gline >}}
+{{< gline line="ortho" free=true >}}<span class="ortho">piirkaru</span>{{< /gline >}}
+{{< gline line="source rmn" free=true >}}piirkaru{{< /gline >}}
+{{< gline line="rmn" >}}piir - karu{{< /gline >}}
+{{< gline line="ipa" >}}/ˈpiːr - ka.ru/{{< /gline >}}
+{{< gline line="gloss" >}}hundred - twenty{{< /gline >}}
+{{< gline line="trans" free=true >}}one hundred twenty{{< /gline >}}
 {{< /gloss >}}
 
 {{< gloss name="num-three-sixty-five" >}}
-  {{< gline line="ortho" free=true >}}łöpiiriłökaruran{{< /gline >}}
-  {{< gline line="source rmn" free=true >}}łöpiiriłökaruran{{< /gline >}}
-  {{< gline line="rmn" >}}łö - piir-i - łö - karu - ran{{< /gline >}}
-  {{< gline line="ipa" >}}/ˈtłø - piː.ri - tłø - ka.ru - ran/{{< /gline >}}
-  {{< gline line="gloss" >}}three - hundred-EP - three - twenty - five{{< /gline >}}
-  {{< gline line="trans" free=true >}}three hundred sixty-five{{< /gline >}}
+{{< gline line="ortho" free=true >}}łöpiiriłökaruran{{< /gline >}}
+{{< gline line="source rmn" free=true >}}łöpiiriłökaruran{{< /gline >}}
+{{< gline line="rmn" >}}łö - piir-i - łö - karu - ran{{< /gline >}}
+{{< gline line="ipa" >}}/ˈtłø - piː.ri - tłø - ka.ru - ran/{{< /gline >}}
+{{< gline line="gloss" >}}three - hundred-EP - three - twenty - five{{< /gline >}}
+{{< gline line="trans" free=true >}}three hundred sixty-five{{< /gline >}}
 {{< /gloss >}}
 
 In example {{< gref num-three-sixty-five >}}, <i>łö</i> &lsquo;three' multiplies <i>piir</i> 'one hundred', and the remainder, <i>łö</i> <i>karu</i> <i>ran</i>, is read as 3 × 20 + 5. The same rule produces larger numbers. A number such as 74,000 places the entire phrase for 74 to the left of <i>jantu</i>, multiplying them together.
 
 {{< gloss name="num-seventy-four-thousand" >}}
-  {{< gline free=true >}}<span class="ortho">łökarumaacenjantu</span> <i>łökarumaacenjantu</i> '74,000' ({{< ilgl >}}three-twenty-ten-four-thousand{{< /ilgl >}}){{< /gline >}}
+{{< gline free=true >}}<span class="ortho">łökarumaacenjantu</span> <i>łökarumaacenjantu</i> '74,000' ({{< ilgl >}}three-twenty-ten-four-thousand{{< /ilgl >}}){{< /gline >}}
 {{< /gloss >}}
 
 Table {{< ref numerals-milestones >}} lists a selection of larger numbers.
 
 {{< tab name="numerals-milestones" caption="Larger Numerals" >}}
+
   <table class="tab-nowrap-data tab-nowrap-headers">
     <thead>
       <tr>
@@ -3843,9 +3846,9 @@ Table {{< ref numerals-milestones >}} lists a selection of larger numbers.
     <tr>
       <td class="tab-right ortho">5,000,000</td>
       <td class="tab-right">5,000,000</td>
-      <td class="ortho">ranimołuta</td>
-      <td>ranimołuta</td>
-      <td>{{< ilgl >}}five-EP-million{{< /ilgl >}}</td>
+      <td class="ortho">rammołutu</td>
+      <td>rammołutu</td>
+      <td>{{< ilgl >}}five-million{{< /ilgl >}}</td>
     </tr>
   </table>
 {{< /tab >}}
@@ -3858,24 +3861,22 @@ All the roots of a numeral are written together as a single compound word, and t
 
 1. **Vowel harmony** does not apply across the entire compound. This is why a compound can contain both front and back vowels, as in <i>cykaru</i> 'forty', where <i>cy</i> is front and <i>karu</i> is back.
 2. **Consonant gradation** does not apply across the boundary between members. The first syllable of a member is treated as the first syllable of its own word, so a member beginning with a gradable consonant within a closed syllable is never weakened.
-3. **Nasal assimilation** *does* apply across the boundary. When a member ending in <i>n</i> is followed by <i>piir</i>, the <i>n</i> becomes <i>m</i> before the <i>p</i>, giving <i>cempiir</i> 'four hundred' and <i>rampiir</i> 'five hundred'.
+3. **Nasal assimilation** _does_ apply across the boundary. When a member ending in <i>n</i> is followed by <i>piir</i> or <i>mołutu</i>, the <i>n</i> becomes <i>m</i>, giving <i>cempiir</i> 'four hundred', <i>rampiir</i> 'five hundred', and <i>rammołutu</i> 'five million'.
 
 ### Epenthetic <i>-i-</i>
 
 If joining two members would create a consonant cluster that is not allowed within {{< param langName >}}'s [phonotactics](../phonology/phonotactics.md), an epenthetic <i>-i-</i> is inserted after the final consonant of the first member. If the consonant cluster is valid without the epenthetic <i>-i-</i>, it is not added.
 
 {{< gloss name="num-hundred-fifteen" >}}
-  {{< gline line="ortho" free=true >}}<span class="ortho">piirisän</span>{{< /gline >}}
-  {{< gline line="source rmn" free=true >}}piirisän{{< /gline >}}
-  {{< gline line="rmn" >}}piir-i - sän{{< /gline >}}
-  {{< gline line="ipa" >}}/ˈpiː.ri - sæn/{{< /gline >}}
-  {{< gline line="gloss" >}}hundred-EP - fifteen{{< /gline >}}
-  {{< gline line="trans" free=true >}}one hundred fifteen{{< /gline >}}
+{{< gline line="ortho" free=true >}}<span class="ortho">piirisän</span>{{< /gline >}}
+{{< gline line="source rmn" free=true >}}piirisän{{< /gline >}}
+{{< gline line="rmn" >}}piir-i - sän{{< /gline >}}
+{{< gline line="ipa" >}}/ˈpiː.ri - sæn/{{< /gline >}}
+{{< gline line="gloss" >}}hundred-EP - fifteen{{< /gline >}}
+{{< gline line="trans" free=true >}}one hundred fifteen{{< /gline >}}
 {{< /gloss >}}
 
-By contrast, <i>piir</i> + <i>maa</i> and <i>piir</i> + <i>karu</i> are already valid clusters, so no vowel is added, giving <span class="ortho">piirmaa</span> <i>piirmaa</i> 'one hundred ten' and <span class="ortho">piirkaru</span> <i>piirkaru</i> 'one hundred twenty'.
-
-The epenthetic <i>-i-</i> is also needed when <i>ran</i>, <i>cen</i>, or <i>sän</i> is followed by <i>mołuta</i>. This arises for multiples of one million such as <span class="ortho">ranimołuta</span> <i>ranimołuta</i> 'five million'.
+By contrast, <i>piir</i> + <i>maa</i> and <i>piir</i> + <i>karu</i> are already valid clusters, so no vowel is added, giving <span class="ortho">piirmaa</span> <i>piirmaa</i> 'one hundred ten' and <span class="ortho">piirkaru</span> <i>piirkaru</i> 'one hundred twenty'. Meanwhile, when <i>ran</i>, <i>cen</i>, or <i>sän</i> is followed by <i>mołutu</i>, the <i>n</i> assimilates to an <i>m</i>. This arises for multiples of one million such as <span class="ortho">rammołutu</span> <i>rammołutu</i> 'five million'.
 
 Note that the surface sequences ⟨nj⟩ and ⟨rr⟩ occur in some numerals, such as <span class="ortho">ranjantu</span> <i>ranjantu</i> 'five thousand' and <span class="ortho">piirran</span> <i>piirran</i> 'one hundred five'. These sequences are the same as the weak grades of <i>nk</i> and <i>rt</i> in the consonant gradation system, but in numerals they are not the result of gradation: they are simply the end of one member and the beginning of the next.
 
@@ -3888,16 +3889,17 @@ Like other modifiers, a numeral follows the noun it modifies.[^wals89]
 [^wals89]: Matthew S. Dryer, "Order of Numeral and Noun (V2020.6)," in <cite>The World Atlas of Language Structures Online</cite>, ed. Matthew S. Dryer and Martin Haspelmath, Zenodo, 2013, https://wals.info/chapter/89.
 
 {{< gloss name="num-noun" >}}
-  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 
 ## Ordinal Numerals
 
 {{< gloss name="num-ordinal" >}}
-  {{< gline free=true >}}Examples needed{{< /gline >}}
+{{< gline free=true >}}Examples needed{{< /gline >}}
 {{< /gloss >}}
 
 ## Other Numeral Forms
+
 
 # Adverbs
 
@@ -4300,4 +4302,171 @@ The suffix <i>-ko/-kö</i> marks the 'if' clause. The [conditional](../grammatic
 ## Word Order
 
 Word order in {{< param langName >}} is very free. The default order is head-first: a modifier follows the word it modifies. A genitive, demonstrative, determiner, numeral, adjective, or relative clause follows its noun. The verb is the head of the clause, so it comes first. Other orders add focus or emphasis.
+
+
+# Derivation
+
+Derivation makes a new word from an existing one. {{< param langName >}} uses suffixes to change the word class or the kind of thing named. It uses prefixes to adjust a meaning without changing the word class. A derived word then inflects like any other word of its class.
+
+## Phonology of Derivation
+
+### Joining a Prefix
+
+A derivational prefix goes directly before the stem. On a verb, any [manner prefix](../grammatical-categories/verbs.md#manner-prefixes) or incorporated noun stands further out.
+
+- **Harmony.** The prefix follows the stem. Neutral prefixes like <i>ei-</i> never change.
+- **Vowel-initial stems** add <i>-l-</i>, as they do after <i>ei-</i>.
+- **Gradation.** A proposed prefix is an open syllable, so it never weakens. It does move the stem's first syllable inward. If that syllable is closed, its consonant can [weaken](../phonology/phonotactics.md#consonant-gradation).
+
+### Joining a Suffix
+
+A derivational suffix comes directly after the stem. It comes before all inflection. Every suffix on this page begins with a consonant.
+
+- **Harmony.** The suffix follows the [vowel harmony](../phonology/phonotactics.md#vowel-harmony) of the stem. Suffixes with only <i>e</i> or <i>i</i> have one form.
+- **Vowel-final stems** add the suffix directly.
+- **Consonant-final stems** add the suffix directly if the [cluster](../phonology/phonotactics.md#clusters) is legal. If it is not, they add <i>-i-</i>.
+- **Stems ending in <i>t</i> or <i>k</i>** always add <i>-i-</i>.
+- **Stems ending in <i>q</i> or <i>ł</i>** drop that consonant and return to the strong grade. <i>tapoł</i> becomes <i>tappo-</i>.
+- **Gradation.** A consonant that begins a closed syllable [weakens](../phonology/phonotactics.md#consonant-gradation). The first syllable of a word never changes. So <i>-sto</i> and <i>-hto</i> can weaken the stem, and <i>-ton</i> weakens its own <i>t</i>.
+
+## Prefixes
+
+These keep the word class.
+
+{{< tab name="deriv-prefix-action" caption="Prefixes for Actions and Time" >}}
+| Meaning | Affix | Added to | Base | Result |
+|---|---|---|---|---|
+| wrongly, badly | <i>was-/wäs-</i> | verb | <i>kapo</i> 'carry' | <span class="ortho">waskapota</span> <i>waskapota</i> &lsquo;to carry wrongly&rsquo; |
+| again | <i>huu-/hyy-</i> | verb | <i>kapo</i> 'carry' | <span class="ortho">huukapota</span> <i>huukapota</i> &lsquo;to carry again&rsquo; |
+| back, in return | <i>paa-/pää-</i> | verb | <i>kapo</i> 'carry' | <span class="ortho">paakapota</span> <i>paakapota</i> &lsquo;to carry back&rsquo; |
+| reverse an action | <i>noo-/nöö-</i> | verb | <i>tunu</i> 'know' | <span class="ortho">nootunuta</span> <i>nootunuta</i> &lsquo;to unlearn&rsquo; |
+| together, fellow | <i>jou-/jöy-</i> | verb, noun | <i>kapo</i> 'carry' | <span class="ortho">joukapota</span> <i>joukapota</i> &lsquo;to carry together&rsquo; |
+| former, ex- | <i>muu-/myy-</i> | noun | <i>maahun</i> 'river' | <span class="ortho">muumaahun</span> <i>muumaahun</i> 'former river' |
+{{< /tab >}}
+
+{{< tab name="deriv-prefix-quality" caption="Prefixes for Quality and Kind" >}}
+| Meaning | Affix | Added to | Base | Result |
+|---|---|---|---|---|
+| opposite | <i>kai-/käi-</i> | verb, noun, adjective | <i>sopa</i> 'big' | <span class="ortho">kaisopa</span> <i>kaisopa</i> 'small' |
+| not, non- | <i>ei-</i> | noun, adjective | <i>näwi</i> 'cat' | <span class="ortho">einäwi</span> <i>einäwi</i> &lsquo;non-cat&rsquo; |
+| bad (pejorative) | <i>roi-/röi-</i> | verb, noun, adjective | <i>näwi</i> 'cat' | <span class="ortho">röinäwi</span> <i>röinäwi</i> 'mangy cat' |
+| good (laudative) | <i>lai-/läi-</i> | verb, noun, adjective | <i>näwi</i> 'cat' | <span class="ortho">läinäwi</span> <i>läinäwi</i> 'fine cat' |
+| many, multi-, poly- | <i>soi-/söi-</i> | verb, noun, adjective | <i>tapoł</i> 'star' | <span class="ortho">soitapoł</span> <i>soitapoł</i> 'many-star' |
+| male | <i>koi-/köi-</i> | noun | <i>näwi</i> 'cat' | <span class="ortho">köinäwi</span> <i>köinäwi</i> 'tomcat' |
+| female | <i>naa-/nää-</i> | noun | <i>näwi</i> 'cat' | <span class="ortho">näänäwi</span> <i>näänäwi</i> 'female cat' |
+| in-law | <i>woi-/wöi-</i> | noun | <i>ämi</i> 'mother' | <span class="ortho">wöilämi</span> <i>wöilämi</i> 'mother-in-law' |
+{{< /tab >}}
+
+**Numbers** need no affix. Join a [numeral root](../grammatical-categories/numerals.md#numeral-roots) to the stem as a compound.
+
+## Making Nouns
+
+### People
+
+{{< tab name="deriv-people" caption="Suffixes for People" >}}
+| Meaning | Affix | Added to | Base | Result |
+|---|---|---|---|---|
+| one who is doing it | <i>-ri</i> | verb | <i>kapo</i> 'carry' | <span class="ortho">kapori</span> <i>kapori</i> 'carrier' |
+| one who does it as a job or hobby | <i>-nte</i> | verb | <i>kapo</i> 'carry' | <span class="ortho">kawonte</span> <i>kawonte</i> 'porter' |
+| one occupied with a thing | <i>-ri</i> | noun | <i>maahun</i> 'river' | <span class="ortho">maahunri</span> <i>maahunri</i> 'boatman' |
+| member, follower, resident, addict | <i>-lai/-läi</i> | noun | <i>maahun</i> 'river' | <span class="ortho">maahunilai</span> <i>maahunilai</i> 'river dweller' |
+| leader, boss | <i>-hpa/-hpä</i> | noun | <i>maahun</i> 'river' | <span class="ortho">maahunihpa</span> <i>maahunihpa</i> 'river master' |
+| son of | <i>-poi/-pöi</i> | noun | <i>kawonte</i> 'porter' | <span class="ortho">kawontepoi</span> <i>kawontepoi</i> 'porter's son' |
+| daughter of | <i>-mei</i> | noun | <i>kawonte</i> 'porter' | <span class="ortho">kawontemei</span> <i>kawontemei</i> 'porter's daughter' |
+| offspring | <i>-pi</i> | noun | <i>näwi</i> 'cat' | <span class="ortho">näwipi</span> <i>näwipi</i> 'kitten' |
+{{< /tab >}}
+
+### Things and Places
+
+{{< tab name="deriv-things" caption="Suffixes for Things and Places" >}}
+| Meaning | Affix | Added to | Base | Result |
+|---|---|---|---|---|
+| the action itself | <i>-mis</i> | verb | <i>kapo</i> 'carry' | <span class="ortho">kapomis</span> <i>kapomis</i> 'carrying' |
+| result, substance, or patient | <i>-mus/-mys</i> | verb | <i>kapo</i> 'carry' | <span class="ortho">kapomus</span> <i>kapomus</i> &lsquo;load&rsquo; |
+| tool, machine, thing with a function | <i>-nen</i> | verb | <i>salta</i> 'split' | <span class="ortho">saltanen</span> <i>saltanen</i> 'axe' |
+| place of an action | <i>-lan/-län</i> | verb | <i>salta</i> 'split' | <span class="ortho">saltalan</span> <i>saltalan</i> 'splitting yard' |
+| place for a thing | <i>-lan/-län</i> | noun | <i>kysät</i> 'table' | <span class="ortho">kysätilän</span> <i>kysätilän</i> 'dining room' |
+| place that sells a thing | <i>-pol/-pöl</i> | noun | <i>ošoristo</i> 'book' | <span class="ortho">ošoristopol</span> <i>ošoristopol</i> 'bookstore' |
+| one who sells a thing | <i>-can/-cän</i> | noun | <i>ošoristo</i> 'book' | <span class="ortho">ošoristocan</span> <i>ošoristocan</i> 'bookseller' |
+| product made from a thing | <i>-ppe</i> | noun | <i>nepa</i> 'tree' | <span class="ortho">newappe</span> <i>newappe</i> &lsquo;timber&rsquo; |
+| collective group | <i>-sto/-stö</i> | noun | <i>nepa</i> 'tree' | <span class="ortho">newasto</span> <i>newasto</i> 'forest' |
+| small or dear | <i>-cin</i> | noun | <i>näwi</i> 'cat' | <span class="ortho">näwicin</span> <i>näwicin</i> &lsquo;little cat&rsquo; |
+| big or great | <i>-mor/-mör</i> | noun | <i>maahun</i> 'river' | <span class="ortho">maahummor</span> <i>maahummor</i> 'great river' |
+{{< /tab >}}
+
+Note: <i>-mis</i> is the verb's [fourth infinitive](../grammatical-categories/verbs.md#infinitives) form.
+
+### Ideas
+
+{{< tab name="deriv-ideas" caption="Suffixes for Abstract Nouns" >}}
+| Meaning | Affix | Added to | Base | Result |
+|---|---|---|---|---|
+| quality or state | <i>-joł/-jöł</i> | adjective | <i>mäkö</i> 'cold' | <span class="ortho">mäköjöł</span> <i>mäköjöł</i> 'coldness' |
+| bond or status | <i>-joł/-jöł</i> | noun | <i>ämi</i> 'mother' | <span class="ortho">ämijöł</span> <i>ämijöł</i> 'motherhood' |
+| doctrine, system, addiction | <i>-smo/-smö</i> | noun | <i>nepa</i> 'tree' | <span class="ortho">newasmo</span> <i>newasmo</i> 'tree worship' |
+{{< /tab >}}
+
+Some derived nouns take on a narrower meaning:
+
+- <span class="ortho">ošoristo</span> <i>ošoristo</i> 'book', from <i>ošor</i> 'leaf, sheet of paper'
+- <span class="ortho">taposto</span> <i>taposto</i> 'constellation', from <i>tapoł</i> 'star'
+
+**Gender:** A noun derived to reference a person is masculine or feminine to match that person. A noun for a son is masculine and one for a daughter is feminine. Nouns for leaders and members match the person. Diminutives, augmentatives, and offspring keep the gender of the base. Offspring of a neuter base may also match the child's sex. Other derived nouns are neuter unless the lexicon says otherwise. Note that the gender of a noun will generally remain unmarked until modified by an adjective that agrees with the noun.
+
+## Making Verbs
+
+{{< tab name="derived-verbs" caption="Verb-Forming Suffixes" >}}
+| Meaning | Affix | Added to | Base | Result |
+|---|---|---|---|---|
+| to be (a quality) | <i>-ssa/-ssä</i> | adjective | <i>mäkö</i> 'cold' | <span class="ortho">mäqössätä</span> <i>mäqössätä</i> &lsquo;to be cold&rsquo; |
+| to become | <i>-stu/-sty</i> | adjective, noun | <i>sopa</i> 'big' | <span class="ortho">sowastuta</span> <i>sowastuta</i> &lsquo;to grow&rsquo; |
+| to have a thing | <i>-hu/-hy</i> | noun | <i>näwi</i> 'cat' | <span class="ortho">näwihytä</span> <i>näwihytä</i> &lsquo;to have a cat&rsquo; |
+| to use a thing | <i>-ro/-rö</i> | noun | <i>maahun</i> 'river' | <span class="ortho">maahunrota</span> <i>maahunrota</i> &lsquo;to travel by river&rsquo; |
+| a process that yields a thing | <i>-kko/-kkö</i> | noun | _example neded_ | _example neded_ |
+{{< /tab >}}
+
+The new verb stem takes the full [verb template](../grammatical-categories/verbs.md#the-verb-template). For example, to say 'make something into X', add the [causative](../grammatical-categories/verbs.md#voice) to <i>-stu</i>. For example, <span class="ortho">sowastuttata</span> <i>sowastuttata</i> is 'to make big, to enlarge'.
+
+{{< gloss name="deriv-verb" >}}
+{{< gline line="ortho" free=true >}}<span class="ortho">Sowastujanu.</span>{{< /gline >}}
+{{< gline line="source" free=true >}}Sowastujanu.{{< /gline >}}
+{{< gline line="rmn" >}}sopa-stu-ja-nu{{< /gline >}}
+{{< gline line="gloss" >}}big-BECOME-PST-3SG.M.DIR.AT{{< /gline >}}
+{{< gline line="trans" free=true >}}He grew large.{{< /gline >}}
+{{< /gloss >}}
+
+## Making Adjectives
+
+{{< tab name="derived-adjectives" caption="Adjective-Forming Suffixes" >}}
+| Meaning | Affix | Added to | Base | Result |
+|---|---|---|---|---|
+| worthy of | <i>-suu/-syy</i> | verb | <i>kapo</i> 'carry' | <span class="ortho">kaposuu</span> <i>kaposuu</i> 'worth carrying' |
+| possible | <i>-hto/-htö</i> | verb | <i>kapo</i> 'carry' | <span class="ortho">kawohto</span> <i>kawohto</i> 'portable' |
+| tending to | <i>-hka/-hkä</i> | verb | <i>kapo</i> 'carry' | <span class="ortho">kawohka</span> <i>kawohka</i> 'always carrying things' |
+| having | <i>-waa/-wää</i> | noun | <i>naihu</i> 'wind' | <span class="ortho">naihuwaa</span> <i>naihuwaa</i> 'windy' |
+| full of | <i>-llo/-llö</i> | noun | <i>naihu</i> 'wind' | <span class="ortho">naihullo</span> <i>naihullo</i> 'gusty' |
+| lacking | <i>-ton/-tön</i> | noun | <i>naihu</i> 'wind' | <span class="ortho">naihuron</span> <i>naihuron</i> 'windless' |
+| pertaining to | <i>-len</i> | noun | <i>nepa</i> 'tree' | <span class="ortho">nepalen</span> <i>nepalen</i> 'arboreal' |
+| made of | <i>-ttu/-tty</i> | noun | <i>nepa</i> 'tree' | <span class="ortho">newattu</span> <i>newattu</i> 'wooden' |
+| resembling | <i>-mai/-mäi</i> | noun | <i>näwi</i> 'cat' | <span class="ortho">näwimäi</span> <i>näwimäi</i> 'catlike' |
+{{< /tab >}}
+
+A derived adjective [agrees and declines](../grammatical-categories/adjectives.md#declension) like any other. An ending can open a closed syllable and bring back the strong grade. So <i>naihuron</i> has the masculine singular direct <span class="ortho">naihutones</span> <i>naihutones</i>.
+
+The [participle](../grammatical-categories/verbs.md#infinitives) <i>-lle-</i> also turns a verb into a modifier. Use it for an action ('carrying' or 'carried'). Use <i>-hto</i> for what is possible ('portable').
+
+## Making Adverbs
+
+The suffix <i>-sti</i> makes an adverb from an adjective: <span class="ortho">nalasti</span> <i>nalasti</i> 'well'. It also works on derived adjectives, as in <span class="ortho">naihuwaasti</span> <i>naihuwaasti</i> 'windily'. See [derived adverbs](../grammatical-categories/adverbs.md#derived-adverbs).
+
+## Chaining Suffixes
+
+Suffixes can stack. Each one applies to the word built before it.
+
+{{< tab name="derivation-chains" caption="Suffix Chains" >}}
+| Steps | Result |
+|---|---|
+| <i>kapo</i> + <i>-hto</i> + <i>-joł</i> | <span class="ortho">kawohtojoł</span> <i>kawohtojoł</i> 'portability' |
+| <i>naihu</i> + <i>-ton</i> + <i>-stu</i> | <span class="ortho">naihutonistuta</span> <i>naihutonistuta</i> 'to become calm (windless)' |
+{{< /tab >}}
 

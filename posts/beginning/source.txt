@@ -13,6 +13,7 @@ Massan Grammar
 - Adverbs: https://nai888.github.io/massan/grammar/grammatical-categories/adverbs/
 - Conjunctions: https://nai888.github.io/massan/grammar/grammatical-categories/conjunctions/
 - Word Order: https://nai888.github.io/massan/grammar/syntax/word-order/
+- Derivation: https://nai888.github.io/massan/grammar/lexical-operations/derivation/
 
 
 In the past, the grammars I've created have been built using TeX (XeLaTeX, to be precise). However, inspired by some issues getting packages to work on my current OS, I'm going to try building it as a website instead.

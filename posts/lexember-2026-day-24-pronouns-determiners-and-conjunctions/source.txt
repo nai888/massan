@@ -13,6 +13,7 @@ Massan Grammar
 - Adverbs: https://nai888.github.io/massan/grammar/grammatical-categories/adverbs/
 - Conjunctions: https://nai888.github.io/massan/grammar/grammatical-categories/conjunctions/
 - Word Order: https://nai888.github.io/massan/grammar/syntax/word-order/
+- Derivation: https://nai888.github.io/massan/grammar/lexical-operations/derivation/
 
 
 Today I filled out the [pronouns and determiners](../grammar/grammatical-categories/pronouns-and-determiners.md) page with a lot more detail and added the [conjunctions](../grammar/grammatical-categories/conjunctions.md) page.

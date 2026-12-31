@@ -13,6 +13,7 @@ Massan Grammar
 - Adverbs: https://nai888.github.io/massan/grammar/grammatical-categories/adverbs/
 - Conjunctions: https://nai888.github.io/massan/grammar/grammatical-categories/conjunctions/
 - Word Order: https://nai888.github.io/massan/grammar/syntax/word-order/
+- Derivation: https://nai888.github.io/massan/grammar/lexical-operations/derivation/
 
 
 # Verbs
@@ -140,7 +141,7 @@ The two slots can both be filled. The action prefix stands outside the means pre
 
 **Joins.** The coda of a prefix meets the first consonant of what follows: the next prefix, or the root. If the cluster is legal, the two simply join. If it is forbidden, the epenthetic <i>-i-</i> separates them.
 
-- After <i>-n</i>, the prefix needs <i>-i-</i> before <i>h m l w</i>.
+- After <i>-n</i>, the prefix needs <i>-i-</i> before <i>h l</i>.
 - After <i>-l</i> and <i>-r</i>, it needs <i>-i-</i> before <i>c ł č s š h j w</i>.
 - After <i>-s</i>, it needs <i>-i-</i> before <i>c ł č š h l j w</i>.
 - No prefix ends in <i>-h</i>, so that coda is not a concern.
@@ -149,7 +150,7 @@ The two slots can both be filled. The action prefix stands outside the means pre
 **Gradation.** Because the prefix is part of the word, normal [gradation](../phonology/phonotactics.md) applies. It has three visible effects:
 
 - **After the negative prefix.** Once <i>ei-</i> stands before it, a prefix is no longer in the first syllable of the word, and its closed syllable weakens. Seven prefixes show this: <i>tol-</i> gives <i>eirol-</i>, <i>kur-</i> gives <i>eiqur-</i>, <i>pus-</i> gives <i>eiwus-</i>, <i>tar-</i> gives <i>eirar-</i>, <i>kas-</i> gives <i>eiqas-</i>, <i>tuh-</i> gives <i>eiruh-</i>, and <i>poh-</i> gives <i>eiwoh-</i>. For example, <span class="ortho">eiqurkapojanuna</span> <i>eiqurkapojanuna</i> 'He did not drag it.' The other 21 prefixes do not begin with a gradable consonant, so they do not change.
-- **Between the two prefixes.** A means prefix is a closed syllable. When it follows an action prefix that ends in a nasal or <i>l</i>, its onset weakens by the usual rules. The action prefixes <i>jan-</i> and <i>hon-</i> end in <i>n</i>: <i>jan-</i> + <i>kas-</i> gives <i>janjas-</i> (<i>nk</i> → <i>nj</i>), <i>hon-</i> + <i>tol-</i> gives <i>honnol-</i> (<i>nt</i> → <i>nn</i>), and <i>jan-</i> + <i>pus-</i> gives <i>jammus-</i> (<i>np</i> → <i>mm</i>). The action prefix <i>sul-</i> ends in <i>l</i>: <i>sul-</i> + <i>tol-</i> gives <i>sullol-</i> (<i>lt</i> → <i>ll</i>). The prefixes <i>was-</i>, <i>lah-</i>, and <i>poh-</i> end in <i>s</i> or <i>h</i> and cause no change.
+- **Between the two prefixes.** A means prefix is a closed syllable. When it follows an action prefix that ends in a nasal or <i>l</i>, its onset weakens by the usual rules. The action prefixes <i>jan-</i> and <i>hon-</i> end in <i>n</i> and can further cause assimilation: <i>jan-</i> + <i>kas-</i> gives <i>janjas-</i> (<i>nk</i> → <i>nj</i>), <i>hon-</i> + <i>tol-</i> gives <i>honnol-</i> (<i>nt</i> → <i>nn</i>), <i>jan-</i> + <i>pus-</i> gives <i>jammus-</i> (<i>np</i> → <i>mm</i>), <i>jan-</i> + <i>man-</i> gives <i>jamman-</i> (<i>nm</i> → <i>mm</i>), <i>jan-</i> + <i>mes-</i> gives <i>jammes-</i> (<i>nm</i> → <i>mm</i>) and <i>jan-</i> + <i>wuh-</i> gives <i>janwuh-</i>. The action prefix <i>sul-</i> ends in <i>l</i>: <i>sul-</i> + <i>tol-</i> gives <i>sullol-</i> (<i>lt</i> → <i>ll</i>). The prefixes <i>was-</i>, <i>lah-</i>, and <i>poh-</i> end in <i>s</i> or <i>h</i> and cause no change.
 - **Before a root with a closed first syllable.** The first syllable of the root is no longer the first syllable of the word, so its onset can weaken after the prefix coda. With a root such as <i>kalto</i>, <i>man-</i> + <i>kalto</i> gives <i>manjalto</i> (<i>nk</i> → <i>nj</i>). With a root such as <i>talto</i>, <i>kur-</i> + <i>talto</i> gives <i>kurralto</i> (<i>rt</i> → <i>rr</i>), and <i>tol-</i> + <i>talto</i> gives <i>tollalto</i> (<i>lt</i> → <i>ll</i>). Roots with an open first syllable, such as <i>kapo</i> and <i>sala</i>, are never affected. (The roots <i>kalto</i> and <i>talto</i> are invented.)
 
 After an incorporated noun, the root keeps its strong grade, because the noun is a compound member.
@@ -627,7 +628,7 @@ For full self-action, use the reflexive or reciprocal voice.
 | Infinitive | Suffix | Use | Example |
 |------------|--------|-----|---------|
 | First | <i>-ta/-tä</i> | 'to V', the action itself | <i>kapota</i> 'to carry' |
-| Second | <i>-lle-</i> | participle | <i>kawolle</i> 'carrying, carried' |
+| Second | <i>-lle-</i> | participle | <i>kawolle</i> 'carrying', <i>kaponulle</i> 'carried' |
 | Third | <i>-mis</i> | gerundive | <i>kapomis</i> 'carrying (as a thing)' |
 {{< /tab >}}
 

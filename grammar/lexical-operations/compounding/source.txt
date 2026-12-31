@@ -13,5 +13,6 @@ Massan Grammar
 - Adverbs: https://nai888.github.io/massan/grammar/grammatical-categories/adverbs/
 - Conjunctions: https://nai888.github.io/massan/grammar/grammatical-categories/conjunctions/
 - Word Order: https://nai888.github.io/massan/grammar/syntax/word-order/
+- Derivation: https://nai888.github.io/massan/grammar/lexical-operations/derivation/
 
 

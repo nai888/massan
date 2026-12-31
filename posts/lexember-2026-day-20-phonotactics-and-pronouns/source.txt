@@ -13,6 +13,7 @@ Massan Grammar
 - Adverbs: https://nai888.github.io/massan/grammar/grammatical-categories/adverbs/
 - Conjunctions: https://nai888.github.io/massan/grammar/grammatical-categories/conjunctions/
 - Word Order: https://nai888.github.io/massan/grammar/syntax/word-order/
+- Derivation: https://nai888.github.io/massan/grammar/lexical-operations/derivation/
 
 
 Today I created the [Phonotactics](../grammar/phonology/phonotactics.md) page. I also drafted the Verbs page, but haven't yet published it. I also came up with the roots for the personal pronouns, shown in table {{< ref personal-pronouns >}}.

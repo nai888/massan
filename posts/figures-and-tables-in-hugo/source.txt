@@ -13,6 +13,7 @@ Massan Grammar
 - Adverbs: https://nai888.github.io/massan/grammar/grammatical-categories/adverbs/
 - Conjunctions: https://nai888.github.io/massan/grammar/grammatical-categories/conjunctions/
 - Word Order: https://nai888.github.io/massan/grammar/syntax/word-order/
+- Derivation: https://nai888.github.io/massan/grammar/lexical-operations/derivation/
 
 
 Today I built out a series of Hugo shortcodes that compliments the glossing shortcodes I built [yesterday](./beginning.md). The shortcodes I built today are more generic, used to number and reference figures and tables. Figure {{< ref example >}} is an example of what this can look like.

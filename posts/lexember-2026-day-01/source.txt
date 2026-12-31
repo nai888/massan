@@ -13,6 +13,7 @@ Massan Grammar
 - Adverbs: https://nai888.github.io/massan/grammar/grammatical-categories/adverbs/
 - Conjunctions: https://nai888.github.io/massan/grammar/grammatical-categories/conjunctions/
 - Word Order: https://nai888.github.io/massan/grammar/syntax/word-order/
+- Derivation: https://nai888.github.io/massan/grammar/lexical-operations/derivation/
 
 
 Today is the first day of [Lexember](https://www.reddit.com/r/conlangs/s/JV6ivj6mDx). Lexember is a monthlong event similar to NaNoWriMo, where conlangers build their lexicon throughout the month of December. The goal is to add at least one new lexeme per day, though of course higher numbers of additions are encouraged.

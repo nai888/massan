@@ -14,9 +14,10 @@ Massan Grammar
 - Conjunctions: https://nai888.github.io/massan/grammar/grammatical-categories/conjunctions/
 - Word Order: https://nai888.github.io/massan/grammar/syntax/word-order/
 
+
 # Preface
 
-This website provides a detailed grammatical description of the constructed language (or *conlang*) of {{< param langName >}}, which is spoken by a fictional group of people set in a fictional constructed world (or *conworld*). This project serves as a method for linguistic research, as an intellectual exercise, as an outlet for creative and artistic expression, and as a setting for potential future works of fiction. It is intended primarily for my own personal use and entertainment, though others with similar linguistic interests will hopefully find it interesting and entertaining as well.
+This website provides a detailed grammatical description of the constructed language (or _conlang_) of {{< param langName >}}, which is spoken by a fictional group of people set in a fictional constructed world (or _conworld_). This project serves as a method for linguistic research, as an intellectual exercise, as an outlet for creative and artistic expression, and as a setting for potential future works of fiction. It is intended primarily for my own personal use and entertainment, though others with similar linguistic interests will hopefully find it interesting and entertaining as well.
 
 ## Methodology
 
@@ -41,21 +42,29 @@ This site uses several linguistics conventions to clarify meaning. Any reference
 Many short examples are provided in one single line.
 
 {{< gloss name="inline" >}}
-  {{< gline free=true >}}<span class="ortho">iinte</span> <i>iinte</i> /ˈiːn.te/ 'bird' ({{< ilgl >}}bird.DIR.SG{{< /ilgl >}}){{< /gline >}}
+{{< gline free=true >}}<span class="ortho">iinte</span> <i>iinte</i> /ˈiːn.te/ 'bird' ({{< ilgl >}}bird.DIR.SG{{< /ilgl >}}){{< /gline >}}
 {{< /gloss >}}
 
 Longer examples are usually provided with a multi-line, or interlinear, gloss. In these examples, the first lines present the text in {{< param langName >}}, one in its script and one using the romanization. There may be a line that indicates the pronunciation. After this, the text is broken into its component morphemes, and the following line provides a morpheme-by-morpheme gloss. The final line provides an English translation of the example phrase or sentence.
 
 {{< gloss name="interlinear" >}}
-  {{< gline line="ortho" free=true >}}<span class="ortho">iinteka mäkejä</span>{{< /gline >}}
-  {{< gline line="source rmn" free=true >}}iinteka mäkejä{{< /gline >}}
-  {{< gline line="rmn" >}}iinte-ka mak-eja{{< /gline >}}
-  {{< gline line="ipa" >}}/ˈiːn.te.ka ˈmæ.ke.jæ/{{< /gline >}}
-  {{< gline line="gloss" >}}bird.F-PC.IDR cold-F.PC.IDR{{< /gline >}}
-  {{< gline line="trans" free=true >}}a few cold birds{{< /gline >}}
+{{< gline line="ortho" free=true >}}<span class="ortho">iinteka mäkejä</span>{{< /gline >}}
+{{< gline line="source rmn" free=true >}}iinteka mäkejä{{< /gline >}}
+{{< gline line="rmn" >}}iinte-ka mäk-ejä{{< /gline >}}
+{{< gline line="ipa" >}}/ˈiːn.te.ka ˈmæ.ke.jæ/{{< /gline >}}
+{{< gline line="gloss" >}}bird-PC.IDR cold-F.PC.IDR{{< /gline >}}
+{{< gline line="trans" free=true >}}a few cold birds{{< /gline >}}
 {{< /gloss >}}
 
-As shown in example {{< gref interlinear >}}, morpheme glosses are labeled with abbreviations in <span class="sc">small caps</span>. A hyphen marks a morpheme boundary within a word that is shared between the text and its gloss, while a period marks a boundary present in only one or the other, including when a single word in the text corresponds to multiple words in its gloss. Clitics are marked with an equals sign, reduplication with a tilde, discontinuous affixes (e.g., infixes, circumfixes) with angle brackets, and morphemes that cannot be easily separated out with backslashes.
+As shown in example {{< gref interlinear >}}, morpheme glosses are labeled with abbreviations in <span class="sc">small caps</span>. A hyphen marks a morpheme boundary within a word that is shared between the text and its gloss, while a period marks a boundary present in only one or the other, including when a single word in the text corresponds to multiple words in its gloss. Clitics are marked with an equals sign, reduplication with a tilde, discontinuous affixes (e.g., infixes, circumfixes) with angle brackets, morphemes that cannot be easily separated out with semicolons, and morphemes signalled by morphophonological changes with backslashes. As shown in examples {{< gref questionable >}} and {{< gref ungrammatical >}}, glosses with questionable grammatical validity are marked with a superscript ʔ, while glosses that are grammatically invalid are marked with an asterisk.
+
+{{< gloss name="questionable" >}}
+{{< gline free=true class="questionable" >}}&lsquo;this is questionable&rsquo;{{< /gline >}}
+{{< /gloss >}}
+
+{{< gloss name="ungrammatical" >}}
+{{< gline free=true class="ungrammatical" >}}&lsquo;this is ungrammatical&rsquo;{{< /gline >}}
+{{< /gloss >}}
 
 ## Feedback
 
@@ -3457,7 +3466,7 @@ A superlative needs no other word. <span class="ortho">sopanir</span> <i>sopanir
 {{< gline line="rmn" >}}iinte sopa-nir-i iinte-rin{{< /gline >}}
 {{< gline line="ipa" >}}/ˈiːn.te ˈso.pa.ni.ri ˈiːn.te.rin/{{< /gline >}}
 {{< gline line="gloss" >}}bird.SG.DIR big-SUP-F.SG.DIR bird-PL.GEN{{< /gline >}}
-{{< gline line="trans" free=true >}}the biggest bird of the birds{{< /gline >}}
+{{< gline line="trans" free=true class="questionable" >}}the biggest bird of the birds{{< /gline >}}
 {{< /gloss >}}
 
 {{< gloss name="adj-sup-noun-gen" >}}

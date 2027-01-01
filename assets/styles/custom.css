@@ -196,11 +196,11 @@ figure.gloss :nth-child(1 of .gl-trans) {
 }
 
 .questionable::before {
-  content: 'ˀ ';
+  content: 'ˀ\00a0';
 }
 
 .ungrammatical::before {
-  content: '* ';
+  content: '*\00a0';
 }
 
 figure.gloss .gl-trans::before {
@@ -208,11 +208,11 @@ figure.gloss .gl-trans::before {
 }
 
 figure.gloss .gl-trans.questionable::before {
-  content: 'ˀ ‘';
+  content: 'ˀ\00a0‘';
 }
 
 figure.gloss .gl-trans.ungrammatical::before {
-  content: '* ‘';
+  content: '*\00a0‘';
 }
 
 figure.gloss .gl-trans::after {

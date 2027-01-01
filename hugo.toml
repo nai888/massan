@@ -480,5 +480,9 @@ abbr = "PEJ"
 meaning = "pejorative"
 
 [[params.glossary]]
-abbr = "COLL"
-meaning = "collective"
+abbr = "AL"
+meaning = "alienable"
+
+[[params.glossary]]
+abbr = "INAL"
+meaning = "inalienable"

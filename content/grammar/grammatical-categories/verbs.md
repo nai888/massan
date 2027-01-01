@@ -217,7 +217,7 @@ As shown in example {{< gref manner-example-mankysätikapojanu >}}, with the inc
 
 A bare noun stem can stand right before the verb root. The stem has no case and no number. Class III stems take <i>-i-</i> before a consonant, so <i>kysät</i> &lsquo;table&rsquo; gives <i>kysäti-</i>. An incorporated noun is treated like a compound in that it retains its own vowel harmony and neither changes nor is changed by the verb's vowel harmony.
 
-Incorporation absorbs the patient, reducing the verb's valency. A transitive verb then becomes intransitive.
+In most cases, incorporation absorbs the patient, reducing the verb's valency. A transitive verb then becomes intransitive.
 
 {{< gloss name="incorp" >}}
 {{< gline line="ortho" free=true >}}<span class="ortho">Kysätikapojanu.</span>{{< /gline >}}
@@ -231,15 +231,17 @@ Incorporation absorbs the patient, reducing the verb's valency. A transitive ver
 **Possessor raising.** If the incorporated noun is possessed, the possessor stays outside the stem. The possessor then becomes the indirect ({{< ilgl >}}IDR{{< /ilgl >}}) argument, and the verb remains transitive.
 
 {{< gloss name="possessor" >}}
-{{< gline line="ortho" free=true >}}<span class="ortho">Kysätikapojanuni čiqaraa.</span>{{< /gline >}}
-{{< gline line="source" free=true >}}Kysätikapojanuni čiqaraa.{{< /gline >}}
-{{< gline line="rmn" >}}kysät-i-kapo-ja-nuni čiqar-aa{{< /gline >}}
-{{< gline line="gloss" >}}table-carry-PST-3SG.M.DIR.AT;3SG.F.IDR hers-SG.N.IDR{{< /gline >}}
+{{< gline line="ortho" free=true >}}<span class="ortho">Kysätikapojanuni čiqaaraa.</span>{{< /gline >}}
+{{< gline line="source" free=true >}}Kysätikapojanuni čiqaaraa.{{< /gline >}}
+{{< gline line="rmn" >}}kysät-i-kapo-ja-nuni čiqaar-aa{{< /gline >}}
+{{< gline line="gloss" >}}table-carry-PST-3SG.M.DIR.AT;3SG.F.IDR 3SG.F;POSS.AL-SG.N.IDR{{< /gline >}}
 {{< gline line="trans" free=true >}}He table-carried hers.{{< /gline >}}
 {{< gline line="trans" free=true >}}He carried her table.{{< /gline >}}
 {{< /gloss >}}
 
 A full noun phrase may double an incorporated noun in order to add detail.
+
+Noun incorporation can also use a generic noun to classify a verb. In this case, the verb's valency is not reduced. See [compounding verbs with class nouns](../lexical-operations/compounding.md#class-nouns) for more information.
 
 ## Suffixes
 

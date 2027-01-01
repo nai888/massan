@@ -214,7 +214,7 @@ Type 4 uses only the eight nouns below. Each is also an ordinary noun on its own
 | <span class="ortho">huša</span> <i>huša</i> | person | people |
 | <span class="ortho">tena</span> <i>tena</i> | animal | beasts, birds, fish |
 | <span class="ortho">acik</span> <i>acik</i> | plant | plants and wood |
-| <span class="ortho">muša</span> <i>muša</i> | food | things to eat |
+| <span class="ortho">muše</span> <i>muše</i> | food | things to eat |
 | <span class="ortho">šolu</span> <i>šolu</i> | liquid | water and other liquids |
 | <span class="ortho">kenu</span> <i>kenu</i> | tool | tools and weapons |
 | <span class="ortho">pönö</span> <i>pönö</i> | container | bags, pots, boxes |

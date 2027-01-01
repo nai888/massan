@@ -87,6 +87,11 @@ table {
   margin-top: 3rem;
 }
 
+/* left-align footnotes */
+.footnotes p {
+  text-align: left;
+}
+
 /* add more space around the footer elements */
 footer div {
   margin-bottom: calc(1rem / 2);

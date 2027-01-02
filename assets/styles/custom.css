@@ -72,6 +72,26 @@ table {
   text-align: right;
 }
 
+.tab .rows {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: left;
+  align-items: baseline;
+  row-gap: 1rem;
+  row-rule: 1px solid var(--gray-200);
+}
+
+.tab .rows>* {
+  flex-shrink: 0;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.tab .items-centered>* {
+  text-align: center;
+}
+
 /* make sufficient room for the orthography's wider line spacing */
 .markdown {
   line-height: 1.7

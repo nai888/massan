@@ -228,7 +228,7 @@ Each part of a compound keeps much of its own shape.
 | At the join | What happens | Example |
 |---|---|---|
 | <i>n</i> before <i>p</i> or <i>m</i> | <i>n</i> becomes <i>m</i> | <i>maahun</i> + <i>pipan</i> → <span class="ortho">maahumpipan</span> <i>maahumpipan</i> 'river fog' |
-| vowel before vowel | add <i>-l-</i> | <i>sopa</i> + <i>iinte</i> → <i>sopaliinte</i> |
+| illegal vowel combination | add <i>-l-</i> | <i>sopa</i> + <i>iinte</i> → <i>sopaliinte</i> |
 | final <i>t k q ł</i> before a consonant | add <i>-i-</i> | <i>tapoł</i> + <i>näwi</i> → <span class="ortho">tapołinäwi</span> <i>tapołinäwi</i> 'star cat' |
 | any other illegal [cluster](../phonology/phonotactics.md#clusters) | add <i>-i-</i> | <i>piir</i> + <i>cen</i> → <span class="ortho">piiricen</span> <i>piiricen</i> |
 | consonant before vowel | no change | <i>nepan</i> + <i>ošor</i> → <i>nepanošor</i> |

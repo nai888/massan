@@ -4,6 +4,9 @@ Massan Grammar
 - Acknowledgments: https://nai888.github.io/massan/grammar/frontmatter/acknowledgments/
 - Phoneme Inventory: https://nai888.github.io/massan/grammar/phonology/phoneme-inventory/
 - Phonotactics: https://nai888.github.io/massan/grammar/phonology/phonotactics/
+- Writing System: https://nai888.github.io/massan/grammar/orthography/writing-system/
+- Spelling: https://nai888.github.io/massan/grammar/orthography/spelling/
+- Punctuation and Numbers: https://nai888.github.io/massan/grammar/orthography/punctuation-and-numbers/
 - Morphological Typology: https://nai888.github.io/massan/grammar/morphological-typology/morphological-typology/
 - Nouns: https://nai888.github.io/massan/grammar/grammatical-categories/nouns/
 - Pronouns and Determiners: https://nai888.github.io/massan/grammar/grammatical-categories/pronouns-and-determiners/
